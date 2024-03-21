@@ -1,6 +1,14 @@
-Onze daily standups en standdowns zijn [hier](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009/Algemene%20Documentatie/SCRUM%20gerelateerde%20notulen/StandupsEnStanddowns.xlsx?d=w0ae046c22a574dfaafa2faee4e41f6cf&csf=1&web=1&e=dtiNOs) op EXCEL te vinden. 
+## Daily Stand-ups & Stand-downs
 
-Onze Product Backlog, User Stories, To-do's en Sprint Backlogs zijn [hier](https://trello.com/b/A9eOb1nA/oostquest) op Trello te vinden.
+### [Sprint 1](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/SCRUM/StandupsEnStanddowns%20-%20Sprint%201.xlsx?d=wc987cd30fce64310822c7463c5246717&csf=1&web=1&e=ScJhw4) 
+
+### [Sprint 2](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/SCRUM/StandupsEnStanddowns%20-%20Sprint%202.xlsx?d=wfc14d06b221e40629b91b0338681f6be&csf=1&web=1&e=avVvkz)
+
+### [Sprint 3](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%203/SCRUM/StandupsEnStanddowns%20-%20Sprint%203.xlsx?d=w4dc5d7e95d2d4013afdb6a238ca4e8da&csf=1&web=1&e=M95yyw)
+
+## Product backlog, User stories, To-Dos, Planning 
+
+### [Trello](https://trello.com/b/A9eOb1nA/oostquest)
 
 ## Notulen Sprint Refinement
 
