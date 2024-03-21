@@ -1,0 +1,26 @@
+## Programma's en Applicaties
+* Github
+* Sourcetree (windows gebruikers)
+* Gitkraken (linux gebruikers)
+
+## Proces
+Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. 
+
+Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen.
+
+## Mergen
+Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. 
+
+Bij het mergen van developer branches letten wij erop dat alle features nog goed werken, of de code conventies gevolgd zijn, dat de performance van een build op het gewenste platform nog goed is indien het een feature is die daar invloed op kan hebben en dat er geen merge conflicts zijn.
+
+Bij het mergen van art branches letten wij erop dat er geen merge conflicts zijn.  
+
+Na elke sprint wordt een playable version naar master gepusht en uitgebracht tussen de releases.
+
+## Naming Conventies
+Feature branches: feature/developernaam/featurenaam
+UI branches: UI/developernaam/UInaam
+VFX branches: VFX/developernaam/VFXnaam
+Hotfix branches: Hotfix/developernaam/Hotfixnaam
+
+Art branches: Art/artistnaam
