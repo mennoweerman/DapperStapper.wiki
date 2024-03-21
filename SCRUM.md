@@ -7,6 +7,7 @@ Wij doen de sprintplanning als volgt:
 3. Kiezen welke User Stories we gaan doen
 4. To-Do's bedenken
 
+en wij doen uiteraard elke sprint (vanaf sprint 2) een sprint refinement vóór de sprint planning.
 
 ## Daily Stand-ups & Stand-downs
 Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Na het stand-up of stand-down moment vult iedereen op een EXCEL-sheet een korte samenvatting in van wat hij of zij heeft gezegd.
