@@ -1,5 +1,7 @@
 Alle variabelen worden in PascalCase geschreven
 
+functie: 10 nodes of herbruikbaar
+
 Een functie wordt gebruikt om functionaliteit in een blueprint in kleinere onderdelen te verdelen. Hiermee behoud je de single responsibility van de functionaliteit.
 Je maakt een functie wanneer je bijvoorbeeld een aantal nodes hebt die je meerdere keren gebruikt in één blueprint.
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/305daa7e-a97d-4087-883b-7bd547e6e868)
