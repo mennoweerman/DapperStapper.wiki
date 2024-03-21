@@ -10,7 +10,7 @@ Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Na het
 
 ## Product backlog, User stories, To-Dos, Planning 
 
-Onze planning staat op [Trello.](https://trello.com/b/A9eOb1nA/oostquest)
+Onze planning en de relevante punten zijn terug te vinden op [Trello.](https://trello.com/b/A9eOb1nA/oostquest)
 
 ## Notulen Sprint Refinement
 
