@@ -1,5 +1,7 @@
 ## Daily Stand-ups & Stand-downs
 
+Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Daarna vult iedereen op een EXCEL-sheet een korte samenvatting in van wat hij of zij tijdens de stand-up of stand-down heeft gezegd.
+
 ### [Sprint 1](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/SCRUM/StandupsEnStanddowns%20-%20Sprint%201.xlsx?d=wc987cd30fce64310822c7463c5246717&csf=1&web=1&e=ScJhw4) 
 
 ### [Sprint 2](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/SCRUM/StandupsEnStanddowns%20-%20Sprint%202.xlsx?d=wfc14d06b221e40629b91b0338681f6be&csf=1&web=1&e=avVvkz)
