@@ -24,6 +24,8 @@ Sprint 3 - Coming soon
 
 ## Sprint 1 - Coming soon
 
+### Video X: [Timestamp][wat de feedback was][wat we eraan (gaan) doen]
+
 ## Sprint 2 - Coming soon
 
 ## Sprint 3 - Coming soon
