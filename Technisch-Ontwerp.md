@@ -1,1 +1,1 @@
-# ⚠️ HOE heb je het gepgrogrammeerd, je hoeft niet alles hier in te doen, alleen dingen waar jouw energie en moeite naartoe is gegaan. Zorg dat dingen vanuit het functioneel ontwerp hierin terug komen natuurlijk!!! ⚠️ 
+# ⚠️ HOE heb je het gepgrogrammeerd, je hoeft niet alles hier in te doen, alleen dingen waar jouw energie en moeite naartoe is gegaan. Zorg dat dingen vanuit het functioneel ontwerp hierin terugkomen natuurlijk!!! ⚠️ 
