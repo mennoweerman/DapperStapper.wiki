@@ -13,7 +13,7 @@ Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle a
 
 Bij het mergen van developer branches letten wij erop dat alle features nog goed werken, of de code conventies gevolgd zijn, dat de performance van een build op het gewenste platform nog goed is indien het een feature is die daar invloed op kan hebben en dat er geen merge conflicts zijn.
 
-Bij het mergen van art branches letten wij erop dat er geen merge conflicts zijn. `<p>Some Markdown text with <span style="color:blue">some <em>blue</em> text</span>.</p>`
+Bij het mergen van art branches letten wij erop dat er geen merge conflicts zijn. 
 
 Na elke sprint wordt een playable version naar master gepusht en uitgebracht tussen de releases.
 
