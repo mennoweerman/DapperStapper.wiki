@@ -14,16 +14,16 @@ Als je wat zou veranderen, wat zou dat dan zijn?
 # User Test Video's
 De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted" gezet zodat alleen mensen met een link ernaartoe ze kunnen bekijken. Ze staan ingedeeld in afspeellijsten zodat de User Tests per sprint goed terug te vinden zijn. 
 
-Sprint 1 - Komt binnenkort
+Sprint 1 - Coming soon
 
-Sprint 2 - Komt binnenkort
+Sprint 2 - Coming soon
 
-Sprint 3 - Komt binnenkort
+Sprint 3 - Coming soon
 
 # Feedback
 
-## Sprint 1 - Komt binnenkort
+## Sprint 1 - Coming soon
 
-## Sprint 2 - Komt binnenkort
+## Sprint 2 - Coming soon
 
-## Sprint 3 - Komt binnenkort
+## Sprint 3 - Coming soon
