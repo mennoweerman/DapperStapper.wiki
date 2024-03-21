@@ -2,17 +2,15 @@
 
 Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Na het stand-up of stand-down moment vult iedereen op een EXCEL-sheet een korte samenvatting in van wat hij of zij heeft gezegd.
 
-### [Sprint 1](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/SCRUM/StandupsEnStanddowns%20-%20Sprint%201.xlsx?d=wc987cd30fce64310822c7463c5246717&csf=1&web=1&e=ScJhw4) 
+[Sprint 1](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/SCRUM/StandupsEnStanddowns%20-%20Sprint%201.xlsx?d=wc987cd30fce64310822c7463c5246717&csf=1&web=1&e=ScJhw4) 
 
-### [Sprint 2](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/SCRUM/StandupsEnStanddowns%20-%20Sprint%202.xlsx?d=wfc14d06b221e40629b91b0338681f6be&csf=1&web=1&e=avVvkz)
+[Sprint 2](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/SCRUM/StandupsEnStanddowns%20-%20Sprint%202.xlsx?d=wfc14d06b221e40629b91b0338681f6be&csf=1&web=1&e=avVvkz)
 
-### [Sprint 3](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%203/SCRUM/StandupsEnStanddowns%20-%20Sprint%203.xlsx?d=w4dc5d7e95d2d4013afdb6a238ca4e8da&csf=1&web=1&e=M95yyw)
+[Sprint 3](https://mediacollegeamsterdam.sharepoint.com/:x:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%203/SCRUM/StandupsEnStanddowns%20-%20Sprint%203.xlsx?d=w4dc5d7e95d2d4013afdb6a238ca4e8da&csf=1&web=1&e=M95yyw)
 
 ## Product backlog, User stories, To-Dos, Planning 
 
-Onze planning staat op Trello. 
-
-### [Trello](https://trello.com/b/A9eOb1nA/oostquest)
+Onze planning staat op [Trello.](https://trello.com/b/A9eOb1nA/oostquest)
 
 ## Notulen Sprint Refinement
 
