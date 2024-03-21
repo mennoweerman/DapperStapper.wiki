@@ -1,6 +1,13 @@
 ## Product backlog, User stories, To-Dos, Planning 
 Onze planning en de gerelateerde onderdelen zijn terug te vinden op [Trello.](https://trello.com/b/A9eOb1nA/oostquest)
 
+Wij doen de sprintplanning als volgt:
+1. Prioriteiten aan User Stories geven
+2. Scrumpoker
+3. Kiezen welke User Stories we gaan doen
+4. To-Do's bedenken
+
+
 ## Daily Stand-ups & Stand-downs
 Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Na het stand-up of stand-down moment vult iedereen op een EXCEL-sheet een korte samenvatting in van wat hij of zij heeft gezegd.
 
