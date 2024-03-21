@@ -1,3 +1,5 @@
+## ⚠️ Feedback: Zorg ervoor dat het gewoon duidelijk wordt, haal spellingsfouten weg, als jullie allemaal weten wat het betekent is het goed. Ik wil als beoordelaar kunnen controleren of jullie je eraan hebben gehouden. Dus link hier door naar de Blueprints pagina van de wiki!!! Deze tekst pas weghalen als alle punten hieruit zijn geimplementeerd a.u.b.⚠️ 
+
 Alle variabelen worden in PascalCase geschreven
 
 functie: 10 nodes of herbruikbaar
