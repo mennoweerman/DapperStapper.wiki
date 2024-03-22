@@ -23,5 +23,6 @@ Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Na het
 
 ## Notulen Sprint Planning
 
+[Sprint 1](https://github.com/mennoweerman/OostQuest/files/14723271/NotulenSprintPlanning.docx)
 
 ## Notulen Sprint Retrospectives
