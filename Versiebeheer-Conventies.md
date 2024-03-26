@@ -4,9 +4,9 @@
 * Gitkraken (linux gebruikers)
 
 ## Proces
-Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. Ook wordt er voor de feature een nieuw level aangemaakt in Unreal Engine, zodat merge conflicts worden voorkomen. Deze word niet meegenomen bij het mergen met develop.
+Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. Ook wordt er voor de feature een nieuw level aangemaakt in Unreal Engine, zodat merge conflicts worden voorkomen. Deze wordt niet meegenomen bij het mergen met develop.
 
-Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen.
+Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen. Hier maken ze ook een eigen level in aan. Deze word niet meegenomen bij het 
 
 ## Mergen
 Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. 
@@ -27,3 +27,6 @@ VFX branches: VFX/developernaam/VFXnaam
 Hotfix branches: Hotfix/developernaam/Hotfixnaam
 
 Art branches: Art/artistnaam
+
+## Folder Naming Conventies:
+In Content hebben we een mapje genaamd OostQuest. Daarin hebben we mapjes "Blueprints", "Widgets", "Art" etc. Bij sommige mapjes zullen sub-folders zijn, zoals bij Art, maar bij Blueprints vermijden we die voor nu.
