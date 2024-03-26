@@ -4,7 +4,7 @@
 * Gitkraken (linux gebruikers)
 
 ## Proces
-Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. 
+Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. Ook wordt er voor de feature een nieuw level aangemaakt in Unreal Engine, zodat merge conflicts worden voorkomen. Deze word niet meegenomen bij het mergen met develop.
 
 Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen.
 
@@ -19,8 +19,11 @@ Na elke sprint wordt een playable version naar master gepusht en uitgebracht tus
 
 ## Naming Conventies
 Feature branches: feature/developernaam/featurenaam
+
 UI branches: UI/developernaam/UInaam
+
 VFX branches: VFX/developernaam/VFXnaam
+
 Hotfix branches: Hotfix/developernaam/Hotfixnaam
 
 Art branches: Art/artistnaam
