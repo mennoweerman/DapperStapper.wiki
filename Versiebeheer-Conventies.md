@@ -29,4 +29,4 @@ Hotfix branches: Hotfix/developernaam/Hotfixnaam
 Art branches: Art/artistnaam
 
 ## Folder Naming Conventies:
-In Content hebben we een mapje genaamd OostQuest. Daarin hebben we mapjes "Blueprints", "Widgets", "Art" etc. Bij sommige mapjes zullen sub-folders zijn, zoals bij Art, maar bij Blueprints vermijden we die voor nu.
+In Content hebben we een mapje genaamd OostQuest. Daarin hebben we mapjes voor de hoofdonderdelen, zoals "Blueprints", "Widgets", "Art" etc. Bij het "Art" mapje zal er een subfolder zijn voor elk persoon. Bij het "Blueprints" mapje zal er een subfolder aangemaakt worden voor elke feature. 
