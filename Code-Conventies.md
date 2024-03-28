@@ -7,7 +7,8 @@ Bijvoorbeeld: Movement snelheid meegeven aan een ingespawnde vijand.
 ![afbeelding](https://github.com/mennoweerman/OostQuest/assets/70643398/4100b2c6-209c-46fa-97d8-766f56f7d3f3)
 ![afbeelding](https://github.com/mennoweerman/OostQuest/assets/70643398/50d70421-8d6a-4a87-ad19-7b2539b9c335)
 
-Wanneer je een error message schrijft, gebruik je de format 'ERROR: (error message) in (blueprintnaam)'. Ook moet je de lengte van de print op minimaal 10 seconden neerzetten.
+Wanneer je een error message schrijft, gebruik je de format 'ERROR: (error message) in (blueprintnaam)'. De lengte van de print moet op minimaal 10 seconden worden neergezet en de tekstkleur moet rood.
+![image](https://github.com/mennoweerman/OostQuest/assets/70643398/c98cf03b-ee75-4280-b5c3-eee4f333b8c7)
 
 Macro’s worden gebruikt bij functionaliteit waar de blueprint een bepaalde executieorde moet volgen. 
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/519b6c38-7f49-495f-a188-c132267eaa09)
