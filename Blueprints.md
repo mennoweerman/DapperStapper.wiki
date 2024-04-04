@@ -3,7 +3,6 @@
 Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als een plaatje lastig te lezen is, graag openen in een nieuw tabblad!**
 
 # Point Information
-
 ## BP_PointOfInterest (Blueprint)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/4f08d821-d0f6-4653-b47a-2dcc35352698)
@@ -26,7 +25,6 @@ Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als e
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/b306ce28-7b8a-4d21-9c04-f786ef66ee88)
 
 # Quiz
-
 ## Inspector
 ### QuizManager Quiz Settings
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
@@ -40,6 +38,10 @@ Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als e
 
 ### S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
+
+## Function Libraries
+### FL_WidgetFunctions
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/064268e4-80a1-4bd9-beb3-c2bfd3705589)
 
 ## Blueprints
 ### BP_QuizManager
