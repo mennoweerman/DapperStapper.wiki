@@ -2,26 +2,29 @@
 
 # Quiz
 
-## QuizManager Quiz Settings
+## Inspector
+### QuizManager Quiz Settings
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
 
-## S_QuizAnswer
+## Structures
+### S_QuizAnswer
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b6497458-2e73-449a-8eb8-b9cd6c9540a4)
 
-## S_QuizQuestion
+### S_QuizQuestion
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/dae73ce3-a413-4a32-b504-6009d4503046)
 
-## S_QuizQuestionSet
+### S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
 
-## WBP_AnswerButton
+## Widgets
+### WBP_AnswerButton
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a1b4556d-0671-445f-bc10-7e69099759cd)
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9e9d836c-baa6-4cdb-8850-e4b7a5712f59)
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/23125c41-798e-489d-90fa-92ac859b0563)
 
-## WBP_CloseButton
+### WBP_CloseButton
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ccf7fcff-251e-4f4d-b964-04ba5bb6748e)
 
@@ -31,7 +34,7 @@
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/fae91d5c-b7d1-4564-a36f-f1c391246e0a)
 
-## WBP_CollectableAcquired
+### WBP_CollectableAcquired
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e5e441e3-0e9b-4e39-8193-d4e0bebb261c)
 
@@ -39,7 +42,7 @@
 
 Geen code.
 
-## WBP_QuizMenu
+### WBP_QuizMenu
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/d649b132-f922-4a43-95e4-53ce03f4ed81)
 
