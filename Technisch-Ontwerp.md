@@ -1,1 +1,4 @@
-# ⚠️ HOE heb je het geprogrammeerd, je hoeft niet alles hier in te doen, alleen dingen waar jouw energie en moeite naartoe is gegaan. Zorg dat dingen vanuit het functioneel ontwerp hierin terugkomen natuurlijk!!! ⚠️ 
+# ⚠️ HOE heb je het geprogrammeerd, je hoeft niet alles hier in te doen, alleen dingen waar jouw energie en moeite naartoe is gegaan. Zorg dat dingen vanuit het functioneel ontwerp hierin terugkomen natuurlijk!!! ⚠️ '
+
+Technisch ontwerp, gebruik kopjes en ga er dieper op in met ook plaatjes en meer informatie (alle informatie van een feature).
+Als het meer tijd kost om het uit te leggen dan het te maken dan hoeft het niet in het technisch ontwerp.
