@@ -14,6 +14,39 @@
 ## S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
 
+## WBP_AnswerButton
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a1b4556d-0671-445f-bc10-7e69099759cd)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9e9d836c-baa6-4cdb-8850-e4b7a5712f59)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/23125c41-798e-489d-90fa-92ac859b0563)
+
+## WBP_CloseButton
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ccf7fcff-251e-4f4d-b964-04ba5bb6748e)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/d55b1fc5-0875-4749-8195-ad4f51b0d36f)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f76af983-db1d-43de-84d3-6b719533a858)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/fae91d5c-b7d1-4564-a36f-f1c391246e0a)
+
+## WBP_CollectableAcquired
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e5e441e3-0e9b-4e39-8193-d4e0bebb261c)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e1e077a9-b93a-4383-bcca-2fff01b4dca2)
+
+Geen code.
+
+## WBP_QuizMenu
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/d649b132-f922-4a43-95e4-53ce03f4ed81)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a2ce3304-c7b4-408c-9a75-fa57041a4a07)
+
+Geen code.
+
 
 # Point Information
 
