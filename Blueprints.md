@@ -1,5 +1,20 @@
 # ⚠️ Hier moeten screenshots van ALLE blueprints die wij hebben gemaakt zodat de code in te zien is. Ook een korte uitleg van wat doet het, om de vraag "waar kijk ik (als beoordelaar) naar" te beantwoorden. ⚠️  
 
+# Quiz
+
+## QuizManager Quiz Settings
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
+
+## S_QuizAnswer
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b6497458-2e73-449a-8eb8-b9cd6c9540a4)
+
+## S_QuizQuestion
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/dae73ce3-a413-4a32-b504-6009d4503046)
+
+## S_QuizQuestionSet
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
+
+
 # Point Information
 
 ## BP_PointOfInterest (Blueprint)
