@@ -6,20 +6,25 @@ Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als e
 ## Inspector
 ### QuizManager Quiz Settings
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
+De instellingen van de quiz in de inspector. Hier zie je de locaties (Dappermarkt, Brandweer) en daaronder de quizvragen ("Hoe veel dagen in de week is de Dappermarkt open?", "Kun je op de Dappermarkt ook vis kopen?") en weer eronder de antwoorden ("Ja", "Nee") en of het het goede antwoord is of niet. Daarna zie je een variabele genaamd "Collectable", dit is een mesh variabele waar je de collectable in kan zetten die de speler krijgt na het goed beantwoorden van de bijbehorende quiz. Ook zie je hier een boolean onder waar bijgehouden wordt of de speler deze collectable al heeft.
 
 ## Structures
 ### S_QuizAnswer
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b6497458-2e73-449a-8eb8-b9cd6c9540a4)
+Dit is een structure die bestaat uit een Text en een Boolean. De Text is voor het antwoord op een vraag, en de Boolean is om aan te geven of het een correct antwoord is of niet.
 
 ### S_QuizQuestion
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/dae73ce3-a413-4a32-b504-6009d4503046)
+Dit is een structure die bestaat uit een Text en een lijst van S_QuizAnswer structures. Hij is ervoor om als Text de quizvraag in te kunnen voeren en daarna een lijst van mogelijke antwoorden in te kunnen stellen.
 
 ### S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
+Dit is een structure die bestaat uit een lijst van S_QuizQuestion structures, een mesh voor de collectable en een boolean of de speler wel of niet al de collectable heeft gekregen. Dit zijn de waardes die nodig zijn om de quiz goed in te kunnen stellen.
 
 ## Function Libraries
 ### FL_WidgetFunctions
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/064268e4-80a1-4bd9-beb3-c2bfd3705589)
+Dit is een functie die gebruikt wordt om meerdere widgets vanuit een lijst van het scherm te verwijderen. Dit gebruik ik omdat ik meerdere widgets wou weghalen, maar ze refereerden naar elkaar, dus moest ik het van buitenaf doen omdat ze anders elkaar moesten gaan verwijderen en dat moet niet hun verantwoordelijkheid worden. De reden dat het in een functie library zit is omdat het een hele generieke functie is die niet per sé op één specifieke plek hoeft. Nu kan het makkelijk vanuit overal aangeroepen worden.
 
 ## Blueprints
 ### BP_QuizManager
