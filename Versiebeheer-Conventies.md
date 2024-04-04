@@ -11,7 +11,9 @@ Artists maken aan het begin van het project voor zichzelf een "art" branch aan. 
 ## Mergen
 Voordat er een pull request wordt aangemaakt, moet er eerst worden getest op een Android apparaat. Dit betekent dus dat er een Android build wordt gemaakt en op een apparaat wordt gezet. In [dit document](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Opzetten%20Android%20compilen.docx?d=w9244e4fd1a0b44e69c8e3b167813dd97&csf=1&web=1&e=db9JUG) staat hoe er een Android build gemaakt moet worden.
 
-Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. Er wordt gemerged door Menno Weerman. Als Menno niet beschikbaar is spreken de developers die er wel zijn af wat er zal gaan gebeuren.
+Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. Er wordt gemerged door Menno Weerman. Als Menno niet beschikbaar is spreken de developers die er wel zijn af wat er zal gaan gebeuren.  
+  
+De titel van een pull request is de naam van de feature die de developer heeft gemaakt. Beschrijving is optioneel maar wel handig voor de andere developers.
 
 Bij het mergen van developer branches letten wij erop dat alle features nog goed werken, of de code conventies gevolgd zijn, dat de performance van een build op het gewenste platform nog goed is indien het een feature is die daar invloed op kan hebben en dat er geen merge conflicts zijn.
 
