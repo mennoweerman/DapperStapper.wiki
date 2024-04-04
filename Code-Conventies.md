@@ -9,6 +9,7 @@ Bijvoorbeeld: Movement snelheid meegeven aan een ingespawnde vijand.
 
 Wanneer je een error message schrijft, gebruik je de format 'ERROR: (error message) in (blueprintnaam)'. De lengte van de print moet op minimaal 10 seconden worden neergezet en de tekstkleur moet rood.
 ![image](https://github.com/mennoweerman/OostQuest/assets/70643398/c98cf03b-ee75-4280-b5c3-eee4f333b8c7)
+Voor warnings gebruik je dezelfde format, maar dan met 'WARNING: (message)' en met een gele tekstkleur.
 
 Macro’s worden gebruikt bij functionaliteit waar de blueprint een bepaalde executieorde moet volgen. 
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/519b6c38-7f49-495f-a188-c132267eaa09)
