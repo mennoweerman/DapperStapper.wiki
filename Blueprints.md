@@ -2,5 +2,5 @@
 
 # Point Information
 
-## BP_PointOfInterest
+### BP_PointOfInterest
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
