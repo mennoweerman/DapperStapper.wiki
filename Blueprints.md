@@ -18,6 +18,19 @@ Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als e
 ### S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
 
+## Blueprints
+### BP_QuizManager
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9a4f2f9f-5514-4baa-b4b0-cf88761b2bbf)
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/35226183-5fee-45a1-af5a-0391769f68a6)
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/618737f7-d66d-46ea-ac28-9d893af0c96c)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/133fef6e-5528-4e14-b938-6ef93820e31b)
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/0b267453-2d8e-441f-b480-f1856eaf7ec9)
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a738d193-ddac-4d35-ab86-9e8820966a50)
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b01e2314-670a-49bd-b71a-fb99ee021f6c)
+
+
 ## Widgets
 ### WBP_AnswerButton
 
