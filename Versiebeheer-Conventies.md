@@ -4,7 +4,7 @@
 * Gitkraken (linux gebruikers)
 
 ## Proces
-Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. Ook wordt er voor de feature een nieuw level aangemaakt in Unreal Engine, zodat merge conflicts worden voorkomen. Deze wordt niet meegenomen bij het mergen met develop.
+Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourcetree of Gitkraken. Elke User Story krijgt één feature branch. Op de branch wordt alléén aan de specifieke feature gewerkt waar die voor bedoelt is. Ook wordt er voor de feature een nieuw level aangemaakt in Unreal Engine, zodat merge conflicts worden voorkomen.
 
 Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen. Hier maken ze ook een eigen level in aan. Deze word niet meegenomen bij het mergen met develop.
 
