@@ -99,21 +99,33 @@ Dit is hoe de widget is opgezet in de designer.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/fae91d5c-b7d1-4564-a36f-f1c391246e0a)
 
+Op de construct (wanneer deze widget wordt aangemaakt) maakt hij eerst een referentie aan naar de QuizManager en de speler. 
+
+Bij de On Clicked reset hij of je op een Point Of Interest kan klikken, verwijdert de mesh van het informatie object (meer hierover in de feature Info Points van Menno) van het scherm, en verwijdert hij de widget waar hij in staat en zichzelf met behulp van de Remove widgets functie. 
+
 ### WBP_CollectableAcquired
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e5e441e3-0e9b-4e39-8193-d4e0bebb261c)
 
+Dit is hoe de widget is opgezet in de designer.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e1e077a9-b93a-4383-bcca-2fff01b4dca2)
 
-Geen code.
+De varabelen, de Tekst is waar de melding in staat die je ziet wanneer je een collectable krijgt.
 
 ### WBP_QuizMenu
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/d649b132-f922-4a43-95e4-53ce03f4ed81)
 
+Dit is hoe de widget is opgezet in de designer.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a2ce3304-c7b4-408c-9a75-fa57041a4a07)
 
+De variabelen, de Text is waar de quizvraag in staat.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/87d3fecc-d76e-4c63-ae11-84be23df08ef)
+
+
 
 # Point Information
 ## BP_PointOfInterest (Blueprint)
