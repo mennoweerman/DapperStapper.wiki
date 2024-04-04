@@ -1,5 +1,7 @@
 # ⚠️ Hier moeten screenshots van ALLE blueprints die wij hebben gemaakt zodat de code in te zien is. Ook een korte uitleg van wat doet het, om de vraag "waar kijk ik (als beoordelaar) naar" te beantwoorden. ⚠️  
 
+Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als een plaatje lastig te lezen is, graag openen in een nieuw tabblad!**
+
 # Quiz
 
 ## Inspector
