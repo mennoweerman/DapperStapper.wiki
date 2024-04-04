@@ -29,10 +29,18 @@ Dit is een functie die gebruikt wordt om meerdere widgets vanuit een lijst van h
 ## Blueprints
 ### BP_QuizManager
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/7772eaa8-cb2e-4b34-8432-e17bb9c8c6df)
+De verschillende variabelen in de BP_QuizManager.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9a4f2f9f-5514-4baa-b4b0-cf88761b2bbf)
+Het zetten van een referentie naar de speler.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/35226183-5fee-45a1-af5a-0391769f68a6)
+Aan de linker kant zie je de Start Rotating Collectable functie waardoor de collectable gaat draaien op het scherm. Hij start een timer die gebruik maakt van een variabele genaamd Rotation Interval, dat is hoe lang de timer duurt. Hij staat op looping, dat betekend dat hij elke keer opnieuw afspeelt. Vervolgens voegt hij een rotatie toe aan de Z as van de collectable, dit met behulp van een variabele genaamd Rotation Speed. 
+
+Rechts zie je de StartShrinkingCollectable functie voor het laten krimpen van de collectable wanneer de speler hem aantikt. Dit lijkt heel erg op de functie van het draaien. Het voegt langzaam een rotatie toe, maar hierover zie je meer in een latere screenshot.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/618737f7-d66d-46ea-ac28-9d893af0c96c)
+De Start Quiz functie is de functie die de quiz goed opzet. Hij bekijkt eerst welke vraag er aan de beurt is, en maakt een widget hiervoor aan. Vervolgens loopt hij door alle antwoorden heen die daar bij horen, en voegt ze als knoppen toe aan het menu.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/133fef6e-5528-4e14-b938-6ef93820e31b)
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/0b267453-2d8e-441f-b480-f1856eaf7ec9)
