@@ -68,23 +68,34 @@ De functie Shrink Collectable Function (hij heet ...Function omdat er al een eve
 Zo nee, haalt hij de collectable weer van het scherm af en zet de schaal terug naar 1 voor de volgende keer dat een collectable wordt laten zien. 
 
 ## Widgets
+
 ### WBP_AnswerButton
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ee5cf8c0-9027-49d5-8753-67579463495a)
 
+De variabelen in deze widget. Pressed Color Correct & Pressed Color Incorrect zijn de kleuren die de knop heeft nadat je erop heb geklikt. Time Between Questions is de wachttijd die de speler krijgt als hij een vraag goed beantwoord heeft tot dat de volgende vraag komt.
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f76af983-db1d-43de-84d3-6b719533a858)
+
+Dit zijn de standaard waardes van de kleurvariabelen.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a1b4556d-0671-445f-bc10-7e69099759cd)
+
+Dit is hoe de widget is opgezet in de designer.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9e9d836c-baa6-4cdb-8850-e4b7a5712f59)
 
+Hier wordt er in de construct (wanneer deze knop wordt aangemaakt) eerst een referentie gemaakt naar BP_QuizManager en daarna wordt er ingesteld welke kleur deze knop heeft als je erop drukt. Dit telt alleen voor de tijd dat je hem ingedrukt houdt. Er wordt met behulp van een Select node gekeken of het het goede antwoord is en hij dus rood of groen moet hebben.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/23125c41-798e-489d-90fa-92ac859b0563)
+
+Het On Clicked event verandert de kleur van de knop daadwerkelijk nadat er op geklikt wordt. Dit past de tint van de knop aan zodat hij groen of rood blijft nadat je erop hebt geklikt, niet alleen terwijl je erop klikt. Ook past het de kleur aan van wanneer je er overheen zweeft met de muis, anders zag je hem dan weer terug gaan naar zijn standaard kleur.
 
 ### WBP_CloseButton
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ccf7fcff-251e-4f4d-b964-04ba5bb6748e)
 
-![image](https://github.com/mennoweerman/OostQuest/assets/54790202/d55b1fc5-0875-4749-8195-ad4f51b0d36f)
-
-![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f76af983-db1d-43de-84d3-6b719533a858)
+Dit is hoe de widget is opgezet in de designer.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/fae91d5c-b7d1-4564-a36f-f1c391246e0a)
 
