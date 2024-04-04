@@ -9,7 +9,7 @@ Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourc
 Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen. Hier maken ze ook een eigen level in aan. Deze word niet meegenomen bij het mergen met develop.
 
 ## Mergen
-Voordat er een pull request wordt aangemaakt, moet er eerst worden getest op een Android apparaat. Dit betekent dus dat er een Android build wordt gemaakt en op een apparaat wordt gezet. In [dit document] (https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Opzetten%20Android%20compilen.docx?d=w9244e4fd1a0b44e69c8e3b167813dd97&csf=1&web=1&e=db9JUG) staat hoe er een Android build gemaakt moet worden.
+Voordat er een pull request wordt aangemaakt, moet er eerst worden getest op een Android apparaat. Dit betekent dus dat er een Android build wordt gemaakt en op een apparaat wordt gezet. In [dit document](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Opzetten%20Android%20compilen.docx?d=w9244e4fd1a0b44e69c8e3b167813dd97&csf=1&web=1&e=db9JUG) staat hoe er een Android build gemaakt moet worden.
 
 Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. Er wordt gemerged door Menno Weerman. Als Menno niet beschikbaar is spreken de developers die er wel zijn af wat er zal gaan gebeuren.
 
