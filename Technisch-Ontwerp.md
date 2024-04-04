@@ -3,4 +3,6 @@
 ## Technisch ontwerp, gebruik kopjes en ga er dieper op in met ook plaatjes en meer informatie (alle informatie van een feature).
 ## Als het meer tijd kost om het uit te leggen dan het te maken dan hoeft het niet in het technisch ontwerp.
 
-####################### 
+## Point information
+
+### BP_PointOfInterest
