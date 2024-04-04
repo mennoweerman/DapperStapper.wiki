@@ -18,11 +18,15 @@
 
 ## Widgets
 ### WBP_AnswerButton
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ee5cf8c0-9027-49d5-8753-67579463495a)
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a1b4556d-0671-445f-bc10-7e69099759cd)
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9e9d836c-baa6-4cdb-8850-e4b7a5712f59)
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/23125c41-798e-489d-90fa-92ac859b0563)
+(Graag openen in nieuw tabblad)
 
 ### WBP_CloseButton
 
@@ -48,7 +52,8 @@ Geen code.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a2ce3304-c7b4-408c-9a75-fa57041a4a07)
 
-Geen code.
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/87d3fecc-d76e-4c63-ae11-84be23df08ef)
+
 
 
 # Point Information
