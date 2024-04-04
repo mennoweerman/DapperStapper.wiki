@@ -2,6 +2,6 @@
 
 Welkom bij OostQuest! 
 
-OostQuest is een game waarbij je door de dapperbuurt heen loopt, naar locaties heengaat, dingen daarover leert en uiteindelijk collectibles verzamelt.
+OostQuest is een game waarbij je door de dapperbuurt heen loopt, naar locaties heengaat, nieuwe feiten leert over de locaties en uiteindelijk collectibles verzamelt.
   
 De klant wil met deze game collega's kennis laten maken met de omgeving van Amsterdam Oost.
