@@ -9,7 +9,9 @@ Developers maken voor hun features "feature" branches aan. Dit doen zij in Sourc
 Artists maken aan het begin van het project voor zichzelf een "art" branch aan. Dit is waar ze gedurende het hele project hun werk op doen. Hier maken ze ook een eigen level in aan. Deze word niet meegenomen bij het mergen met develop.
 
 ## Mergen
-Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. Er wordt gemerged door Menno Weerman.
+Voordat er een pull request wordt aangemaakt, moet er eerst worden getest op een Android apparaat. Dit betekent dus dat er een Android build wordt gemaakt en op een apparaat wordt gezet.
+
+Wanneer een feature af is, wordt er een pull request aangemaakt en kijken alle andere developers ernaar voor een code review (behalve in bijzondere gevallen zoals ziekte). Uitzonderingen worden toegepast in overleg met de andere developers. Er wordt gemerged door Menno Weerman. Als Menno niet beschikbaar is spreken de developers die er wel zijn af wat er zal gaan gebeuren.
 
 Bij het mergen van developer branches letten wij erop dat alle features nog goed werken, of de code conventies gevolgd zijn, dat de performance van een build op het gewenste platform nog goed is indien het een feature is die daar invloed op kan hebben en dat er geen merge conflicts zijn.
 
