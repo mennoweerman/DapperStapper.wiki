@@ -6,47 +6,66 @@ Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als e
 ## Inspector
 ### QuizManager Quiz Settings
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
+
 De instellingen van de quiz in de inspector. Hier zie je de locaties (Dappermarkt, Brandweer) en daaronder de quizvragen ("Hoe veel dagen in de week is de Dappermarkt open?", "Kun je op de Dappermarkt ook vis kopen?") en weer eronder de antwoorden ("Ja", "Nee") en of het het goede antwoord is of niet. Daarna zie je een variabele genaamd "Collectable", dit is een mesh variabele waar je de collectable in kan zetten die de speler krijgt na het goed beantwoorden van de bijbehorende quiz. Ook zie je hier een boolean onder waar bijgehouden wordt of de speler deze collectable al heeft.
 
 ## Structures
 ### S_QuizAnswer
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b6497458-2e73-449a-8eb8-b9cd6c9540a4)
+
 Dit is een structure die bestaat uit een Text en een Boolean. De Text is voor het antwoord op een vraag, en de Boolean is om aan te geven of het een correct antwoord is of niet.
 
 ### S_QuizQuestion
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/dae73ce3-a413-4a32-b504-6009d4503046)
+
 Dit is een structure die bestaat uit een Text en een lijst van S_QuizAnswer structures. Hij is ervoor om als Text de quizvraag in te kunnen voeren en daarna een lijst van mogelijke antwoorden in te kunnen stellen.
 
 ### S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/865bcf95-b480-483f-b3ab-418bcf635c04)
+
 Dit is een structure die bestaat uit een lijst van S_QuizQuestion structures, een mesh voor de collectable en een boolean of de speler wel of niet al de collectable heeft gekregen. Dit zijn de waardes die nodig zijn om de quiz goed in te kunnen stellen.
 
 ## Function Libraries
 ### FL_WidgetFunctions
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/064268e4-80a1-4bd9-beb3-c2bfd3705589)
+
 Dit is een functie die gebruikt wordt om meerdere widgets vanuit een lijst van het scherm te verwijderen. Dit gebruik ik omdat ik meerdere widgets wou weghalen, maar ze refereerden naar elkaar, dus moest ik het van buitenaf doen omdat ze anders elkaar moesten gaan verwijderen en dat moet niet hun verantwoordelijkheid worden. De reden dat het in een functie library zit is omdat het een hele generieke functie is die niet per sé op één specifieke plek hoeft. Nu kan het makkelijk vanuit overal aangeroepen worden.
 
 ## Blueprints
 ### BP_QuizManager
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/7772eaa8-cb2e-4b34-8432-e17bb9c8c6df)
+
 De verschillende variabelen in de BP_QuizManager.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/9a4f2f9f-5514-4baa-b4b0-cf88761b2bbf)
+
 Het zetten van een referentie naar de speler.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/35226183-5fee-45a1-af5a-0391769f68a6)
+
 Aan de linker kant zie je de Start Rotating Collectable functie waardoor de collectable gaat draaien op het scherm. Hij start een timer die gebruik maakt van een variabele genaamd Rotation Interval, dat is hoe lang de timer duurt. Hij staat op looping, dat betekend dat hij elke keer opnieuw afspeelt. Vervolgens voegt hij een rotatie toe aan de Z as van de collectable, dit met behulp van een variabele genaamd Rotation Speed. 
 
 Rechts zie je de StartShrinkingCollectable functie voor het laten krimpen van de collectable wanneer de speler hem aantikt. Dit lijkt heel erg op de functie van het draaien. Het voegt langzaam een rotatie toe, maar hierover zie je meer in een latere screenshot.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/618737f7-d66d-46ea-ac28-9d893af0c96c)
+
 De Start Quiz functie is de functie die de quiz goed opzet. Hij bekijkt eerst welke vraag er aan de beurt is, en maakt een widget hiervoor aan. Vervolgens loopt hij door alle antwoorden heen die daar bij horen, en voegt ze als knoppen toe aan het menu.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/133fef6e-5528-4e14-b938-6ef93820e31b)
+
+De functie Question Answered Correctly is wat er uitgevoerd word om naar de volgende vraag of het einde van de quiz te gaan. Eerst wordt er gekeken welke collectable er bij de huidige quiz hoort, vervolgens word er gekeken of er nog een vraag is en het oude quizmenu wordt verwijdert. Voor de volgende stappen, zie de afbeelding hier onder a.u.b.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/0b267453-2d8e-441f-b480-f1856eaf7ec9)
 
+Als er een volgende vraag is, gaat hij de "Start Quiz" functie opnieuw aanroepen. Zo niet, gaat hij de collectable op het scherm zetten met een widget erbij die zegt "Gefeliciteerd, je hebt <collectable naam> gevonden!" of "Je hebt <collectable naam> al in je verzameling.", afhankelijk van of de speler het al een keer heeft afgerond of niet. Ook begint hij met het draaien van de collectable.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/a738d193-ddac-4d35-ab86-9e8820966a50)
+
+De functie Shrink Collectable Function (hij heet ...Function omdat er al een event is genaamd Shrink Collectable) zorgt ervoor dat de collectable langzaam krimpt. Hij haalt eerst de tekst weg die onder de collectable staat. Vervolgens kijkt hij of de schaal van de collectable nog groter is dan 0. Zo ja, dan krimpt hij hem verder, door de waarde van de variabele "Shrink Speed" van de schaal af te trekken. Voor de volgende stap, zie de afbeelding hieronder a.u.b.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b01e2314-670a-49bd-b71a-fb99ee021f6c)
+
+Zo nee, haalt hij de collectable weer van het scherm af en zet de schaal terug naar 1 voor de volgende keer dat een collectable wordt laten zien. 
 
 ## Widgets
 ### WBP_AnswerButton
