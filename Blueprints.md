@@ -32,10 +32,16 @@ Struct met een building mesh van het gebouw en een array aan slide informatie
 ## WBP_PointInformation (Widget)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c5979774-4d78-4dbd-95a3-298aaf515dc9)
 
-Sets the quiz manager and character references, loading the info of the first slide and hiding the previous button. 
+Sets de quiz manager en character references, laad de info van de eerste slide en haal de "vorige" knop weg. 
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/59a540fe-d1a9-4d44-80fa-0870e580e1f6)
+
+Laad de information mesh en visibility en set de info text naar de volgende.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/791bb587-75de-4d35-885c-d0df3d90e58c)
+
+Wanneer de volgende knop ingedrukt is, Laat de "vorige" knop zien. Wanneer de huidige index niet hetzelfde is als de laatste index, laad de info van de volgende slide en anders start de quiz event.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/5fc4771e-979f-4a6a-8723-3489977f9c16)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/44e91a3a-83c9-4a28-844c-fd628ad844a0)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2caf9fa4-2bc8-4082-af40-296a4291cf01)
