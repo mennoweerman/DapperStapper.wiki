@@ -30,7 +30,7 @@ Sprint 3 - Coming soon
 
 [4:00 Er stond een kruisje op het scherm, maar die viel niet op.](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=240) Hier gaan we voor nu niks mee doen, aangezien het geen hoofdzaak is en het bij een andere User Test wel de gebruiker is opgevallen, dus we denken dat het niet nodig is om deze nog meer zichtbaar te maken.
 
-[4:10 "Is er een collectable?":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=250) Het was niet helemaal duidelijk dat er een collectable te krijgen was. In de toekomst zullen we een soort beschrijving op de laatste slide zetten van de informatie dat je de quiz kan gaan doen om een collectable te krijgen. 
+[4:10 "Is er een collectable?":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=250) Het was niet helemaal duidelijk dat er een collectable te krijgen was. In de toekomst zullen we ergens neerzetten dat je een collectable kan krijgen. 
 
 ### Video 2
 
