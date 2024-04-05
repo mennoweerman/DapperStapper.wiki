@@ -22,8 +22,12 @@ Enum waarin alle locaties staan voor alle Points of Interest
 ## S_Info (Struct)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
 
+Struct met een mascot pose mesh en slide text voor alle info per slide
+
 ## S_LocationInfo (Struct)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/2dab1b9e-8c2c-40d3-aea2-9112b7e3eeeb)
+
+Struct met een building mesh van het gebouw en een array aan slide informatie
 
 ## WBP_PointInformation (Widget)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/ebbfae15-21d4-46d8-9e6f-b1aef152daa4)
