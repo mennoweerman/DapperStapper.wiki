@@ -5,6 +5,7 @@ Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als e
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
 Hier zorg ik ervoor dat op de construct de mesh van het gebouw correct word laten zien.
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/d34a74d2-f054-4378-9664-306f50ada283)
+
 Hier zet ik een referentie naar de quiz manager van patricia
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/4f08d821-d0f6-4653-b47a-2dcc35352698)
 
