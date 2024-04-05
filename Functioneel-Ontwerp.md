@@ -1,1 +1,20 @@
-# ⚠️ Feedback: In het Functioneel Ontwerp verwacht ik heel concreet wat er gebeurd in de game, bijv. Als ik links of rechts op het scherm druk beweegt mijn character links of rechts. Basically, als je dat functioneel ontwerp aan mij geeft, moet ik het na kunnen bouwen zonder vragen omdat ik weet hoe alles werkt. ⚠️ 
+## Informatiepunten
+Als je de game opent, sta je in de wereld. Je hebt voor je een 3D object staan, momenteel in de vorm van een cone. Dit representeerd een punt om informatie over te krijgen. Als je daar op tikt, krijg je een 2D menu op het scherm. Dit menu heeft onder aan het scherm text waarin informatie staat over het punt waar je op hebt geklikt. Ook zit er op de eerste pagina rechtsonder een "verder" knop en links onder nog niks. Rechtsboven staat altijd een kruisje. Als je hierop drukt gaan de menu's die open staan dicht. Je kunt weer starten door weer op de cone te tikken. De voortgang in de uitleg of quiz is niet opgeslagen, dus je begint opnieuw.
+
+Als je op de verder knop drukt, kom je bij de tweede pagina van informatie. Er is een andere tekst aan informatie, en er is een "terug" knop bij gekomen linksonder in het scherm. Als je hierop tikt, ga je terug naar de vorige pagina en zie je hem weer precies zoals hierboven begin omschreven. Als je op verder tikt, kom je uiteindelijk aan het einde van de uitleg. De hoeveelheid informatiepagina's kan aangepast worden in de editor. 
+
+Als je bij de laatste bent aangekomen, zie je dat de "volgende" knop rechtsonder op het scherm is verandert naar "start quiz". 
+
+## Quiz
+
+Als je op "start quiz" tikt, krijg je de eerste quizvraag te zien. Deze bestaat uit de vraag zelf, daaronder een aantal antwoorden waarvan de hoeveelheid ook kan verschillen. Ook staat er rechtsboven weer een kruisje om de menu's op het scherm af te sluiten. 
+
+Om een quizvraag te beantwoorden, tik je op een van de antwoorden. De achtergrond van dat antwoord wordt vervolgens rood of groen, afhankelijk van of het klopt of niet. Je kunt zoveel foute antwoorden aantikken als je maar wilt, de quiz zal niet verder gaan tot en met de speler het juiste antwoord heeft aangetikt. Als je over een knop die nog niet aangetikt is hovert, zie je dat hij iets lichter van kleur wordt. Als je over een rode of groene knop heen hovert, blijft hij dezelfde tint rood of groen.
+
+Indien je het juiste antwoord hebt aangetikt, gaat er een korte wachttijd van 0,7 seconden beginnen en daarna zal de quiz verder gaan naar de volgende vraag. Deze ziet er het zelfde uit, alleen de vraag en de mogelijke antwoorden zijn anders. 
+
+Nadat je de laatste vraag goed hebt beantwoord, krijg je een collectable op het scherm.
+
+## Collectable
+
+Je krijgt aan het einde van iedere quiz een collectable, in de vorm van een object wat goed bij de locatie past waar je informatie over hebt ontvangen. Als je de laatste quizvraag goed hebt beantwoord, zie je de bijbehorende collectable in het midden van het scherm verschijnen. Deze draait langzaam op zijn plek rond, zodat de speler hem goed kan zien. 
