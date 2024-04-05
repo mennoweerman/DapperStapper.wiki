@@ -2,6 +2,28 @@
 
 Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als een plaatje lastig te lezen is, graag openen in een nieuw tabblad!**
 
+# Point Information
+## BP_PointOfInterest (Blueprint)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/4f08d821-d0f6-4653-b47a-2dcc35352698)
+
+## E_LocationEnum (Enum)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/22c158a8-30a8-485f-af70-485205d96776)
+
+## S_Info (Struct)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
+
+## S_LocationInfo (Struct)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/2dab1b9e-8c2c-40d3-aea2-9112b7e3eeeb)
+
+## WBP_PointInformation (Widget)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/ebbfae15-21d4-46d8-9e6f-b1aef152daa4)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/59a540fe-d1a9-4d44-80fa-0870e580e1f6)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/791bb587-75de-4d35-885c-d0df3d90e58c)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/5fc4771e-979f-4a6a-8723-3489977f9c16)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/44e91a3a-83c9-4a28-844c-fd628ad844a0)
+![image](https://github.com/mennoweerman/OostQuest/assets/70953228/b306ce28-7b8a-4d21-9c04-f786ef66ee88)
+
 # Quiz
 ## Structures
 ### S_QuizAnswer
@@ -137,25 +159,3 @@ De variabelen, de Text is waar de quizvraag in staat.
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/87d3fecc-d76e-4c63-ae11-84be23df08ef)
 
 De Add Button functie is een functie om de antwoorden van de quiz als knoppen toe te voegen op de quiz wanneer hij op het scherm aangemaakt wordt.
-
-# Point Information
-## BP_PointOfInterest (Blueprint)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/4f08d821-d0f6-4653-b47a-2dcc35352698)
-
-## E_LocationEnum (Enum)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/22c158a8-30a8-485f-af70-485205d96776)
-
-## S_Info (Struct)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
-
-## S_LocationInfo (Struct)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/2dab1b9e-8c2c-40d3-aea2-9112b7e3eeeb)
-
-## WBP_PointInformation (Widget)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/ebbfae15-21d4-46d8-9e6f-b1aef152daa4)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/59a540fe-d1a9-4d44-80fa-0870e580e1f6)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/791bb587-75de-4d35-885c-d0df3d90e58c)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/5fc4771e-979f-4a6a-8723-3489977f9c16)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/44e91a3a-83c9-4a28-844c-fd628ad844a0)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/b306ce28-7b8a-4d21-9c04-f786ef66ee88)
