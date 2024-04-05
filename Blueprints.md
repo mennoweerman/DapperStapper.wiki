@@ -10,8 +10,6 @@ Hier zorg ik ervoor dat op de construct de mesh van het gebouw correct word late
 
 Hier zet ik een referentie naar de quiz manager van patricia
 
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/4f08d821-d0f6-4653-b47a-2dcc35352698)
-
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/fb67bdb1-4c4d-4e30-8e60-e3c3848a56d1)
 
 Als er op het gebouw klikt, dan zal een keer als de informatie gevonden word een referentie van het punt doorgegeven aan de quizmanager. En dan word de point information widget gemaakt en aan het scherm toegevoegd.
