@@ -3,12 +3,6 @@
 Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als een plaatje lastig te lezen is, graag openen in een nieuw tabblad!**
 
 # Quiz
-## Inspector
-### QuizManager Quiz Settings
-![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
-
-De instellingen van de quiz in de inspector. Hier zie je de locaties (Dappermarkt, Brandweer) en daaronder de quizvragen ("Hoe veel dagen in de week is de Dappermarkt open?", "Kun je op de Dappermarkt ook vis kopen?") en weer eronder de antwoorden ("Ja", "Nee") en of het het goede antwoord is of niet. Daarna zie je een variabele genaamd "Collectable", dit is een mesh variabele waar je de collectable in kan zetten die de speler krijgt na het goed beantwoorden van de bijbehorende quiz. Ook zie je hier een boolean onder waar bijgehouden wordt of de speler deze collectable al heeft.
-
 ## Structures
 ### S_QuizAnswer
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b6497458-2e73-449a-8eb8-b9cd6c9540a4)
@@ -27,12 +21,21 @@ Dit is een structure die bestaat uit een lijst van S_QuizQuestion structures, ee
 
 ## Function Libraries
 ### FL_WidgetFunctions
+Dit is een Function Library voor functies die met widgets te maken hebben.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/064268e4-80a1-4bd9-beb3-c2bfd3705589)
 
 Dit is een functie die gebruikt wordt om meerdere widgets vanuit een lijst van het scherm te verwijderen. Dit gebruik ik omdat ik meerdere widgets wou weghalen, maar ze refereerden naar elkaar, dus moest ik het van buitenaf doen omdat ze anders elkaar moesten gaan verwijderen en dat moet niet hun verantwoordelijkheid worden. De reden dat het in een functie library zit is omdat het een hele generieke functie is die niet per sé op één specifieke plek hoeft. Nu kan het makkelijk vanuit overal aangeroepen worden.
 
 ## Blueprints
 ### BP_QuizManager
+
+De QuizManager is een object wat altijd in de wereld staat en de functionaliteiten van de quiz aanroept. Ook slaat het de data van de quiz op en is het het object waarop de developer alles van de quiz (zoals de vragen en collectables) in kan stellen.
+
+![image](https://github.com/mennoweerman/OostQuest/assets/54790202/f7bea3fc-bb24-41f7-a802-3452ef961fa0)
+
+De instellingen van de quiz in de inspector. Hier zie je de locaties (Dappermarkt, Brandweer) en daaronder de quizvragen ("Hoe veel dagen in de week is de Dappermarkt open?", "Kun je op de Dappermarkt ook vis kopen?") en weer eronder de antwoorden ("Ja", "Nee") en of het het goede antwoord is of niet. Daarna zie je een variabele genaamd "Collectable", dit is een mesh variabele waar je de collectable in kan zetten die de speler krijgt na het goed beantwoorden van de bijbehorende quiz. Ook zie je hier een boolean onder waar bijgehouden wordt of de speler deze collectable al heeft.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/7772eaa8-cb2e-4b34-8432-e17bb9c8c6df)
 
 De verschillende variabelen in de BP_QuizManager.
@@ -71,6 +74,8 @@ Zo nee, haalt hij de collectable weer van het scherm af en zet de schaal terug n
 
 ### WBP_AnswerButton
 
+De AnswerButton is een knop voor het antwoord van een quiz. Meerdere van deze worden aangemaakt op het quizmenu zodat de gebruiker er een aan kan klikken.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ee5cf8c0-9027-49d5-8753-67579463495a)
 
 De variabelen in deze widget. Pressed Color Correct & Pressed Color Incorrect zijn de kleuren die de knop heeft nadat je erop heb geklikt. Time Between Questions is de wachttijd die de speler krijgt als hij een vraag goed beantwoord heeft tot dat de volgende vraag komt.
@@ -93,6 +98,8 @@ Het On Clicked event verandert de kleur van de knop daadwerkelijk nadat er op ge
 
 ### WBP_CloseButton
 
+Dit is de sluitknop. Hiermee kun je een menu ten allen tijde sluiten.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/ccf7fcff-251e-4f4d-b964-04ba5bb6748e)
 
 Dit is hoe de widget is opgezet in de designer.
@@ -105,15 +112,19 @@ Bij de On Clicked reset hij of je op een Point Of Interest kan klikken, verwijde
 
 ### WBP_CollectableAcquired
 
+De CollectableAcquired widget is een menu wat tevoorschijn komt wanneer je een collectable hebt ontvangen door de quiz af te ronden. Als je hem nog niet had, staat er een felicitatie. Als je hem wel al had, staat dat er bij. 
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e5e441e3-0e9b-4e39-8193-d4e0bebb261c)
 
 Dit is hoe de widget is opgezet in de designer.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/e1e077a9-b93a-4383-bcca-2fff01b4dca2)
 
-De varabelen, de Tekst is waar de melding in staat die je ziet wanneer je een collectable krijgt.
+De variabelen, de Tekst is waar de melding in staat die je ziet wanneer je een collectable krijgt.
 
 ### WBP_QuizMenu
+
+Het quizmenu is het menu waar de quizvraag en de antwoorden die daarbij horen op staan.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/d649b132-f922-4a43-95e4-53ce03f4ed81)
 
@@ -125,7 +136,7 @@ De variabelen, de Text is waar de quizvraag in staat.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/87d3fecc-d76e-4c63-ae11-84be23df08ef)
 
-
+De Add Button functie is een functie om de antwoorden van de quiz als knoppen toe te voegen op de quiz wanneer hij op het scherm aangemaakt wordt.
 
 # Point Information
 ## BP_PointOfInterest (Blueprint)
