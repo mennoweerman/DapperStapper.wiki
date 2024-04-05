@@ -43,10 +43,20 @@ Laad de information mesh en visibility en set de info text naar de volgende.
 Wanneer de volgende knop ingedrukt is, Laat de "vorige" knop zien. Wanneer de huidige index niet hetzelfde is als de laatste index, laad de info van de volgende slide en anders start de quiz event.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/5fc4771e-979f-4a6a-8723-3489977f9c16)
+
+Als de terugknop is ingedrukt, haal 1 van de index af. Als de index minder dan 1 is dan haal je de terugknop weg en laad je de info van de eerste slide. Anders laad je de info van de bijbehorende slide.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/44e91a3a-83c9-4a28-844c-fd628ad844a0)
+
+Als het event is gecalled, gebaseerd op de boolean zet de enabled boolean en de visibility boolean.
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2caf9fa4-2bc8-4082-af40-296a4291cf01)
 
+Start een event wat de quiz begint bij de eerste vraag, zet de info mesh leeg en haal de widget weg.
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/b306ce28-7b8a-4d21-9c04-f786ef66ee88)
+
+Als de huidige index niet hetzelfde is als de laatste index zegt de text next, anders start quiz.
 
 # Quiz
 ## Structures
