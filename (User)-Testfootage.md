@@ -14,7 +14,7 @@ Als je wat zou veranderen, wat zou dat dan zijn?
 # User Test Video's
 De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted" gezet zodat alleen mensen met een link ernaartoe ze kunnen bekijken. Ze staan ingedeeld in afspeellijsten zodat de User Tests per sprint goed terug te vinden zijn. 
 
-Sprint 1 - Coming soon
+[Sprint 1](https://youtube.com/playlist?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&feature=shared)
 
 Sprint 2 - Coming soon
 
@@ -22,10 +22,25 @@ Sprint 3 - Coming soon
 
 # Feedback
 
-## Sprint 1 - Coming soon
+## Sprint 1
 
-### Video X: 
-[Timestamp][wat de feedback was][wat we eraan (gaan) doen]
+### Video 1: 
+
+[2:00 "Uhm, oh, hier onderin heb je nu tekst":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=120) de tekst staat niet duidelijk genoeg in het beeld. Bij de eerste keer spelen was het namelijk helemaal niet opgevallen, en bij de tweede keer wel. Om dat te verbeteren zullen we het iets duidelijker op het scherm zetten.
+
+[4:00 Er stond een kruisje op het scherm, maar die viel niet op.](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=240) Hier gaan we voor nu niks mee doen, aangezien het geen hoofdzaak is en het bij een andere User Test wel de gebruiker is opgevallen, dus we denken dat het niet nodig is om deze nog meer zichtbaar te maken.
+
+[4:10 "Is er een collectable?":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=250) Het was niet helemaal duidelijk dat er een collectable te krijgen was. In de toekomst zullen we een soort beschrijving op de laatste slide zetten van de informatie dat je de quiz kan gaan doen om een collectable te krijgen. 
+
+### Video 2
+
+[3:37 "Ik zag dat het kruisje je was opgevallen, wat was het plan daar achter?":](https://youtu.be/Zelf2ABmlVw?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=217) De speler was op zoek naar meer informatie, door de quiz te sluiten en rond te gaan kijken. Ik vermoed dat het in de toekomst duidelijker wordt wanneer de speler eerst de uitleg krijgt te lezen die hij nodig heeft om de quiz te kunnen beantwoorden.
+
+[4:55 "Ik zou er zelf een beetje meer kleur aan toevoegen": ](https://youtu.be/Zelf2ABmlVw?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=295) De collectable is momenteel alleen een placeholder, dus dit komt goed.
+
+### Video 3
+
+[1:40 "Ik zou verwachten dat het (oppakken van de collectable) misschien niet voor iedereen zo logisch zou zijn":](https://www.youtube.com/watch?v=qRSZT5VJI7I&list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&index=3) Er moet een soort van outline of melding komen op het scherm voor de gebruiker dat het nog duidelijker is dat ze op de collectable kunnen tikken om hem in ontvangst te nemen. 
 
 ## Sprint 2 - Coming soon
 
