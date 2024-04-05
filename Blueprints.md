@@ -30,11 +30,13 @@ Struct met een mascot pose mesh en slide text voor alle info per slide
 Struct met een building mesh van het gebouw en een array aan slide informatie
 
 ## WBP_PointInformation (Widget)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/ebbfae15-21d4-46d8-9e6f-b1aef152daa4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c5979774-4d78-4dbd-95a3-298aaf515dc9)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/59a540fe-d1a9-4d44-80fa-0870e580e1f6)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/791bb587-75de-4d35-885c-d0df3d90e58c)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/5fc4771e-979f-4a6a-8723-3489977f9c16)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/44e91a3a-83c9-4a28-844c-fd628ad844a0)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2caf9fa4-2bc8-4082-af40-296a4291cf01)
+
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/b306ce28-7b8a-4d21-9c04-f786ef66ee88)
 
 # Quiz
