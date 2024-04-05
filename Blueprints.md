@@ -17,6 +17,8 @@ Als er op het gebouw klikt, dan zal een keer als de informatie gevonden word een
 ## E_LocationEnum (Enum)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/22c158a8-30a8-485f-af70-485205d96776)
 
+Enum waarin alle locaties staan voor alle Points of Interest 
+
 ## S_Info (Struct)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
 
