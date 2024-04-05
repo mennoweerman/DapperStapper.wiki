@@ -26,3 +26,5 @@ Onze daily stand-ups en stand-downs doen wij elke dag rond 9:30 en 15:30. Na het
 [Sprint 1](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/Notulen/NotulenSprintPlanning.docx?d=wfc4cc37c0afe47a08bbfd545dc47e7a0&csf=1&web=1&e=gomkPA)
 
 ## Notulen Sprint Retrospectives
+
+[Sprint 1](https://mediacollegeamsterdam.sharepoint.com/:b:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/Notulen/NotulenSprintRetrospective.pdf?csf=1&web=1&e=dWZzfh)
