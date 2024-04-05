@@ -26,9 +26,9 @@ Sprint 3 - Coming soon
 
 ### Video 1: 
 
-[2:00 "Uhm, oh, hier onderin heb je nu tekst":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=120) de tekst staat niet duidelijk genoeg in het beeld. Bij de eerste keer spelen was het namelijk helemaal niet opgevallen, en bij de tweede keer wel. Om dat te verbeteren zullen we het iets duidelijker op het scherm zetten.
+[2:00 "Uhm, oh, hier onderin heb je nu tekst":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=120) de tekst staat niet duidelijk genoeg in het beeld. Bij de eerste keer spelen was het namelijk helemaal niet opgevallen, en bij de tweede keer wel. Om dat te verbeteren zullen we het iets duidelijker op het scherm zetten. [To-Do](https://trello.com/c/wpw9nHwf/57-74-tekst-als-je-een-collectable-ontvangt-duidelijker-op-het-scherm-zetten)
 
-[4:00 Er stond een kruisje op het scherm, maar die viel niet op.](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=240) Hier gaan we voor nu niks mee doen, aangezien het geen hoofdzaak is en het bij een andere User Test wel de gebruiker is opgevallen, dus we denken dat het niet nodig is om deze nog meer zichtbaar te maken.
+[4:00 Er stond een kruisje op het scherm, maar die viel niet op.](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=240) Deze gaan we op een betere plek op het scherm zetten. [To-Do](https://trello.com/c/YaNm2ug1/58-115-kruisje-om-de-quiz-te-sluiten-op-een-betere-plek-van-het-scherm-zetten)
 
 [4:10 "Is er een collectable?":](https://youtu.be/3N9eRBJF9KI?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=250) Het was niet helemaal duidelijk dat er een collectable te krijgen was. In de toekomst zullen we ergens neerzetten dat je een collectable kan krijgen. 
 
@@ -36,11 +36,11 @@ Sprint 3 - Coming soon
 
 [3:37 "Ik zag dat het kruisje je was opgevallen, wat was het plan daar achter?":](https://youtu.be/Zelf2ABmlVw?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=217) De speler was op zoek naar meer informatie, door de quiz te sluiten en rond te gaan kijken. Ik vermoed dat het in de toekomst duidelijker wordt wanneer de speler eerst de uitleg krijgt te lezen die hij nodig heeft om de quiz te kunnen beantwoorden.
 
-[4:55 "Ik zou er zelf een beetje meer kleur aan toevoegen": ](https://youtu.be/Zelf2ABmlVw?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=295) De collectable is momenteel alleen een placeholder, dus dit komt goed.
+[4:55 "Ik zou er zelf een beetje meer kleur aan toevoegen": ](https://youtu.be/Zelf2ABmlVw?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&t=295) De collectable is momenteel alleen een placeholder, dus dit komt goed. [To-Do](https://trello.com/c/8EA9Bylz/37-73-art-voor-collectables-maken)
 
 ### Video 3
 
-[1:40 "Ik zou verwachten dat het (oppakken van de collectable) misschien niet voor iedereen zo logisch zou zijn":](https://www.youtube.com/watch?v=qRSZT5VJI7I&list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&index=3) Er moet een soort van outline of melding komen op het scherm voor de gebruiker dat het nog duidelijker is dat ze op de collectable kunnen tikken om hem in ontvangst te nemen. 
+[1:40 "Ik zou verwachten dat het (oppakken van de collectable) misschien niet voor iedereen zo logisch zou zijn":](https://www.youtube.com/watch?v=qRSZT5VJI7I&list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&index=3) Er moet een soort van outline of melding komen op het scherm voor de gebruiker dat het nog duidelijker is dat ze op de collectable kunnen tikken om hem in ontvangst te nemen. [To-Do](https://trello.com/c/YAEFoMYP/59-75-outline-material-om-de-collectable-heen)
 
 ## Sprint 2 - Coming soon
 
