@@ -193,3 +193,8 @@ De variabelen, de Text is waar de quizvraag in staat.
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/87d3fecc-d76e-4c63-ae11-84be23df08ef)
 
 De Add Button functie is een functie om de antwoorden van de quiz als knoppen toe te voegen op de quiz wanneer hij op het scherm aangemaakt wordt.
+
+# Game Intro
+## WBP_GameIntro (Widget)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c4e09c8c-8baf-4dad-a788-cf1f021cb8ab)
+Dit zet de variabelen en zorgt ervoor dat de eerste slide van het intro wordt laten zien.
