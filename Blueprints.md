@@ -203,4 +203,9 @@ Dit zet de variabelen en zorgt ervoor dat de eerste slide van het intro wordt la
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c503aab9-1aee-4445-88b0-9aa713713064)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/251ebed5-6dc3-4358-9d37-60f745cfdd74)
-Dit laad de informatie in met de juiste pose van pieter paaltje, en zorgt ervoor dat de informatie tekst letter voor letter getypt wordt. 
+Dit laadt de informatie in met de juiste pose van pieter paaltje, en zorgt ervoor dat de informatie tekst letter voor letter getypt wordt. 
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8f7f8f8f-08f5-447a-b8ba-bf1dd027fac5)
+Sets boolean that handles the visibility and interaction of the previous button
+
+
