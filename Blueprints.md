@@ -196,5 +196,7 @@ De Add Button functie is een functie om de antwoorden van de quiz als knoppen to
 
 # Game Intro
 ## WBP_GameIntro (Widget)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c4e09c8c-8baf-4dad-a788-cf1f021cb8ab)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/47280522-f92a-4daa-a026-974092f855aa)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e739383b-364e-4375-b601-f282e6b973cb)
+
 Dit zet de variabelen en zorgt ervoor dat de eerste slide van het intro wordt laten zien.
