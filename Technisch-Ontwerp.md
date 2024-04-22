@@ -33,7 +33,7 @@ Als je vervolgens bij de tweede afbeelding kijkt, zie je een branch (true of fal
 
 Aan het einde van deze functie roep ik het langzaam draaien van de collectable aan.
 
-### GPS
+## GPS
 
 Het originele plan was om de GPS te gebruiken om de positie van de speler te bepalen in Amsterdam. Helaas werkt deze feature compleet niet in Unreal 5.  
 
