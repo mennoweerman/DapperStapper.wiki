@@ -39,4 +39,15 @@ Het originele plan was om de GPS te gebruiken om de positie van de speler te bep
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/c8c12284-639d-4e3e-9825-e94f3a810011)
   
-In principe zijn deze nodes nodig om de GPS werkend te krijgen in Unreal. En dit werkt ook, alleen maar voor 1 frame in plaats van dat die blijft updaten aan de hand van de init location services node.  
+In principe zijn deze nodes nodig om de GPS werkend te krijgen in Unreal. En dit werkt ook, alleen maar voor 1 frame in plaats van dat die blijft updaten aan de hand van de init location services node. Na een paar weken stoeien met verschillende settings in Unreal en packages in Android Studio, heb ik besloten om Unreal 4 te compilen (Epic heeft geen Linux builds voor Unreal 4 die je kant en klaar kan downloaden).  
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/68cb5dd1-e365-4381-a281-a1b2691548f9)
+Android versies  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0b936ace-2f81-4a2c-97a3-d2d028104234)
+Android SDK versies  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/79eeebb4-5bbe-4c27-9444-5e0050a3ad1a)
+NDK versies  
+
+
+
+
