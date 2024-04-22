@@ -49,7 +49,8 @@ Android SDK versies
 NDK versies  
 
 De instructies op de webpagina waren makkelijk genoeg te volgen om te compilen, maar ik kwam bij een probleem toen ik de make command wou draaien, want die package stond niet op mijn apparaat. Zou in principe makkelijk genoeg te installeren zijn met pacman, de package manager, maar dat ging niet soepel.  
-Eerst kreeg ik een error dat de database read only was. Dat was simpel genoeg op te lossen met de command `sudo steamos-readonly disable`.    
+Eerst kreeg ik een error dat de database read only was. Dat was simpel genoeg op te lossen met de command `sudo steamos-readonly disable`.  
+  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/4ebc10e7-7fa0-4ebf-a2ca-0543475cb9a5)  
 Het probleem wat ik daarna kreeg is dat de package manager zei dat de packages corrupt waren. Hier kon ik eerst niet een concreet antwoord op vinden waarom dat was. Wat uiteindelijk bleek is dat ik de keyring moest vullen. De keyring is iets wat pacman gebruikt om te zien of de packages betrouwbaar zijn. Door de command sudo `pacman-key --populate archlinux holo` te draaien kon ik make installeren en de engine compilen.  
   
