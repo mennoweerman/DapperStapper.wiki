@@ -32,3 +32,11 @@ Deze functie heet "Quiz answered correctly", en gebeurt pas wanneer de speler ti
 Als je vervolgens bij de tweede afbeelding kijkt, zie je een branch (true of false) die kijkt of er nog een volgende vraag is. Indien die er wel is, gaat hij een nieuw quizmenu op het scherm zetten via de Start Quiz functie die hierboven is uitgelegd. Zijn er geen vragen meer, dan weet je dat de quiz is afgerond. Er staat een object op de speler, op een kleine afstand voor de camera, waar de mesh van de collectable op wordt gezet. Dit wordt dus nu gedaan. Ook komt er een klein menu onder aan het scherm, hier staat op dat je de collectable hebt gekregen of al had. Hoe dit wordt bepaald, is bij het aanmaken van dat menu, geef ik mee welke tekst erop moet staan. Met behulp van een select node, met de boolean van of je hem wel of niet al hebt, bepaal ik welke tekst er moet komen te staan.
 
 Aan het einde van deze functie roep ik het langzaam draaien van de collectable aan.
+
+### GPS
+
+Het originele plan was om de GPS te gebruiken om de positie van de speler te bepalen in Amsterdam. Helaas werkt deze feature compleet niet in Unreal 5.  
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/c8c12284-639d-4e3e-9825-e94f3a810011)
+  
+In principe zijn deze nodes nodig om de GPS werkend te krijgen in Unreal. En dit werkt ook, alleen maar voor 1 frame in plaats van dat die blijft updaten aan de hand van de init location services node.  
