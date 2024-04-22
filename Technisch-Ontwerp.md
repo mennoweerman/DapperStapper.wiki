@@ -39,7 +39,7 @@ Het originele plan was om de GPS te gebruiken om de positie van de speler te bep
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/c8c12284-639d-4e3e-9825-e94f3a810011)
   
-In principe zijn deze nodes nodig om de GPS werkend te krijgen in Unreal. En dit werkt ook, alleen maar voor 1 frame in plaats van dat die blijft updaten aan de hand van de init location services node. Na een paar weken stoeien met verschillende settings in Unreal en packages in Android Studio, heb ik besloten om Unreal 4 te compilen (Epic heeft geen Linux builds voor Unreal 4 die je kant en klaar kan downloaden).  
+In principe zijn deze nodes nodig om de GPS werkend te krijgen in Unreal. En dit werkt ook, alleen maar voor 1 frame in plaats van dat die blijft updaten aan de hand van de init location services node. Na een paar weken stoeien met verschillende settings in Unreal en packages in Android Studio, heb ik besloten om Unreal 4 te compilen (Epic heeft geen Linux builds voor Unreal 4 die je kant en klaar kan downloaden, https://docs.unrealengine.com/4.27/en-US/SharingAndReleasing/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/).  
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/68cb5dd1-e365-4381-a281-a1b2691548f9)
 Android versies  
@@ -48,6 +48,9 @@ Android SDK versies
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/79eeebb4-5bbe-4c27-9444-5e0050a3ad1a)
 NDK versies  
 
-
-
-
+De instructies op de webpagina waren makkelijk genoeg te volgen om te compilen, maar ik kwam bij een probleem toen ik de make command wou draaien, want die package stond niet op mijn apparaat. Zou in principe makkelijk genoeg te installeren zijn met pacman, de package manager, maar dat ging niet soepel.  
+Eerst kreeg ik een error dat de database read only was. Dat was simpel genoeg op te lossen met de command `sudo steamos-readonly disable`.  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/4ebc10e7-7fa0-4ebf-a2ca-0543475cb9a5)  
+Het probleem wat ik daarna kreeg is dat de package manager zei dat de packages corrupt waren. Hier kon ik eerst niet een concreet antwoord op vinden waarom dat was. Wat uiteindelijk bleek is dat ik de keyring moest vullen. De keyring is iets wat pacman gebruikt om te zien of de packages betrouwbaar zijn. Door de command sudo `pacman-key --populate archlinux holo` te draaien kon ik make installeren en de engine compilen.  
+  
+Nadat de engine compiled was teste ik dezelfde reeks aan nodes die ik in Unreal 5 heb gebruikt en kreeg ik het de 1ste keer werkend. Fijn, dacht ik, op dat punt. Helaas kreeg ik het daarna niet meer werkend. Na een week heb ik besloten om de GPS feature te droppen omdat het te voor te veel problemen en hoofdpijn zorgde.
