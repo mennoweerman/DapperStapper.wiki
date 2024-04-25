@@ -18,3 +18,7 @@ Nadat je de laatste vraag goed hebt beantwoord, krijg je een collectable op het 
 ## Collectable
 
 Je krijgt aan het einde van iedere quiz een collectable, in de vorm van een object wat goed bij de locatie past waar je informatie over hebt ontvangen. Als je de laatste quizvraag goed hebt beantwoord, zie je de bijbehorende collectable in het midden van het scherm verschijnen. Deze draait langzaam op zijn plek rond, zodat de speler hem goed kan zien. Onderin het scherm zie je op een 2D menu staan "Gefeliciteerd! Je hebt <collectable naam> gevonden." of "
+
+## Inventaris
+
+Rechtsboven op het scherm zit een knop waarmee je de inventaris kan openen. Deze knop is alleen zichtbaar als je niet in een quiz of een ander menu zit. Als je erop drukt komt een achtergrond tevoorschijn die de gameplay bedekt en de collectables die je hebt gevonden. Als je in de inventaris zit, kan je op de collectables drukken om meer informatie erover te zien. Wanneer je de inventaris wilt sluiten, druk je op dezelfde knop waarmee je de inventaris opent.
