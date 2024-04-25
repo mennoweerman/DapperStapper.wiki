@@ -234,6 +234,7 @@ Daarna maak ik een event aan die ervoor gaat zorgen dat de collectables op scher
   
 De timeline zorgt ervoor dat de collectables over de tijdspan van 1 seconde groter of kleiner worden. Die collectables staan op de speler onder de collectable holder, dus die vraag ik op met een for each loop. Wanneer de timeline klaar is wordt de plane op invisible gezet als de collectables weggaan. De plane is de achtergrond van de inventaris.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/acc5177a-1afc-4ee1-83d7-5b3af38bc72f)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/4ba23494-615a-4908-94e2-2ae282e7f8d7)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/997c1560-e742-45b8-8649-7bb5d5f941c2)
+
 
 
