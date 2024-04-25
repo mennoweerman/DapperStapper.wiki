@@ -58,7 +58,7 @@ Start een event wat de quiz begint bij de eerste vraag, zet de info mesh leeg en
 
 Als de huidige index niet hetzelfde is als de laatste index zegt de text next, anders start quiz.
 
-# Quiz
+# 📌 Quiz
 ## Structures
 ### S_QuizAnswer
 ![image](https://github.com/mennoweerman/OostQuest/assets/54790202/b6497458-2e73-449a-8eb8-b9cd6c9540a4)
@@ -194,7 +194,7 @@ De variabelen, de Text is waar de quizvraag in staat.
 
 De Add Button functie is een functie om de antwoorden van de quiz als knoppen toe te voegen op de quiz wanneer hij op het scherm aangemaakt wordt.
 
-# Game Intro
+# 📌 Game Intro
 ## WBP_GameIntro (Widget)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/47280522-f92a-4daa-a026-974092f855aa)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e739383b-364e-4375-b601-f282e6b973cb)
@@ -211,7 +211,7 @@ Sets boolean that handles the visibility and interaction of the previous button
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5d33d802-9944-467f-8c2c-cae12c37760a)
 
-# Inventaris
+# 📌 Inventaris
 ## WBP_GameUI
 
 Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
