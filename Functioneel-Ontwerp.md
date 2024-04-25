@@ -17,7 +17,7 @@ Nadat je de laatste vraag goed hebt beantwoord, krijg je een collectable op het 
 
 ## Collectable
 
-Je krijgt aan het einde van iedere quiz een collectable, in de vorm van een object wat goed bij de locatie past waar je informatie over hebt ontvangen. Als je de laatste quizvraag goed hebt beantwoord, zie je de bijbehorende collectable in het midden van het scherm verschijnen. Deze draait langzaam op zijn plek rond, zodat de speler hem goed kan zien. Onderin het scherm zie je op een 2D menu staan "Gefeliciteerd! Je hebt <collectable naam> gevonden." of "
+Je krijgt aan het einde van iedere quiz een collectable, in de vorm van een object wat goed bij de locatie past waar je informatie over hebt ontvangen. Als je de laatste quizvraag goed hebt beantwoord, zie je de bijbehorende collectable in het midden van het scherm verschijnen. Deze draait langzaam op zijn plek rond, zodat de speler hem goed kan zien. Onderin het scherm zie je op een 2D menu staan "Gefeliciteerd! Je hebt (collectable naam) gevonden." of "Je hebt (collectable naam) al in je verzameling."
 
 ## Inventaris
 
