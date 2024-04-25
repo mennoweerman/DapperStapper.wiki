@@ -211,3 +211,9 @@ Sets boolean that handles the visibility and interaction of the previous button
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5d33d802-9944-467f-8c2c-cae12c37760a)
 
+# Inventaris
+## WBP_GameUI
+
+Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/ec7f3fa8-5192-47fe-9939-172b94d0c35a)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/1cb98452-7a90-4eec-8cf9-1510cff408e4)
