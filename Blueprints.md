@@ -225,4 +225,15 @@ Dit stukje code voegt de widget toe aan de viewport zodat het zichtbaar is voor 
   
 ## BP_Inventory
 
+Eerst haal ik references op naar de save manager en de speler.
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f7c0c01f-8686-48bf-8c4b-24f458c3ae76)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e7831dc9-7a8b-437b-8372-62ce8dc64b21)
+  
+Daarna maak ik een event aan die ervoor gaat zorgen dat de collectables op scherm groter of kleiner worden aan de hand van een boolean.
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0bdfb3c9-3a7e-47e8-9e24-4578e85a94c9)
+  
+De timeline zorgt ervoor dat de collectables over de tijdspan van 1 seconde groter of kleiner worden. Die collectables staan op de speler onder de collectable holder, dus die vraag ik op met een for each loop. Wanneer de timeline klaar is wordt de plane op invisible gezet als de collectables weggaan. De plane is de achtergrond van de inventaris.
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/acc5177a-1afc-4ee1-83d7-5b3af38bc72f)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/4ba23494-615a-4908-94e2-2ae282e7f8d7)
+
 
