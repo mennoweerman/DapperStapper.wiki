@@ -33,8 +33,8 @@ Als je de game opstart, kom je op het main menu uit. Hier heb je een knop om de 
 
 ## AutoSave
 
-
+Als je een collectable verzamelt hebt, zal de game opslaan. Dit in verband met als je de game afsluit en dan weer opstart je vanaf je laatste punt waar je was opnieuw beginnen kan. Zodat je niet al je progressie weg bent mocht het spel crashen of perongeluk afgesloten worden.
 
 ## New Game
 
-Als je al een save file hebt, dan heb je op het main menu een knop staan met new game. Als je deze knop indrukt zorgt het ervoor dat jouw oude save file weggegooid word en een nieuwe save file aangemaakt wordt. 
+Als je al een save file hebt, dan heb je op het main menu een knop staan met new game. Als je deze knop indrukt zorgt het ervoor dat jouw oude save file weggegooid word en een nieuwe save file aangemaakt wordt. Hierdoor zou je meerdere keren de game kunnen spelen/gebruiken om mensen voor te stellen aan de dapperbuurt.
