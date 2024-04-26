@@ -37,4 +37,4 @@ Als je een collectable verzamelt hebt, zal de game opslaan. Dit in verband met a
 
 ## New Game
 
-Als je al een save file hebt, dan heb je op het main menu een knop staan met new game. Als je deze knop indrukt zorgt het ervoor dat jouw oude save file weggegooid word en een nieuwe save file aangemaakt wordt. Hierdoor zou je meerdere keren de game kunnen spelen/gebruiken om mensen voor te stellen aan de dapperbuurt.
+Als je al een save file hebt, dan heb je op het main menu een knop staan met new game. Als je deze knop indrukt zorgt het ervoor dat jouw oude save file weggegooid word en een nieuwe save file aangemaakt wordt. Hierdoor zou je meerdere keren de game kunnen spelen/gebruiken om mensen voor te stellen aan de Dapperbuurt.
