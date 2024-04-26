@@ -11,12 +11,6 @@ Wanneer je een error message schrijft, gebruik je de format 'ERROR: (error messa
 ![image](https://github.com/mennoweerman/OostQuest/assets/70643398/c98cf03b-ee75-4280-b5c3-eee4f333b8c7)  
 Voor warnings gebruik je dezelfde format, maar dan met 'WARNING: (message)' en met een gele tekstkleur.
 
-Macro’s worden gebruikt bij functionaliteit waar de blueprint een bepaalde executieorde moet volgen. 
-![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/519b6c38-7f49-495f-a188-c132267eaa09)
-
-Een macro library wordt gebruikt om macro’s op te slaan die je door je hele project wilt hergebruiken.
-![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/3897636e-5226-4e58-86f5-9fb3afbb5411)
-
 Je schrijft een categorie altijd in het Engels en met PascalCasing.
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/981102ce-4e12-4214-b6ae-70d354c02c53)
 
