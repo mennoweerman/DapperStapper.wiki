@@ -18,9 +18,5 @@ De gameplay ziet er als volgt uit: je begint in het echt altijd op een vaste ple
 * Product Owner: Menno Weerman
 * Lead Artist: Xavi Fijnhaar
 * SCRUM Master: Menno Weerman
-* Build-Team: Menno Weerman
-* Build-Team: Patricia Kuipers
-* Build-Team: Bart de Boer
-* Build-Team: Xavi Fijnhaar
-* Build-Team: Suzan Maas
-* Build-Team: Megan Gansevoort
+* Developers: Menno Weerman, Patricia Kuipers en Bart de Boer
+* Artists: Xavi Fijnhaar, Suzan Maas en Megan Gansevoort
