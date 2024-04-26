@@ -1,6 +1,131 @@
 Hier zijn alle blueprints en gerelateerde onderdelen in terug te vinden. **Als een plaatje lastig te lezen is, graag openen in een nieuw tabblad!**
 
+# 📌 Hints
+
+![Spline](https://github.com/mennoweerman/DapperStapper/assets/54790202/a100d1d1-b850-4bf6-ac1f-788ef33e1614)
+
+Dit is de Spline die ik op de map heb gezet (het witte lijntje met kleine puntjes die langs de hele route loopt). Deze spline wordt voornamelijk gebruikt omdat je heel makkelijk nieuwe punten op de route kan toevoegen en zo de juiste coordinaten af kan lezen.
+
+![SplineEnInspector](https://github.com/mennoweerman/DapperStapper/assets/54790202/5b4cce16-815a-4159-b6a0-4a6a812d8070)
+
+Dit is een punt van de spline bij het gemeentegebouw, en hoe dat eruit ziet in de inspector. Bij "1" zie je de coordinaten van het geselecteerde punt. Dit wordt gebruikt om te kijken welke hint de speler moet krijgen, dat zie je later terug.
+
+![SplineInspector01](https://github.com/mennoweerman/DapperStapper/assets/54790202/4862ed93-4984-48c4-873a-9f87ca5a9b58)
+
+Hier zie je de Map variabele "Spline Point Positions" in de inspector. Bij "1" zie je de coordinaten waar een hint hoort, dit wordt ingevuld door middel van de punten op de spline. Bij "2" zie je de tekst van de hint. Bij "3" zie je welke mesh er gebruikt moet worden als aanwijzing van de hint.
+
+Op deze manier kunnen alle hints makkelijk bijgehouden en aangemaakt worden. Het is makkelijk te hergebruiken.
+
+**WBP_CloseButton**
+![CloseButton](https://github.com/mennoweerman/DapperStapper/assets/54790202/091c7c31-ae7e-47b2-a0af-a94cd3eb5e7d)
+Dit is hoe de widget is opgezet.
+
+![CloseFunction01](https://github.com/mennoweerman/DapperStapper/assets/54790202/d613895d-80ce-4a4f-81e5-b38695807b4e)
+Deel 1 van de functie voor het sluiten van een widget. Eerst worden alle points of interest gepakt en weer klikbaar gemaakt, aangezien je de menu's die eroverheen staan sluit, dus je wilt weer punten kunnen aanklikken. Pieter Paaltje wordt van het scherm gehaald bij de Set Visibility functie, en zijn Static Mesh wordt leeggemaakt. Vervolgens zie je dat er van Self (CloseButton) de Parent wordt gepakt en daarvan 2x de outer object.
+
+![CloseFunction02](https://github.com/mennoweerman/DapperStapper/assets/54790202/eae24992-dac0-4b21-8a29-a128919a0fdc)
+
+Deel 2 van de sluitfunctie, nadat je 2x de outer object hebt gepakt wordt hij naar een widget gecast. Samen met de sluitknop wordt hier een array van gemaakt, zodat ze vervolgens allebij van het scherm verwijderd kunnen worden met de Remove widgets functie. Als laatst wordt er een referentie naar de Map Spline leeg gemaakt in het Hintmenu en de widget die altijd op het scherm moet staan tijdens gewone gameplay weer zichtbaar gemaakt.
+
+**WBP_GameUI**
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/567d531c-5d01-49f0-b4eb-372ca7d95328)
+
+Dit is hoe de GameUI eruit ziet in de editor.
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/2e388ebf-0ded-486b-bd6c-c3d566117305)
+
+Als je op de knop linksboven op de GameUI klikt, zie je de meest recent verkregen hint opnieuw. Dit gebeurd ook alleen als de speler al een hint heeft gehad.
+
+**WBP_HintMenu**
+
+![HintMenu](https://github.com/mennoweerman/DapperStapper/assets/54790202/fcc3a7c9-9c21-4ae6-b694-fbf27383165e)
+
+Dit is hoe het HintMenu is opgezet in de inspector.
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/bd93be56-6563-444e-8005-bc1b19cbc528)
+
+Eerst wordt er in de Event Graph een referentie naar de speler geset, daarna wordt op elke Point Of Interest aangegeven dat er niet op geklikt kan worden, aangezien het hintmenu dan open staat.
+
+**Location Enum**
+
+![LocationEnum](https://github.com/mennoweerman/DapperStapper/assets/54790202/88b5349d-519f-4120-a190-c0de361daa49)
+
+Alle locaties staan in deze Enumerator zodat ze gebruikt kunnen worden in verschillende functionaliteiten.
+
+**S_PointHintInformation**
+
+![PointHintInformation](https://github.com/mennoweerman/DapperStapper/assets/54790202/285e5d9e-6865-41ff-8a40-c7838984f2f7)
+
+Dit is de Struct PointHintInformation. Hij bevat een Text en een Static Mesh. Hij wordt gebruikt in de MapSpline bij het geven van Hints.
+
+**BP_MapSpline**
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/9f9ccc2a-43b4-4b30-96ad-839b691a0062)
+
+In de Event Graph van de Map Spline set ik een referentie naar de speler.
+
+![CheckPlayerCloseToHint](https://github.com/mennoweerman/DapperStapper/assets/54790202/9b6a2961-a36f-4f7e-86e7-bf1c91117567)
+
+Deze functie, CheckPlayerCloseToHint, kijkt bij welk punt de speler het dichtst bij staat en geeft een hint op basis daarvan. SplinePointPositions wordt gebruikt om de mogelijke locaties te vergelijken met de positie van de speler. Daar loop je doorheen, vervolgens kijk je of de afstand van de speler tot het punt onder de waarde van MaxDistanceThreshold is om te kijken of de speler in de buurt van dat punt zit.
+
+Dit wordt geset als boolean en vervolgens gebruikt bij completed. De waarde van het punt waar de speler het dichtst bij staat wordt opgevraagd, dit staat in de vorm van de struct PointHintInformation hierboven. De Return geeft deze Struct terug.
+
+![GiveHintToPlayer](https://github.com/mennoweerman/DapperStapper/assets/54790202/42b2e806-de3d-4ea3-84b8-f159cdb632ec)
+
+GiveHintToPlayer deel 1 haalt eerst de widget van de inventaris van het scherm af en doet de CheckPlayerCloseToHint functie om te kijken wat voor hint er gegeven moet worden. Vervolgens worden de twee waardes tijdelijk opgeslagen voor later gebruik binnen deze blueprint. Er wordt ook gekeken of de Text waarde leeg is. Zie deel 2 hieronder.
+
+![GiveHintToPlayer2](https://github.com/mennoweerman/DapperStapper/assets/54790202/c95b849d-5066-4865-a8b2-574f213c5dd5)
+
+Als hij niet leeg is, wordt het hintmenu aangemaakt met de juiste tekst en static mesh op het scherm.
+
+**WBP_PointInformation**
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/83b2091e-32d3-4efb-8a0d-cd3abb28d410)
+
+In de Event Graph waar gekeken wordt of er een quiz is of niet, krijg je nu een hint als er geen quiz aanwezig is. Anders krijg je de hint pas na de quiz.
+
+**BP_PointOfInterest**
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/2e91b64e-bddf-4e2f-9c5c-6aa4b9647794)
+
+Als de informatie over een punt opgevraagd wordt, kun je niet meer op punten klikken omdat het menu open staat.
+
+**BP_QuizManager**
+
+![Questions](https://github.com/mennoweerman/DapperStapper/assets/54790202/9d954797-21ee-4833-8b20-a22cf218bb17)
+
+Alle locaties die een quiz krijgen zijn nu ingevuld. Dit staat in de Inspector en als default value van de Quiz Questions map.
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/1d3d3964-a0fc-44d3-847f-7575d11cd1e2)
+
+In de Event Graph, bij Begin Play roep ik nu standaard het draaien aan van de collectable. Dit doe ik omdat het eigenlijk gewoon eindeloos door mag draaien en ik het zo niet apart aan hoef te roepen als je een hint op het scherm krijgt. Het Hintobject gebruikt namelijk het zelfde object op de speler om weergegeven te worden als de collectables wanneer je ze ontvangt.
+
+![EventGraph2](https://github.com/mennoweerman/DapperStapper/assets/54790202/5343cfd5-7d0b-4998-889b-14a080f9ccf7)
+
+Ook set ik verschillende referenties in de Event Graph.
+
+![ShrinkCollectableFunction](https://github.com/mennoweerman/DapperStapper/assets/54790202/956dfa21-197c-4ef8-aab9-076c24a08d78)
+
+Aan het einde van de krimpfunctie wanneer je een collectable hebt aangetikt, geef ik de speler de volgende hint.
+
+**TopDownCharacter**
+
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/4675d7a3-a9ee-43b0-a794-5d6f15f7155a)
+
+Hier set ik een paar referenties in de Begin Play.
+
+![RepeatHint](https://github.com/mennoweerman/DapperStapper/assets/54790202/3e931ac0-b59f-4d81-92e8-9b19ce9df9b0)
+
+Deel 1 van de functie om een hint opnieuw op het scherm te zetten. Hier wordt gebruik gemaakt van de opgeslagen meest recente hint tekst en mesh. Als die niet leeg zijn, ...
+
+![RepeatHint2](https://github.com/mennoweerman/DapperStapper/assets/54790202/2923fa3f-a2e3-4cf2-ae57-bbaddb8fbebc)
+
+... wordt de widget die standaard op het scherm staat weggehaald en de hint menu widget op het scherm gezet.
+
 # 📌 Point Information
+![CloseFunction02](https://github.com/mennoweerman/DapperStapper/assets/54790202/eae24992-dac0-4b21-8a29-a128919a0fdc)
+
 **BP_PointOfInterest (Blueprint)**
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
 
@@ -160,11 +285,11 @@ Dit is de sluitknop. Hiermee kun je een menu ten allen tijde sluiten.
 
 Dit is hoe de widget is opgezet in de designer.
 
-![image](https://github.com/mennoweerman/OostQuest/assets/54790202/fae91d5c-b7d1-4564-a36f-f1c391246e0a)
+![EventGraph](https://github.com/mennoweerman/DapperStapper/assets/54790202/fdc71b18-f275-49c4-a339-64419a1802ce)
 
-Op de construct (wanneer deze widget wordt aangemaakt) maakt hij eerst een referentie aan naar de QuizManager en de speler. 
+Op de construct (wanneer deze widget wordt aangemaakt) maakt hij eerst een referentie aan naar de QuizManager, de speler en de Map Spline. 
 
-Bij de On Clicked reset hij of je op een Point Of Interest kan klikken, verwijdert de mesh van het informatie object (meer hierover in de feature Info Points van Menno) van het scherm, en verwijdert hij de widget waar hij in staat en zichzelf met behulp van de Remove widgets functie. 
+Bij de On Clicked reset hij of je op een Point Of Interest kan klikken, verwijdert hij de mesh van het informatie object (meer hierover in de feature Info Points van Menno) van het scherm, en verwijdert hij de widget waar hij in staat en zichzelf met behulp van de Remove widgets functie. 
 
 ### WBP_CollectableAcquired
 
