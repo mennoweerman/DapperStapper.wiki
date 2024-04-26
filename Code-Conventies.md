@@ -15,8 +15,8 @@ Je schrijft een categorie altijd in het Engels en met PascalCasing.
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/981102ce-4e12-4214-b6ae-70d354c02c53)
 
 Comments worden altijd geschreven in het Engels.
-Normale comments zijn wit
-Comments die nog niet door de andere developers zijn gecheckt zijn blauw
-Sub comments zijn zwart
-Comments die om code heen staan die uiteindelijk verwijderd wordt moeten rood zijn
+Normale comments zijn wit  
+Comments die nog niet door de andere developers zijn gecheckt zijn blauw  
+Sub comments zijn zwart  
+Comments die om code heen staan die uiteindelijk verwijderd wordt moeten rood zijn  
 Comments om code dat nog verbeterd/aangepast moet worden zijn geel.
