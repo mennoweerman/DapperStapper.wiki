@@ -6,6 +6,20 @@
 Vanuit de map waarin alle informatie staat van een punt halen we de building mesh en die zetten wij als standaard mesh in de construction script.
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
 
+## Hints
+
+[Notulen voor het ontwerpen van de hint feature.](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/Notulen/Patricia/HintFeaturePlannen.docx?d=wd4276ee1c4d6445dbcccb161d9ed6622&csf=1&web=1&e=FBtu8E) De hint feature is ervoor gemaakt dat de speler nadat hij een punt heeft bezocht hints kan krijgen om het volgende punt te vinden. Ook moest de speler zijn hint ergens terug kunnen vinden zonder terug naar die locatie te hoeven gaan. 
+
+![Spline](https://github.com/mennoweerman/DapperStapper/assets/54790202/54d36b18-dff5-4b83-851d-00b206debc35)
+
+De hint feature zit nu zo in elkaar dat er een spline op de map zit, deze is er voornamelijk om het vinden van de juiste locaties van punten waar hints op moeten komen gemakkelijk te maken. Ik kan namelijk gewoon een van de punten van de spline aanklikken en de locatie daarvan kopiëren en gebruiken.
+
+![SplineInspector01](https://github.com/mennoweerman/DapperStapper/assets/54790202/be03f377-b3f8-442a-85e7-a3d7e37e58a9)
+
+Deze locatie (1) wordt vervolgens gebruikt in een Map, samen met de tekst (2) die er als hint op het scherm moet worden gezet en de mesh (3) van het object wat erbij hoort. Dit staat allemaal op BP_MapSpline.
+
+[Om nog meer informatie over de Blueprints achter de hints te zien, klik hier.](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#-hints)
+
 ## Quiz & Collectable
 
 [Notulen voor het ontwerpen van de quiz feature.](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/Notulen/Patricia/NotulenQuizFeature.docx?d=w70f5ad14e0d54899ad1c65be26a8ab7c&csf=1&web=1&e=pxAfXY) De quiz feature is een quiz waar je doorheen kan klikken en daarna een collectable kan krijgen. Ik heb deze notulen gemaakt om te plannen hoe ik het goed in elkaar kan zetten, aangezien het redelijk complex was. 
