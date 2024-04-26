@@ -16,7 +16,7 @@ De video's van de User Tests worden geüpload op YouTube. Ze worden op "Unlisted
 
 [Sprint 1](https://youtube.com/playlist?list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&feature=shared)
 
-Sprint 2 - Coming soon
+[Sprint 2](https://www.youtube.com/playlist?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT)
 
 Sprint 3 - Coming soon
 
