@@ -14,7 +14,7 @@ Voor warnings gebruik je dezelfde format, maar dan met 'WARNING: (message)' en m
 Je schrijft een categorie altijd in het Engels en met PascalCasing.
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/981102ce-4e12-4214-b6ae-70d354c02c53)  
   
-
+  
 Comments worden altijd geschreven in het Engels.
 Normale comments zijn wit
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/996b0027-516e-4f8f-aada-c628327e8e04)  
