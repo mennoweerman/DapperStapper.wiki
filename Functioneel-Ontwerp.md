@@ -1,5 +1,5 @@
 ## Informatiepunten
-Als je de game opent, sta je in de wereld. Je hebt voor je een 3D object staan, momenteel in de vorm van een cone. Dit representeerd een punt om informatie over te krijgen. Als je daar op tikt, krijg je een 2D menu op het scherm. Dit menu heeft onder aan het scherm text waarin informatie staat over het punt waar je op hebt geklikt. Ook zit er op de eerste pagina rechtsonder een "verder" knop en links onder nog niks. Rechtsboven staat altijd een kruisje. Als je hierop drukt gaan de menu's die open staan dicht. Je kunt weer starten door weer op de cone te tikken. De voortgang in de uitleg of quiz is niet opgeslagen, dus je begint opnieuw.
+Als je de game opent, sta je in de wereld. Je hebt voor je een 3D object staan, momenteel in de vorm van een cone. Dit representeert een punt om informatie over te krijgen. Als je daar op tikt, krijg je een 2D menu op het scherm. Dit menu heeft onder aan het scherm tekst waarin informatie staat over het punt waar je op hebt geklikt. Ook zit er op de eerste pagina rechtsonder een "verder" knop en links onder nog niks. Rechtsboven staat altijd een kruisje. Als je hierop drukt gaan de menu's die open staan dicht. Je kunt weer starten door weer op de cone te tikken. De voortgang in de uitleg of quiz is niet opgeslagen, dus je begint opnieuw.
 
 Als je op de verder knop drukt, kom je bij de tweede pagina van informatie. Er is een andere tekst aan informatie, en er is een "terug" knop bij gekomen linksonder in het scherm. Als je hierop tikt, ga je terug naar de vorige pagina en zie je hem weer precies zoals hierboven begin omschreven. Als je op verder tikt, kom je uiteindelijk aan het einde van de uitleg. De hoeveelheid informatiepagina's kan aangepast worden in de editor. 
 
@@ -22,3 +22,19 @@ Je krijgt aan het einde van iedere quiz een collectable, in de vorm van een obje
 ## Inventaris
 
 Rechtsboven op het scherm zit een knop waarmee je de inventaris kan openen. Deze knop is alleen zichtbaar als je niet in een quiz of een ander menu zit. Als je erop drukt komt een achtergrond tevoorschijn die de gameplay bedekt en de collectables die je hebt gevonden. Als je in de inventaris zit, kan je op de collectables drukken om meer informatie erover te zien. Wanneer je de inventaris wilt sluiten, druk je op dezelfde knop waarmee je de inventaris opent.
+
+## Game intro 
+
+Als je de game opnieuw begint, krijg je een korte introductie over de dapperbuurt met belangrijke informatie erin. Je kunt op de knop next drukken om meer informatie over de game te krijgen
+
+## Main Menu
+
+
+
+## Auto Save 
+
+
+
+## New Game
+
+
