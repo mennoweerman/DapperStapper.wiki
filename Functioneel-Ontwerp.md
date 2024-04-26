@@ -25,16 +25,16 @@ Rechtsboven op het scherm zit een knop waarmee je de inventaris kan openen. Deze
 
 ## Game intro 
 
-Als je de game opnieuw begint, krijg je een korte introductie over de dapperbuurt met belangrijke informatie erin. Je kunt op de knop next drukken om meer informatie over de game te krijgen
+Als je de game voor het eerste begint, krijg je een korte introductie over de dapperbuurt met belangrijke informatie erin. Je kunt op de knop next drukken om meer informatie over de game te krijgen. Je hebt een previous knop om de vorige slide aan informatie terug te lezen. Als je alle informatie gekregen hebben kan je de game starten door op het sluit knopje te drukken. 
 
 ## Main Menu
 
+Als je de game opstart, kom je op het main menu uit. Hier heb je een knop om de game te starten met de save file die jij al hebt. Een knop om een  nieuwe game te starten met een nieuwe save file waardoor je meerdere keren op hetzelfde aparaat het spel kan herspelen en een knop waarmee je de game kan afsluiten. 
 
-
-## Auto Save 
+## AutoSave
 
 
 
 ## New Game
 
-
+Als je al een save file hebt, dan heb je op het main menu een knop staan met new game. Als je deze knop indrukt zorgt het ervoor dat jouw oude save file weggegooid word en een nieuwe save file aangemaakt wordt. 
