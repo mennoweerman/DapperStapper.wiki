@@ -50,6 +50,4 @@ Sprint 3 - Coming soon
 
 ### Video 3
 
-### Video 4
-
 ## Sprint 3 - Coming soon
