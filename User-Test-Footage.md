@@ -42,6 +42,14 @@ Sprint 3 - Coming soon
 
 [1:40 "Ik zou verwachten dat het (oppakken van de collectable) misschien niet voor iedereen zo logisch zou zijn":](https://www.youtube.com/watch?v=qRSZT5VJI7I&list=PLhgAD563ZjbgYIm1CjGL8M1dPXprVunrI&index=3) Er moet een soort van outline of melding komen op het scherm voor de gebruiker dat het nog duidelijker is dat ze op de collectable kunnen tikken om hem in ontvangst te nemen. [To-Do](https://trello.com/c/YAEFoMYP/59-75-outline-material-om-de-collectable-heen)
 
-## Sprint 2 - Coming soon
+## Sprint 2
+
+### Video 1
+
+### Video 2
+
+### Video 3
+
+### Video 4
 
 ## Sprint 3 - Coming soon
