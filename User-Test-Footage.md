@@ -54,7 +54,17 @@ Sprint 3 - Coming soon
 
 [3:07 "Gewoon erop tikken?...":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=182) Het is op dit moment niet duidelijk voor de speler dat ze de hint eerst moet sluiten en daarna pas weer iets nieuws aan kan tikken op de map. Dit wordt waarschijnlijk een stuk duidelijker wanneer je niet meer kan bewegen met menu's open (zie [hier](https://trello.com/c/7ReOaRSh/99-161-game-op-pauze-zetten-als-er-een-menu-open-staat)) en knoppen duidelijker op het scherm staan.
 
+[3:30 "Misschien is het dan ook handig als je de map niet goed, duidelijk ziet, anders krijg je het gevoel dat je gelijk moet lopen":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=210) Hier gaan we wat aan doen door een blur erachter te zetten (zie [hier](https://trello.com/c/spIsHhkN/102-1911-achtergrond-blur-als-pieter-komt-of-er-een-menu-op-het-scherm-staat)) en het zo te maken dat je niet meer kan lopen als menu's open staan.
 
+[4:18 De speler leest de vraag verkeerd, leest over "niet" heen waardoor het anders opgevat wordt.](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=258) Ook heeft de speler de tekst niet goed gelezen, maar ze heeft het zelf door en geeft aan dat het komt omdat ze de User Test niet te lang wou maken. Ook geeft de speler aan dat de tekst met het effect waardoor het letter voor letter op het scherm komt, iets te snel gaat, waardoor ze misschien te snel probeert te lezen. 
+
+Een andere tester had aangegeven dat hij het fijner zou vinden als te tekst sneller op het beeld komt, omdat hij geneigd is om eerst te beginnen met lezen als het er volledig staat. We gaan dus het woordje "niet" in vragen in hoofdletters zetten, zodat het duidelijker is, en de tekst versnellen, zodat de speler ziet dat het alleen om het visuele effect gaat en niet probeert met dat tempo mee te lezen. Zie [deze](https://trello.com/c/SmpMJlNz/104-1921-woord-niet-in-vragen-met-hoofdletters-neerzetten) en [deze](https://trello.com/c/YTdj2WoC/103-1920-tekst-veel-sneller-laten-scrollen) To-Do's.
+
+[5:33 "Is er nog een andere knop? Er staat geen kruisje ofzo":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=333) Het is voor de speler niet duidelijk hoe je een collectable moet sluiten. We gaan zorgen dat de methode voor het sluiten van een collectable consistent is met de methode voor het sluiten van een hint, namelijk dat je bij beide op het kruisje moet tikken. Zie [hier](https://trello.com/c/EuhFIuPq/105-1922-sluiten-van-collectable-en-hint-beide-alleen-dmv-kruisje).
+
+[8:05 "De character gaat een beetje uit het scherm":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=485) We gaan Pieter Paaltje beter op het scherm zetten, zie [hier](https://trello.com/c/5fQdVGha/106-199-plaatsing-van-pieter-en-de-tekst-fixen).
+
+[9:22 De speler geeft het idee om de camera mee te bewegen in de richting waarin je moet lopen.](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=562) Hier gaan we voor nu niks mee doen, i.v.m. de tijd die we hebben.
 
 ### Video 2
 
