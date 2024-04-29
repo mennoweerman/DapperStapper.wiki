@@ -68,6 +68,16 @@ Een andere tester had aangegeven dat hij het fijner zou vinden als te tekst snel
 
 ### Video 2
 
+[0:51 "Teveel tekst":](https://youtu.be/9t1NBeDVaws?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=51) De speler vond het teveel tekst, maar wij denken dat als mensen in het echt spelen, ze meer behoefte aan de informatie zullen hebben en het niet teveel zullen vinden. Hier gaan we dus voor nu niks mee doen.
+
+[1:28 Het is onduidelijk hoe de collectable van het scherm af gaat:](https://youtu.be/9t1NBeDVaws?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=88) Dit gaan we, zoals eerder genoemd, aanpakken door het lopen met menu's op het scherm uit te zetten, het sluiten van dingen consistent te maken en knoppen duidelijker op het scherm te zetten.
+
+[2:08 Het is onduidelijk voor de speler hoe de hint van het scherm af gaat:](https://youtu.be/9t1NBeDVaws?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=128) Hiervoor geldt hetzelfde als hierboven.
+
+[4:40 Het is onduidelijk voor de speler hoe je het collectablemenu sluit:](https://youtu.be/9t1NBeDVaws?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=280) Dit komt omdat het met de animatie lijkt alsof het menu niet sluit. Hier gaan we voor nu niks aan doen.
+
+[6:33 De speler suggereert dat het leuk zou zijn om aan het einde te kunnen zien hoe goed je de quiz hebt beantwoord:](https://youtu.be/9t1NBeDVaws?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=393) We gaan hier nog niks mee doen, aangezien de quiz altijd uiteindelijk goed beantwoord gaat worden, en het lijkt een beetje vreemd om dan alleen te zeggen "foute antwoorden: ..." aangezien juiste antwoorden uiteindelijk altijd dezelfde hoeveelheid is.
+
 ### Video 3
 
 ## Sprint 3 - Coming soon
