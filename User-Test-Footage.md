@@ -46,6 +46,16 @@ Sprint 3 - Coming soon
 
 ### Video 1
 
+[0:15 "Ik vind de JPEG van de map al een beetje pixelig":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=15) De map die op het moment van testen in de game zit is een placeholder screenshot van google maps, zie [hier](https://trello.com/c/pXsFBwvz/98-24-art-maken-voor-de-map) de to-do voor art voor de map.
+
+[1:05 "Oh Next, die zag ik niet":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=66) Knoppen moeten groter en duidelijker op het scherm, zie [deze](https://trello.com/c/kryxMFm0/101-1919-knoppen-duidelijker-op-het-scherm) to-do.
+
+[2:33 "Misschien is het ook handig om iets van een pijl te hebben in het scherm":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=153) Dit is een goed idee, maar wij zullen er voor nu i.v.m. de tijd die we hebben niks mee doen.
+
+[3:07 "Gewoon erop tikken?...":](https://youtu.be/L7wZzrlPDUg?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=182) Het is op dit moment niet duidelijk voor de speler dat ze de hint eerst moet sluiten en daarna pas weer iets nieuws aan kan tikken op de map. Dit wordt waarschijnlijk een stuk duidelijker wanneer je niet meer kan bewegen met menu's open (zie [hier](https://trello.com/c/7ReOaRSh/99-161-game-op-pauze-zetten-als-er-een-menu-open-staat)) en knoppen duidelijker op het scherm staan.
+
+
+
 ### Video 2
 
 ### Video 3
