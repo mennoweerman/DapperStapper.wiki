@@ -80,4 +80,15 @@ Een andere tester had aangegeven dat hij het fijner zou vinden als te tekst snel
 
 ### Video 3
 
+[1:00 De speler had niet door dat er tekst verscheen:](https://youtu.be/HD_Bai2UpB4?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=60) Dit gaan we oplossen door de tekst duidelijker en op een betere locatie op het scherm te zetten. Zie [hier](https://trello.com/c/5fQdVGha/106-199-plaatsing-van-pieter-en-de-tekst-fixen) de To-Do.
+
+[1:27 De speler vraagt zich af wat hij aan het doen is:](https://youtu.be/HD_Bai2UpB4?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=87) Hier gaan we meer duidelijkheid in brengen met behulp van een tutorial op het begin. Zie [hier](https://trello.com/c/O8WbDa3P/107-us-21-als-speler-wil-ik-een-tutorial-aan-het-begin-van-de-game-hebben-zodat-ik-weet-wat-de-bedoeling-is) de User Story.
+
+[1:50 "Dat komt ook omdat ik niet op de knopjes druk...":](https://youtu.be/HD_Bai2UpB4?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=110) De speler zag de knopjes niet duidelijk. Daar hebben we een To-Do voor, zoals eerder benoemd.
+
+[3:23 "De tekst gaat door je knoppen heen":](https://youtu.be/HD_Bai2UpB4?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=203) Hier is een [To-Do](https://trello.com/c/XDUX5xRj/108-1923-tekst-gaat-door-knoppen-heen-soms-bij-informatie-tekst-beter-indelen-om-dit-te-voorkomen) voor gemaakt.
+
+[5:07 "Ik moest even zoeken, ik denk dat je in de intro iets meer moet wijzen op wat het doel is.":](https://youtu.be/HD_Bai2UpB4?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=307) Hiervoor gaan we de eerder genoemde tutorial toevoegen.
+
+
 ## Sprint 3 - Coming soon
