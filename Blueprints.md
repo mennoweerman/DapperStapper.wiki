@@ -123,65 +123,7 @@ Deel 1 van de functie om een hint opnieuw op het scherm te zetten. Hier wordt ge
 
 ... wordt de widget die standaard op het scherm staat weggehaald en de hint menu widget op het scherm gezet.
 
-# 📌 Point Information
-![CloseFunction02](https://github.com/mennoweerman/DapperStapper/assets/54790202/eae24992-dac0-4b21-8a29-a128919a0fdc)
 
-**BP_PointOfInterest (Blueprint)**
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
-
-Hier zorg ik ervoor dat op de construct de mesh van het gebouw correct word laten zien.
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/d34a74d2-f054-4378-9664-306f50ada283)
-
-Hier zet ik een referentie naar de quiz manager van patricia
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/fb67bdb1-4c4d-4e30-8e60-e3c3848a56d1)
-
-Als er op het gebouw klikt, dan zal een keer als de informatie gevonden word een referentie van het punt doorgegeven aan de quizmanager. En dan word de point information widget gemaakt en aan het scherm toegevoegd.
-
-## E_LocationEnum (Enum)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/22c158a8-30a8-485f-af70-485205d96776)
-
-Enum waarin alle locaties staan voor alle Points of Interest 
-
-## S_Info (Struct)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
-
-Struct met een mascot pose mesh en slide text voor alle info per slide
-
-## S_LocationInfo (Struct)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/2dab1b9e-8c2c-40d3-aea2-9112b7e3eeeb)
-
-Struct met een building mesh van het gebouw en een array aan slide informatie
-
-## WBP_PointInformation (Widget)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c5979774-4d78-4dbd-95a3-298aaf515dc9)
-
-Sets de quiz manager en character references, laad de info van de eerste slide en haal de "vorige" knop weg. 
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/59a540fe-d1a9-4d44-80fa-0870e580e1f6)
-
-Laad de information mesh en visibility en set de info text naar de volgende.
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/791bb587-75de-4d35-885c-d0df3d90e58c)
-
-Wanneer de volgende knop ingedrukt is, Laat de "vorige" knop zien. Wanneer de huidige index niet hetzelfde is als de laatste index, laad de info van de volgende slide en anders start de quiz event.
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/5fc4771e-979f-4a6a-8723-3489977f9c16)
-
-Als de terugknop is ingedrukt, haal 1 van de index af. Als de index minder dan 1 is dan haal je de terugknop weg en laad je de info van de eerste slide. Anders laad je de info van de bijbehorende slide.
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/44e91a3a-83c9-4a28-844c-fd628ad844a0)
-
-Als het event is gecalled, gebaseerd op de boolean zet de enabled boolean en de visibility boolean.
-
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2caf9fa4-2bc8-4082-af40-296a4291cf01)
-
-Start een event wat de quiz begint bij de eerste vraag, zet de info mesh leeg en haal de widget weg.
-
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/b306ce28-7b8a-4d21-9c04-f786ef66ee88)
-
-Als de huidige index niet hetzelfde is als de laatste index zegt de text next, anders start quiz.
 
 # 📌 Quiz
 ## Structures
