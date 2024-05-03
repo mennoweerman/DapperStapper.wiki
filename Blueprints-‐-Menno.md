@@ -1,5 +1,4 @@
 # 📌 Point Information
-![CloseFunction02](https://github.com/mennoweerman/DapperStapper/assets/54790202/eae24992-dac0-4b21-8a29-a128919a0fdc)
 
 **BP_PointOfInterest (Blueprint)**
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
