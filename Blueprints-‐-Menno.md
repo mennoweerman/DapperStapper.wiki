@@ -18,9 +18,9 @@ Hier zet ik een referentie naar de speler die wij gebruiken in het level.
 Als er op het gebouw klikt, dan zal een keer als de informatie gevonden word een referentie van het punt doorgegeven aan de quizmanager. En dan word de point information widget gemaakt en aan het scherm toegevoegd.
 
 ## E_LocationEnum (Enum)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/22c158a8-30a8-485f-af70-485205d96776)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3408aa71-c67f-4402-ae80-1800fa2598e1)
 
-Enum waarin alle locaties staan voor alle Points of Interest 
+Enum waarin alle locaties staan voor alle Points of Interest die wij hebben in de game.
 
 ## S_Info (Struct)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
