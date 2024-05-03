@@ -13,7 +13,7 @@ Hier zet ik een referentie naar de quiz manager van patricia.
 
 Hier zet ik een referentie naar de speler die wij gebruiken in het level.
 
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/fb67bdb1-4c4d-4e30-8e60-e3c3848a56d1)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/91a0d216-397e-49fa-a3d0-487d2c0c777d)
 
 Als er op het gebouw klikt, dan zal een keer als de informatie gevonden word een referentie van het punt doorgegeven aan de quizmanager. En dan word de point information widget gemaakt en aan het scherm toegevoegd.
 
