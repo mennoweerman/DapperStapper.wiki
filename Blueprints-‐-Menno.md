@@ -22,6 +22,11 @@ Als er op het gebouw klikt, dan zal een keer als de informatie gevonden word een
 
 Enum waarin alle locaties staan voor alle Points of Interest die wij hebben in de game.
 
+## E_LocationSetting (Enum)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e6747f90-b9af-494f-8c38-34ca44c7f214)
+
+Enum waarin de mode van een Point of Interest staat. De instellingen geven aan of je alleen informatie krijgt. Of je na de informatie een quiz krijgt of een minigame kan spelen.
+
 ## S_Info (Struct)
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/cfd91164-6a5d-4a33-99fd-a647752d4bae)
 
