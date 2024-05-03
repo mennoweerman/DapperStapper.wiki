@@ -74,3 +74,13 @@ Dit laadt de informatie in met de juiste pose van pieter paaltje, en zorgt ervoo
 Sets boolean that handles the visibility and interaction of the previous button
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5d33d802-9944-467f-8c2c-cae12c37760a)
+
+# 📌 Auto Save
+
+# 📌 Main Menu
+
+# 📌 New Game
+
+# 📌 Minigame
+
+# 📌 Gps
