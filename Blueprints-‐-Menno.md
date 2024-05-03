@@ -7,7 +7,11 @@ Hier zorg ik ervoor dat op de construct de mesh van het gebouw correct word late
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/d34a74d2-f054-4378-9664-306f50ada283)
 
-Hier zet ik een referentie naar de quiz manager van patricia
+Hier zet ik een referentie naar de quiz manager van patricia.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a2753db5-9805-4aa9-8b5f-47dd247f8759)
+
+Hier zet ik een referentie naar de speler die wij gebruiken in het level.
 
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/fb67bdb1-4c4d-4e30-8e60-e3c3848a56d1)
 
