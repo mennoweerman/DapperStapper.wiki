@@ -28,4 +28,9 @@ In de spawn inventory functie kijk ik in de save file welke collectables al zijn
   
 In de collection map staan alle collectables die je kan vinden. Die vraag ik op en ik vergelijk de naam van elke enum entry met de namen van de collectables op de speler. Als ze overeenkomen zet ik de visibility van de collectable aan wanneer de save zegt dat de boolean voor die enum entry true is.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/d53a4e76-18f3-4320-84a8-a385bb2b621c)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/32715c19-f09a-476b-b691-86faf7775ba4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/32715c19-f09a-476b-b691-86faf7775ba4)  
+  
+
+
+# 📌 GPS
+Documentatie voor de GPS is hier te vinden: https://github.com/mennoweerman/DapperStapper/wiki/Technisch-Ontwerp#gps
