@@ -44,3 +44,12 @@ Documentatie voor de GPS is hier te vinden: https://github.com/mennoweerman/Dapp
 Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de waardes met de minimale en maximale coordinaten van de Dapperbuurt. Daarmee krijg je dus een waarde van 0 tot 1. Als je die waarde vermenigvuldigt met de maximale Unreal coordinaten van het level in Unreal, krijg je dus de goede locatie waar de speler in de game naartoe gaat. Met de simple move to location node zorg ik ervoor dat de AI naar de goede plek in game beweegt.  
   
 # 📌 Inventaris update
+Er zijn redelijk wat wijzigingen geweest voor de inventaris, daarom schrijf ik dit als een apart kopje.  
+  
+## TopDownCharacter  
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/dae81a52-ae0d-42e3-8937-94470962940e)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/1d45a2bf-b3bc-4e6e-9278-934d00cf3eee)  
+De inventaris heeft nu twee pagina's. Daarom zitten er op de speler nu twee holders met de collectable static meshes.  
+  
+## BP_Inventory  
