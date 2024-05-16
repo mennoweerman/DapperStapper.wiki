@@ -61,8 +61,8 @@ De spawn inventory functie is voor het grote deel hetzelfde gebleven. Ik vraag n
 De hide inventory functie zorgt ervoor dat alle collectables van de holder die je meegeeft van het scherm worden gehaald. Ook heb je de optie om de zwarte plane die als achtergrond gebruikt aan of uit te zetten.  
   
 ## WBP_GameUI  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0360cef3-53d4-4ee3-bf07-9b8ee4b45a80)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6aa6a7c5-79f1-4965-b572-dedbd054d0ac)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0360cef3-53d4-4ee3-bf07-9b8ee4b45a80)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6aa6a7c5-79f1-4965-b572-dedbd054d0ac)  
 In de widget zie je dat de functies voor het openen en sluiten van de inventaris worden aangeroepen, samen met een functie die ervoor zorgt dat een knop zichtbaar/onzichtbaar wordt.
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/cd911659-cde0-41b6-98ac-ec646d22f280)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/cd911659-cde0-41b6-98ac-ec646d22f280)  
 Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de first button drukt, de eerste pagina.
