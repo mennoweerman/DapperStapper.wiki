@@ -36,7 +36,9 @@ In de collection map staan alle collectables die je kan vinden. Die vraag ik op 
 Documentatie voor de GPS is hier te vinden: https://github.com/mennoweerman/DapperStapper/wiki/Technisch-Ontwerp#gps 
   
   
-16/5/2024 - GPS zit nu werkend in het project. Voor de nieuwe GPS feature heb ik de berekening gemaakt van GPS coordinaten naar Unreal coordinaten.  
+16/5/2024 - GPS zit nu werkend in het project. Voor de nieuwe GPS feature heb ik de berekening gemaakt van GPS coordinaten naar Unreal coordinaten. 
+ 
+## Topdowncharacter
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7e49150c-e969-440a-9913-d9499470dc9e)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/50fa7f74-94a0-44d0-8194-2dd35c4cf384)  
 Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de waardes met de minimale en maximale coordinaten van de Dapperbuurt. Daarmee krijg je dus een waarde van 0 tot 1. Als je die waarde vermenigvuldigt met de maximale Unreal coordinaten van het level in Unreal, krijg je dus de goede locatie waar de speler in de game naartoe gaat. Met de simple move to location node zorg ik ervoor dat de AI naar de goede plek in game beweegt.  
