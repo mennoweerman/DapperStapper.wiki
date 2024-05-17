@@ -40,7 +40,13 @@ Event Graph:
 Eerst haal ik references op naar de save manager en de speler.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f7c0c01f-8686-48bf-8c4b-24f458c3ae76)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e7831dc9-7a8b-437b-8372-62ce8dc64b21)
+ 
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f15cd779-79ac-4e37-9ef9-a6b9c84a157d)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/bc42088e-f2f6-423a-ba5c-6f8fb41f9352)
+De spawn inventory functie is voor het grote deel hetzelfde gebleven. Ik vraag nu alleen om een collectable holder reference van de functie. Ook roept de functie geen scaling functies meer aan want die zijn uit de code gehaald.  
   
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7f7f4cfd-6a35-4ec7-b117-8acbfdfde080)
+De hide inventory functie zorgt ervoor dat alle collectables van de holder die je meegeeft van het scherm worden gehaald. Ook heb je de optie om de zwarte plane die als achtergrond gebruikt aan of uit te zetten. 
 
 # Function Libraries 📌
 
