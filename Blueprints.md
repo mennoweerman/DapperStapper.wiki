@@ -84,7 +84,7 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/75682747-54a3-4ffb-afae-72fe34d9c600)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b26a50a3-09ac-4c09-a93f-dce1df1d211c)
 
-## WBP_GameIntro
+## WBP_Minigame
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3cce7b9c-7534-401c-a779-24348f1fe9b8)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cf3d7344-52a9-49d3-8eae-cb97f9ebd2de)
