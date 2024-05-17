@@ -47,7 +47,7 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/30797001-0409-4cf8-a4a4-e29c66a42eea)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bd1b4eb3-bd6c-4e5d-a494-fccd4b58ef99)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/994b629d-a2f5-466b-9e6c-ea478e39558a)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ba0cc456-1852-461c-a747-62d6a8bdddfb)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)
 
 
