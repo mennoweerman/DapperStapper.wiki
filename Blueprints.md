@@ -130,6 +130,9 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)
 
 # Function Libraries 📌
+## FL_WidgetFunctions
+**Remove Widgets:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c99e07e0-0440-485c-9899-3d10bb4c91cb)
 
 # Enumerators 📌
 ## E_LocationEnum
