@@ -137,11 +137,11 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [33:05 De hint heeft een foutje:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1985) dit gaan we aanpassen.
 
-[34:09 Wat vond de speler er tot nu toe van?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2049) De speler wist aan het begin niet dat je de hele tijd tussen hints en de kaart kan wisselen, dus dat moet even duidelijk in de intro gezet worden.
+[34:09 Wat vond de speler er tot nu toe van?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2049) De speler wist aan het begin niet dat je de hele tijd tussen hints en de kaart kan wisselen, dus dat moet even duidelijk in de intro gezet worden. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 [35:11 Tekst staat over de knopjes heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2111) we verdelen de tekst over 2 stukjes.
 
-[35:43 Wat vind de speler van hoe het spel er uitziet?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2143) De speler vindt dat het er heel mooi uit ziet en het scherm duidelijk is. Hij komt erop terug dat het wisselen tussen de hint en de map aan het begin niet duidelijk was.
+[35:43 Wat vind de speler van hoe het spel er uitziet?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2143) De speler vindt dat het er heel mooi uit ziet en het scherm duidelijk is. Hij komt erop terug dat het wisselen tussen de hint en de map aan het begin niet duidelijk was. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 [16:47 "Even kijken...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2207) De stenen van de Dapper Markt moeten duidelijker op de kaart staan, het is bijna niet te zien voor de speler momenteel.
 
@@ -159,4 +159,4 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [50:45 De collectable bij het Dapperplein is er niet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3045) Dit gaan we fixen door de variabelen goed te zetten.
 
-[54:44 Speler kon De Bloem niet vinden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3284) de speler wist niet dat het specifiek op het groenperkje stond. De hint is niet duidelijk genoeg, we gaan er in zetten: "ga opzoek naar dit kunstwerk op het groenperkje op het plein..."
+[54:44 Speler kon De Bloem niet vinden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3284) de speler wist niet dat het specifiek op het groenperkje stond. De hint is niet duidelijk genoeg, we gaan er in zetten: "ga opzoek naar dit kunstwerk op het groenperkje op het plein..." [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
