@@ -91,4 +91,7 @@ Een andere tester had aangegeven dat hij het fijner zou vinden als te tekst snel
 [5:07 "Ik moest even zoeken, ik denk dat je in de intro iets meer moet wijzen op wat het doel is.":](https://youtu.be/HD_Bai2UpB4?list=PLhgAD563ZjbjOql8PXiLH0NRZYsCShVqT&t=307) Hiervoor gaan we de eerder genoemde tutorial toevoegen.
 
 
-## Sprint 3 - Coming soon
+## Sprint 3
+
+### Video 1
+
