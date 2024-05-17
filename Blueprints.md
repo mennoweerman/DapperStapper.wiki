@@ -84,6 +84,16 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/75682747-54a3-4ffb-afae-72fe34d9c600)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b26a50a3-09ac-4c09-a93f-dce1df1d211c)
 
+## WBP_GameIntro
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3cce7b9c-7534-401c-a779-24348f1fe9b8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cf3d7344-52a9-49d3-8eae-cb97f9ebd2de)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/30fe8e48-19aa-41cf-8fa3-0bb6f99fbf9a)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f194f5ee-669f-4919-81a7-e5a732dbf94a)
+
+**Set Reiger Text:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/902f7bec-bdfc-494b-a621-f846daac7241)
+
 # Blueprints 📌
 ## BP_MapSpline
 **Event Graph:**
