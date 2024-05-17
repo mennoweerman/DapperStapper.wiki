@@ -15,38 +15,38 @@
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/22294f64-d00c-4f63-8ca8-b84696da4678)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7ce8aa1c-2daa-4856-b963-c163c4341391)
 
-Set Correct Next Text: 
+**Set Correct Next Text: **
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e7940949-4f12-495f-8f9e-95afa6c8bf56)
 
-Button Visibility:
+**Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
 
 ## WBP_HintMenu
-Event Graph: 
+**Event Graph:** 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/261631a1-22db-47f9-a365-e3f38b5fa785)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/086bc6af-2247-41b1-ac2f-3dc58467bfb9)
 
 # Blueprints 📌
 ## BP_MapSpline
-Event Graph:
+**Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57ea5abb-0988-4cc3-93f1-9e1006c6c7f3)
 
-Give Hint To Player:
+**Give Hint To Player:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8e0d925-67b9-4c41-8d21-3ec6f6493dc9)
 
 ## BP_Inventory
-Event Graph:
+**Event Graph:**
 Eerst haal ik references op naar de save manager en de speler.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f7c0c01f-8686-48bf-8c4b-24f458c3ae76)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e7831dc9-7a8b-437b-8372-62ce8dc64b21)
 
-Spawn Inventory: 
+**Spawn Inventory:** 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f15cd779-79ac-4e37-9ef9-a6b9c84a157d)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/bc42088e-f2f6-423a-ba5c-6f8fb41f9352)
 De spawn inventory functie is voor het grote deel hetzelfde gebleven. Ik vraag nu alleen om een collectable holder reference van de functie. Ook roept de functie geen scaling functies meer aan want die zijn uit de code gehaald.  
 
-Hide Inventory:
+**Hide Inventory:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7f7f4cfd-6a35-4ec7-b117-8acbfdfde080)
 De hide inventory functie zorgt ervoor dat alle collectables van de holder die je meegeeft van het scherm worden gehaald. Ook heb je de optie om de zwarte plane die als achtergrond gebruikt aan of uit te zetten. 
 
@@ -55,7 +55,7 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 # Enumerators 📌
 
 # Structs 📌
-S_PointHintInformation:
+## S_PointHintInformation:
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)
 
 # Save Files 📌
