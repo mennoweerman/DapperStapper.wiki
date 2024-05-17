@@ -61,13 +61,13 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 
 ## WBP_MainMenu
 **Event Graph:**
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5f8e1211-7c6b-4116-b725-8c3140e7b489)
 
 **Main Menu Setup:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/214f52ce-e635-47b1-98fc-65300d1a5418)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7c0f724-713d-41ee-ace2-dcc1ff6912a4)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cd6586cb-317b-468e-a82c-bb1cb8e69cd6)
-
 
 # Blueprints 📌
 ## BP_MapSpline
