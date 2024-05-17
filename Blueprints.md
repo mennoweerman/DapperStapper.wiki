@@ -72,7 +72,8 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/67d542d5-53e7-4cf5-a2d1-082659141523)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a910dd53-3958-4b6e-a461-f6cc2d905f07)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d674ef02-ad3c-4a59-b1c7-a88ada63323d)
-
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/21da93f2-2abc-4c21-ad2a-646ecd082a9a)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)
 
 # Function Libraries 📌
 
