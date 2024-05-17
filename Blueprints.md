@@ -61,7 +61,7 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 
 ## WBP_MainMenu
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2fcd4859-da32-42bd-93b2-f5c35ec2353b)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5f8e1211-7c6b-4116-b725-8c3140e7b489)
 
 **Main Menu Setup:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/214f52ce-e635-47b1-98fc-65300d1a5418)
