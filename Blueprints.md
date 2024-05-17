@@ -40,6 +40,12 @@ In de widget zie je dat de functies voor het openen en sluiten van de inventaris
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/cd911659-cde0-41b6-98ac-ec646d22f280)  
 Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de first button drukt, de eerste pagina.
 
+## WBP_GameIntro
+### **Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eaddcd01-76aa-4f7b-85ed-b53ec77e0039)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)
+
+
 # Blueprints 📌
 ## BP_MapSpline
 **Event Graph:**
