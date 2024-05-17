@@ -115,4 +115,15 @@ Ik geef later een aanwijzing dat de speler in het echt moet gaan zoeken naar de 
 
 [12:20 "Oh dat is hier!":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=740) De speler heeft het volgende punt gevonden, maar omdat er in de hint nog stond "Hier sla je rechtsaf", ging hij rechtsaf en liep verder. Hij had eigenlijk de hint moeten sluiten. Dit gaan we duidelijker maken door het "Hier sla je rechtsaf"-gedeelte uit de hint weg te halen.
 
-[14:51 "Dit ziet er uit als een schoolpleintje":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=891) Dit was een volkstuintje waar Jungle ook mee bezig was, er hing een bordje waar op stond "Steentje eruit, plantje erin" en er stonden een paar plantjes. De school zat aan de overkant van de straat, maar het was de speler helemaal niet opgevallen dat er een school zat.
+[14:51 "Dit ziet er uit als een schoolpleintje" & "Ik zie geen school":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=891) Dit was een volkstuintje waar Jungle ook mee bezig was, er hing een bordje waar op stond "Steentje eruit, plantje erin" en er stonden een paar plantjes. De school zat aan de overkant van de straat, maar het was de speler helemaal niet opgevallen dat er een school zat.
+
+Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij de school niet had gezien. De hint moet duidelijker geschreven worden, iets in de richting van: "Je ziet links van de straat een basisschool, loop hier langs en ga linksaf".
+
+[16:44 De speler opent het verkeerde punt:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1004) dit gaan we fixen door de punten op de juiste volgorde één voor één zichtbaar te maken, zodat hij alleen het eerstvolgende punt kan zien. Ook gaan we ervoor zorgen dat punten alleen zichtbaar worden als je binnen een bepaalde afstand staat.
+
+[17:44 Speler loopt niet door tot hij de hint in het echt heeft gevonden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1064) verbeteren door in de intro duidelijk te maken dat je ECHT moet zoeken naar het object in de hint.
+
+[20:50 Collectables hebben verschillende groottes op het scherm:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1250) Dit moeten we fixen door de collectables naar de juiste grootte te scalen bij het inspawnen.
+
+
+
