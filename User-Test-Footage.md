@@ -125,5 +125,9 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [20:50 Collectables hebben verschillende groottes op het scherm:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1250) Dit moeten we fixen door de collectables naar de juiste grootte te scalen bij het inspawnen.
 
+[24:34 De speler tikt het verkeerde punt 2x aan:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1474) dit komt doordat hij afgeleid was door de facecam, en niet omdat het onduidelijk was in-game. De camera zal echter nog dichter bij de speler worden gezet, zodat er minder van de omliggende omgeving te zien is.
+
+[26:11 Tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1571) we verdelen het KIT tekstje over 2 delen.
+
 
 
