@@ -78,6 +78,11 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 # Function Libraries 📌
 
 # Enumerators 📌
+## E_LocationEnum
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/23b68dfe-5a00-4f08-b184-4b98251bf657)
+
+## E_LocationSetting
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/63f54dce-fb1b-4c59-ab34-784a942624d8)
 
 # Structs 📌
 ## S_PointHintInformation
