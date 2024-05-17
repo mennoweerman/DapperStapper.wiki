@@ -72,7 +72,7 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ## BP_PointOfInterest
 **Construction Script:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/4f11f750-c0dc-4882-a011-d1201df2e09f)
-**Event Graph:**
+**Event Graph**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/67d542d5-53e7-4cf5-a2d1-082659141523)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a910dd53-3958-4b6e-a461-f6cc2d905f07)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d674ef02-ad3c-4a59-b1c7-a88ada63323d)
