@@ -92,6 +92,7 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f194f5ee-669f-4919-81a7-e5a732dbf94a)
 
 **Set Reiger Text:**
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/902f7bec-bdfc-494b-a621-f846daac7241)
 
 # Blueprints 📌
