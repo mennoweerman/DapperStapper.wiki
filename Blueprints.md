@@ -44,8 +44,8 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eaddcd01-76aa-4f7b-85ed-b53ec77e0039)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/afb0d504-d51b-4c65-accd-cc4e92679c58)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6960262e-bccc-4167-92bb-7cb3b6c664e1)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/30797001-0409-4cf8-a4a4-e29c66a42eea)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bd1b4eb3-bd6c-4e5d-a494-fccd4b58ef99)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/994b629d-a2f5-466b-9e6c-ea478e39558a)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)
