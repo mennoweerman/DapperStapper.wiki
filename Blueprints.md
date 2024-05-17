@@ -59,6 +59,16 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 **Set Previous Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bc3681b5-f739-4fe3-988d-fff3b36a6d7d)
 
+## WBP_MainMenu
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2fcd4859-da32-42bd-93b2-f5c35ec2353b)
+
+**Main Menu Setup:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/214f52ce-e635-47b1-98fc-65300d1a5418)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7c0f724-713d-41ee-ace2-dcc1ff6912a4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cd6586cb-317b-468e-a82c-bb1cb8e69cd6)
+
+
 # Blueprints 📌
 ## BP_MapSpline
 **Event Graph:**
