@@ -95,3 +95,24 @@ Een andere tester had aangegeven dat hij het fijner zou vinden als te tekst snel
 
 ### Video 1
 
+[0:43 De introtekst is vervangen, een fout bij het mergen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=43) Dit gaan we weer goedzetten.
+
+Ook staat de plane achter de camera niet helemaal over het scherm heen, en de camera nogsteeds iets te ver van de speler. Dat gaan we allemaal beter neerzetten.
+
+[1:14 "Ik kijk waar ik naartoe moet, ik moet al die dingen pakken denk ik.":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=73) De speler snapte niet gelijk wat de bedoeling was, maar dat kwam waarschijnlijk door het feit dat de intro mist.
+
+[3:05 "Waar ga ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=185) De speler snapt niet gelijk dat het model op het scherm hetgene is waar hij in het echt naar moet zoeken. Dit wordt duidelijk als we de introtekst iets aanpassen (en uiteraard weer goed erin zetten).
+
+[3:30 "Waar ben ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=210) De speler is vergeten waar hij naar opzoek was, en het was niet duidelijk dat je een knop hebt om je meest recent verkregen hint opnieuw te zien. Dit gaat opgelost worden wanneer de art voor de knoppen in de game zit.
+
+[3:53 "Loop weg van het water, houd de engel aan je linkerzijde, dat zou ook daar kunnen zijn...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=233) Deze hint is niet duidelijk genoeg, dat gaan we herschrijven. Ongeveer iets als: "Loop langs het gemeentehuis, en houd de engel aan je linkerzijde. Ga rechtdoor totdat je dit tegenkomt".
+
+Ik geef later een aanwijzing dat de speler in het echt moet gaan zoeken naar de aanwijzing die je krijgt, dat moet ook duidelijker in de intro komen te staan.
+
+[6:51 "Ik denk dat ik de truc door heb":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=411) De speler snapte na het eerste punt heel snel hoe het werkte, dus als de intro goed duidelijk is, zal de game makkelijk te leren zijn.
+
+[8:45 Pieter paaltje staat nog in het scherm na het wegvliegen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=525) Dit gaan we fixen.
+
+[12:20 "Oh dat is hier!":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=740) De speler heeft het volgende punt gevonden, maar omdat er in de hint nog stond "Hier sla je rechtsaf", ging hij rechtsaf en liep verder. Hij had eigenlijk de hint moeten sluiten. Dit gaan we duidelijker maken door het "Hier sla je rechtsaf"-gedeelte uit de hint weg te halen.
+
+[14:51 "Dit ziet er uit als een schoolpleintje":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=891) Dit was een volkstuintje waar Jungle ook mee bezig was, er hing een bordje waar op stond "Steentje eruit, plantje erin" en er stonden een paar plantjes. De school zat aan de overkant van de straat, maar het was de speler helemaal niet opgevallen dat er een school zat.
