@@ -141,6 +141,12 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [35:11 Tekst staat over de knopjes heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2111) we verdelen de tekst over 2 stukjes.
 
+[35:43 Wat vind de speler van hoe het spel er uitziet?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2143) De speler vindt dat het er heel mooi uit ziet en het scherm duidelijk is. Hij komt erop terug dat het wisselen tussen de hint en de map aan het begin niet duidelijk was.
+
+[16:47 "Even kijken...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2207) De stenen van de Dapper Markt moeten duidelijker op de kaart staan, het is bijna niet te zien voor de speler momenteel.
+
+
+
 
 
 
