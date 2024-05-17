@@ -157,6 +157,9 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [48:46 Bij "ga rechts bij een groot grijs gebouw" is het niet duidelijk of je voor of na het gebouw naar rechts moet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2926) Dit gaan we veranderen naar "ga rechtsaf voor een groot grijs gebouw".
 
+[50:45 De collectable bij het Dapperplein is er niet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3045) Dit gaan we fixen door de variabelen goed te zetten.
+
+[54:44 Speler kon De Bloem niet vinden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3284) de speler wist niet dat het specifiek op het groenperkje stond. De hint is niet duidelijk genoeg, we gaan er in zetten: "ga opzoek naar dit kunstwerk op het groenperkje op het plein..."
 
 
 
