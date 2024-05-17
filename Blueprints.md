@@ -49,6 +49,9 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ba0cc456-1852-461c-a747-62d6a8bdddfb)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/723554da-2905-4d69-bf03-6b6f488532be)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/0ccb5702-dc83-45d3-bc4f-6d3de709e322)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ed14260b-f6b4-4365-8d9f-f82c3262a631)
 
 
 # Blueprints 📌
