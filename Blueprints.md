@@ -44,6 +44,8 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eaddcd01-76aa-4f7b-85ed-b53ec77e0039)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/afb0d504-d51b-4c65-accd-cc4e92679c58)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6960262e-bccc-4167-92bb-7cb3b6c664e1)
 
 # Blueprints 📌
 ## BP_MapSpline
