@@ -21,13 +21,21 @@ Set Correct Next Text:
 Button Visibility:
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
 
-
-
-
 # Blueprints 📌
+## BP_MapSpline
+Event Graph:
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57ea5abb-0988-4cc3-93f1-9e1006c6c7f3)
+
+Give Hint To Player:
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)
+
+
 # Function Libraries 📌
+
 # Enumerators 📌
+
 # Structs 📌
+
 # Save Files 📌
 
 
