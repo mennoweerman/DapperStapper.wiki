@@ -1,0 +1,1 @@
+# Hoe word het project aangeleverd en hoe moet het project opgezet worden voor gebruik
