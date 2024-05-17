@@ -153,7 +153,9 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [46:32 De tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2792) Deze gaan we verdelen over twee stukjes.
 
+[46:53 Het is niet helemaal duidelijk voor de speler wat "deze kant van het spoor" is:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2813) Dit gaan we anders verwoorden, zoals: "blijf aan de kant van het spoor waar je vandaan bent gekomen".
 
+[48:46 Bij "ga rechts bij een groot grijs gebouw" is het niet duidelijk of je voor of na het gebouw naar rechts moet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2926) Dit gaan we veranderen naar "ga rechtsaf voor een groot grijs gebouw".
 
 
 
