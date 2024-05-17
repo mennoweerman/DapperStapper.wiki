@@ -21,6 +21,11 @@ Set Correct Next Text:
 Button Visibility:
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
 
+## WBP_HintMenu
+Event Graph: 
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b3f16885-a7f5-4f7f-8992-ef6db53a80ec)
+
+
 # Blueprints 📌
 ## BP_MapSpline
 Event Graph:
@@ -28,13 +33,15 @@ Event Graph:
 
 Give Hint To Player:
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)
-
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8e0d925-67b9-4c41-8d21-3ec6f6493dc9)
 
 # Function Libraries 📌
 
 # Enumerators 📌
 
 # Structs 📌
+S_PointHintInformation:
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)
 
 # Save Files 📌
 
