@@ -105,7 +105,7 @@ Ook staat de plane achter de camera niet helemaal over het scherm heen, en de ca
 
 [3:30 "Waar ben ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=210) De speler is vergeten waar hij naar opzoek was, en het was niet duidelijk dat je een knop hebt om je meest recent verkregen hint opnieuw te zien. Dit gaat opgelost worden wanneer de art voor de knoppen in de game zit.
 
-[3:53 "Loop weg van het water, houd de engel aan je linkerzijde, dat zou ook daar kunnen zijn...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=233) Deze hint is niet duidelijk genoeg, dat gaan we herschrijven. Ongeveer iets als: "Loop langs het gemeentehuis, en houd de engel aan je linkerzijde. Ga rechtdoor totdat je dit tegenkomt".
+[3:53 "Loop weg van het water, houd de engel aan je linkerzijde, dat zou ook daar kunnen zijn...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=233) Deze hint is niet duidelijk genoeg, dat gaan we herschrijven. Ongeveer iets als: "Loop langs het gemeentehuis, en houd de engel aan je linkerzijde. Ga rechtdoor totdat je dit tegenkomt". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 Ik geef later een aanwijzing dat de speler in het echt moet gaan zoeken naar de aanwijzing die je krijgt, dat moet ook duidelijker in de intro komen te staan.
 
@@ -113,11 +113,11 @@ Ik geef later een aanwijzing dat de speler in het echt moet gaan zoeken naar de 
 
 [8:45 Pieter paaltje staat nog in het scherm na het wegvliegen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=525) Dit gaan we fixen.
 
-[12:20 "Oh dat is hier!":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=740) De speler heeft het volgende punt gevonden, maar omdat er in de hint nog stond "Hier sla je rechtsaf", ging hij rechtsaf en liep verder. Hij had eigenlijk de hint moeten sluiten. Dit gaan we duidelijker maken door het "Hier sla je rechtsaf"-gedeelte uit de hint weg te halen.
+[12:20 "Oh dat is hier!":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=740) De speler heeft het volgende punt gevonden, maar omdat er in de hint nog stond "Hier sla je rechtsaf", ging hij rechtsaf en liep verder. Hij had eigenlijk de hint moeten sluiten. Dit gaan we duidelijker maken door het "Hier sla je rechtsaf"-gedeelte uit de hint weg te halen. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 [14:51 "Dit ziet er uit als een schoolpleintje" & "Ik zie geen school":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=891) Dit was een volkstuintje waar Jungle ook mee bezig was, er hing een bordje waar op stond "Steentje eruit, plantje erin" en er stonden een paar plantjes. De school zat aan de overkant van de straat, maar het was de speler helemaal niet opgevallen dat er een school zat.
 
-Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij de school niet had gezien. De hint moet duidelijker geschreven worden, iets in de richting van: "Je ziet links van de straat een basisschool, loop hier langs en ga linksaf".
+Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij de school niet had gezien. De hint moet duidelijker geschreven worden, iets in de richting van: "Je ziet links van de straat een basisschool, loop hier langs en ga linksaf". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 [16:44 De speler opent het verkeerde punt:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1004) dit gaan we fixen door de punten op de juiste volgorde één voor één zichtbaar te maken, zodat hij alleen het eerstvolgende punt kan zien. Ook gaan we ervoor zorgen dat punten alleen zichtbaar worden als je binnen een bepaalde afstand staat.
 
@@ -129,13 +129,13 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [26:11 Tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1571) we verdelen het KIT tekstje over 2 delen.
 
-[27:57 "Ik denk dat het de bedoeling is dat ik die bocht naar rechts neem?...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1677) De hint is erg verwarrend i.v.m. de bocht naar rechts die er aan de andere kant zit, we gaan hem duidelijker maken door iets te zeggen in de richting van: "steek over en sla rechtsaf".
+[27:57 "Ik denk dat het de bedoeling is dat ik die bocht naar rechts neem?...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1677) De hint is erg verwarrend i.v.m. de bocht naar rechts die er aan de andere kant zit, we gaan hem duidelijker maken door iets te zeggen in de richting van: "steek over en sla rechtsaf". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 [29:21 De speler vindt de afstand tussen punten fijn.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1761) Dit omdat er een goede balans zit tussen de hoeveelheid lopen en de hoeveelheid actief zoeken naar punten.
 
 [30:00 "GPS bleef heel even achter":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1800) Hier kunnen we niks aan doen, want dit ligt niet aan onze code. Het zou iets te maken kunnen hebben met hoe Android GPS data binnen krijgt.
 
-[33:05 De hint heeft een foutje:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1985) dit gaan we aanpassen.
+[33:05 De hint heeft een foutje:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1985) dit gaan we aanpassen. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 [34:09 Wat vond de speler er tot nu toe van?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2049) De speler wist aan het begin niet dat je de hele tijd tussen hints en de kaart kan wisselen, dus dat moet even duidelijk in de intro gezet worden. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
