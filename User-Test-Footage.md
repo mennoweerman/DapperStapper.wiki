@@ -129,5 +129,22 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [26:11 Tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1571) we verdelen het KIT tekstje over 2 delen.
 
+[27:57 "Ik denk dat het de bedoeling is dat ik die bocht naar rechts neem?...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1677) De hint is erg verwarrend i.v.m. de bocht naar rechts die er aan de andere kant zit, we gaan hem duidelijker maken door iets te zeggen in de richting van: "steek over en sla rechtsaf".
+
+[29:21 De speler vindt de afstand tussen punten fijn.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1761) Dit omdat er een goede balans zit tussen de hoeveelheid lopen en de hoeveelheid actief zoeken naar punten.
+
+[30:00 "GPS bleef heel even achter":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1800) Hier kunnen we niks aan doen, want dit ligt niet aan onze code. Het zou iets te maken kunnen hebben met hoe Android GPS data binnen krijgt.
+
+[33:05 De hint heeft een foutje:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1985) dit gaan we aanpassen.
+
+[34:09 Wat vond de speler er tot nu toe van?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2049) De speler wist aan het begin niet dat je de hele tijd tussen hints en de kaart kan wisselen, dus dat moet even duidelijk in de intro gezet worden.
+
+[35:11 Tekst staat over de knopjes heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2111) we verdelen de tekst over 2 stukjes.
+
+
+
+
+
+
 
 
