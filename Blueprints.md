@@ -27,6 +27,7 @@
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/086bc6af-2247-41b1-ac2f-3dc58467bfb9)
 
 ## WBP_GameUI
+**Event Graph**
 Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/ec7f3fa8-5192-47fe-9939-172b94d0c35a)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/1cb98452-7a90-4eec-8cf9-1510cff408e4)
@@ -34,6 +35,7 @@ Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0360cef3-53d4-4ee3-bf07-9b8ee4b45a80)  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6aa6a7c5-79f1-4965-b572-dedbd054d0ac)  
 In de widget zie je dat de functies voor het openen en sluiten van de inventaris worden aangeroepen, samen met een functie die ervoor zorgt dat een knop zichtbaar/onzichtbaar wordt.
+**Set Button Visibility**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/cd911659-cde0-41b6-98ac-ec646d22f280)  
 Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de first button drukt, de eerste pagina.
 
