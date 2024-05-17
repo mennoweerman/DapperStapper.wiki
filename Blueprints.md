@@ -1,4 +1,5 @@
 ## WBP_GameIntro
+Event Graph:
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f618b48c-d3e4-4ef6-853a-5e4b175581e2)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f4b56b92-71f8-4724-ba38-c780499b1ec9)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eebd110f-2b97-4854-b969-6bee9d830c78)
@@ -10,6 +11,18 @@
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fda7cf32-08a4-469b-87f1-7c7f08c580a8)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c9bd3ed8-2dae-477a-8fde-bcdf4b7b4d22)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/aa361eee-e2a1-45d2-821c-9ec1d8ce8785)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/22294f64-d00c-4f63-8ca8-b84696da4678)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7ce8aa1c-2daa-4856-b963-c163c4341391)
+
+Set Correct Next Text: 
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e7940949-4f12-495f-8f9e-95afa6c8bf56)
+
+Button Visibility:
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
+
+
+
+
 
 
 
