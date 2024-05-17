@@ -4,7 +4,7 @@
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eebd110f-2b97-4854-b969-6bee9d830c78)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/afb0d504-d51b-4c65-accd-cc4e92679c58)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6960262e-bccc-4167-92bb-7cb3b6c664e1)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/733b3b24-a8e5-4712-9bae-0b29adccbbb6)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/734b20d9-0328-4ac1-b484-30b802574d9f)
 
 
 
