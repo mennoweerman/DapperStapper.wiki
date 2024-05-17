@@ -88,6 +88,12 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ## S_PointHintInformation
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)
 
+## S_Info
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3fce4a63-62a6-4032-aaf5-3c7806fb9616)
+
+## S_LocationInfo
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8034d8a6-08ef-4f49-ad85-385dac480620)
+
 # Save Files 📌
 
 
