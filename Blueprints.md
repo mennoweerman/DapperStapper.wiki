@@ -36,7 +36,7 @@ Give Hint To Player:
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8e0d925-67b9-4c41-8d21-3ec6f6493dc9)
 
 ## BP_Inventory
-
+Event Graph:
 Eerst haal ik references op naar de save manager en de speler.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f7c0c01f-8686-48bf-8c4b-24f458c3ae76)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e7831dc9-7a8b-437b-8372-62ce8dc64b21)
