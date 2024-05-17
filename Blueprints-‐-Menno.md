@@ -33,9 +33,9 @@ Enum waarin de mode van een Point of Interest staat. De instellingen geven aan o
 Struct met een mascot pose mesh en slide text voor alle info per slide
 
 ## S_LocationInfo (Struct)
-![image](https://github.com/mennoweerman/OostQuest/assets/70953228/2dab1b9e-8c2c-40d3-aea2-9112b7e3eeeb)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3e9d29c0-fc5d-4256-86fd-3f61031da094)
 
-Struct met een building mesh van het gebouw en een array aan slide informatie
+Struct met een building mesh van het gebouw, array aan slide informatie en een informatie mode enum
 
 ## WBP_PointInformation (Widget)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c5979774-4d78-4dbd-95a3-298aaf515dc9)
