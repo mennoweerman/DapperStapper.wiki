@@ -53,6 +53,11 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/0ccb5702-dc83-45d3-bc4f-6d3de709e322)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ed14260b-f6b4-4365-8d9f-f82c3262a631)
 
+**Set Correct Next Text:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8b85646-078f-42a3-9a27-58f488fabc66)
+
+**Set Previous Button Visibility:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bc3681b5-f739-4fe3-988d-fff3b36a6d7d)
 
 # Blueprints 📌
 ## BP_MapSpline
