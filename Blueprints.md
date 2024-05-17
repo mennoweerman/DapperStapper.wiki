@@ -45,7 +45,6 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eaddcd01-76aa-4f7b-85ed-b53ec77e0039)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)
 
-
 # Blueprints 📌
 ## BP_MapSpline
 **Event Graph:**
@@ -69,10 +68,6 @@ De spawn inventory functie is voor het grote deel hetzelfde gebleven. Ik vraag n
 **Hide Inventory:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7f7f4cfd-6a35-4ec7-b117-8acbfdfde080)
 De hide inventory functie zorgt ervoor dat alle collectables van de holder die je meegeeft van het scherm worden gehaald. Ook heb je de optie om de zwarte plane die als achtergrond gebruikt aan of uit te zetten. 
-
-## BP_PointOfInterest
-**Construction Script:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/4f11f750-c0dc-4882-a011-d1201df2e09f)
 
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/67d542d5-53e7-4cf5-a2d1-082659141523)
