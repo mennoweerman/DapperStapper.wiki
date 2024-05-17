@@ -15,10 +15,10 @@
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/22294f64-d00c-4f63-8ca8-b84696da4678)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7ce8aa1c-2daa-4856-b963-c163c4341391)
 
-** Set Correct Next Text: **
+**Set Correct Next Text:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e7940949-4f12-495f-8f9e-95afa6c8bf56)
 
-** Button Visibility:**
+**Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
 
 ## WBP_HintMenu
