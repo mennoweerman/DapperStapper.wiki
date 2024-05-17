@@ -28,9 +28,8 @@
 
 ## WBP_GameUI
 **Event Graph:**
-
-Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/ec7f3fa8-5192-47fe-9939-172b94d0c35a)
+Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/1cb98452-7a90-4eec-8cf9-1510cff408e4)
   
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0360cef3-53d4-4ee3-bf07-9b8ee4b45a80)  
