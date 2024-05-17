@@ -23,7 +23,8 @@ Button Visibility:
 
 ## WBP_HintMenu
 Event Graph: 
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b3f16885-a7f5-4f7f-8992-ef6db53a80ec)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/261631a1-22db-47f9-a365-e3f38b5fa785)
+
 
 
 # Blueprints 📌
