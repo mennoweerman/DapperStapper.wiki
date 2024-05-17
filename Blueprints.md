@@ -41,6 +41,7 @@ Give Hint To Player:
 
 # Structs 📌
 S_PointHintInformation:
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)
 
 # Save Files 📌
