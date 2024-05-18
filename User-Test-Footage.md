@@ -151,7 +151,7 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [44:50 Wat zou je ervan vinden als je als gemeentemedewerker deze app zou moeten volgen? Hoe geschikt denk je dat het is voor verschillende kennisniveau's?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2690) De speler geeft aan dat hij het leuk zou vinden om zo een game uit te proberen en spelenderwijs dingen te ontdekken, ongeacht het kennisniveau. 
 
-[46:32 De tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2792) Deze gaan we verdelen over twee stukjes. [Zie hier.]([Zie hier.](https://trello.com/c/XDUX5xRj/108-1923-tekst-gaat-door-knoppen-heen-soms-bij-informatie-tekst-beter-indelen-om-dit-te-voorkomen-pas-nadat-het-beter-neergezet-is-m))
+[46:32 De tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2792) Deze gaan we verdelen over twee stukjes. [Zie hier.](https://trello.com/c/XDUX5xRj/108-1923-tekst-gaat-door-knoppen-heen-soms-bij-informatie-tekst-beter-indelen-om-dit-te-voorkomen-pas-nadat-het-beter-neergezet-is-m))
 
 [46:53 Het is niet helemaal duidelijk voor de speler wat "deze kant van het spoor" is:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2813) Dit gaan we anders verwoorden, zoals: "blijf aan de kant van het spoor waar je vandaan bent gekomen". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-hints-herschrijven-uit-user-test-feedback)
 
