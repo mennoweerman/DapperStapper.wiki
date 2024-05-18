@@ -95,43 +95,43 @@ Een andere tester had aangegeven dat hij het fijner zou vinden als te tekst snel
 
 ### Video 1
 
-[0:43 De introtekst is vervangen, een fout bij het mergen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=43) Dit gaan we weer goedzetten.
+[0:43 De introtekst is vervangen, een fout bij het mergen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=43) Dit gaan we weer goedzetten. [Zie hier.](https://trello.com/c/ffNY6rF6/128-1926-introtekst-opnieuw-in-de-game-zetten)
 
 Ook staat de plane achter de camera niet helemaal over het scherm heen, en de camera nogsteeds iets te ver van de speler. Dat gaan we allemaal beter neerzetten.
 
-[1:14 "Ik kijk waar ik naartoe moet, ik moet al die dingen pakken denk ik.":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=73) De speler snapte niet gelijk wat de bedoeling was, maar dat kwam waarschijnlijk door het feit dat de intro mist.
+[1:14 "Ik kijk waar ik naartoe moet, ik moet al die dingen pakken denk ik.":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=73) De speler snapte niet gelijk wat de bedoeling was, maar dat kwam waarschijnlijk door het feit dat de intro mist. [Intro opnieuw in de game zetten,](https://trello.com/c/ffNY6rF6/128-1926-introtekst-opnieuw-in-de-game-zetten) [intro herschrijven.](https://trello.com/c/aDxAnwn9/126-1928-introtekst-herschrijven)
 
-[3:05 "Waar ga ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=185) De speler snapt niet gelijk dat het model op het scherm hetgene is waar hij in het echt naar moet zoeken. Dit wordt duidelijk als we de introtekst iets aanpassen (en uiteraard weer goed erin zetten).
+[3:05 "Waar ga ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=185) De speler snapt niet gelijk dat het model op het scherm hetgene is waar hij in het echt naar moet zoeken. Dit wordt duidelijk als we de introtekst iets aanpassen (en uiteraard weer goed erin zetten). [Intro herschrijven.](https://trello.com/c/aDxAnwn9/126-1928-introtekst-herschrijven)
 
-[3:30 "Waar ben ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=210) De speler is vergeten waar hij naar opzoek was, en het was niet duidelijk dat je een knop hebt om je meest recent verkregen hint opnieuw te zien. Dit gaat opgelost worden wanneer de art voor de knoppen in de game zit.
+[3:30 "Waar ben ik naar opzoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=210) De speler is vergeten waar hij naar opzoek was, en het was niet duidelijk dat je een knop hebt om je meest recent verkregen hint opnieuw te zien. Dit gaat opgelost worden wanneer de art voor de knoppen in de game zit. [Zie hier.](https://trello.com/c/d3DXXdjx/124-1929-ui-art-implementeren)
 
 [3:53 "Loop weg van het water, houd de engel aan je linkerzijde, dat zou ook daar kunnen zijn...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=233) Deze hint is niet duidelijk genoeg, dat gaan we herschrijven. Ongeveer iets als: "Loop langs het gemeentehuis, en houd de engel aan je linkerzijde. Ga rechtdoor totdat je dit tegenkomt". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
-Ik geef later een aanwijzing dat de speler in het echt moet gaan zoeken naar de aanwijzing die je krijgt, dat moet ook duidelijker in de intro komen te staan.
+Ik geef later een aanwijzing dat de speler in het echt moet gaan zoeken naar de aanwijzing die je krijgt, dat moet ook duidelijker in de intro komen te staan. [intro herschrijven.](https://trello.com/c/aDxAnwn9/126-1928-introtekst-herschrijven)
 
-[6:51 "Ik denk dat ik de truc door heb":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=411) De speler snapte na het eerste punt heel snel hoe het werkte, dus als de intro goed duidelijk is, zal de game makkelijk te leren zijn.
+[6:51 "Ik denk dat ik de truc door heb":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=411) De speler snapte na het eerste punt heel snel hoe het werkte, dus als de intro goed duidelijk is, zal de game makkelijk te leren zijn. [intro herschrijven.](https://trello.com/c/aDxAnwn9/126-1928-introtekst-herschrijven)
 
-[8:45 Pieter paaltje staat nog in het scherm na het wegvliegen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=525) Dit gaan we fixen.
+[8:45 Pieter paaltje staat nog in het scherm na het wegvliegen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=525) Dit gaan we fixen. [Zie hier.](https://trello.com/c/DHj7BtJ9/122-1930-pieter-paaltje-model-onzichtbaar-maken-bij-uitvliegen)
 
 [12:20 "Oh dat is hier!":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=740) De speler heeft het volgende punt gevonden, maar omdat er in de hint nog stond "Hier sla je rechtsaf", ging hij rechtsaf en liep verder. Hij had eigenlijk de hint moeten sluiten. Dit gaan we duidelijker maken door het "Hier sla je rechtsaf"-gedeelte uit de hint weg te halen. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
-[14:51 "Dit ziet er uit als een schoolpleintje" & "Ik zie geen school":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=891) Dit was een volkstuintje waar Jungle ook mee bezig was, er hing een bordje waar op stond "Steentje eruit, plantje erin" en er stonden een paar plantjes. De school zat aan de overkant van de straat, maar het was de speler helemaal niet opgevallen dat er een school zat.
+[14:51 "Dit ziet er uit als een schoolpleintje" & "Ik zie geen school":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=891) Dit was een volkstuintje waar Jungle ook mee bezig was, er hing een bordje waar op stond "Steentje eruit, plantje erin" en er stonden een paar plantjes. De school zat aan de overkant van de straat, maar het was de speler helemaal niet opgevallen dat er een school zat. Dit gaan we fixen door de hint duidelijker te maken. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
 Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij de school niet had gezien. De hint moet duidelijker geschreven worden, iets in de richting van: "Je ziet links van de straat een basisschool, loop hier langs en ga linksaf". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
-[16:44 De speler opent het verkeerde punt:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1004) dit gaan we fixen door de punten op de juiste volgorde één voor één zichtbaar te maken, zodat hij alleen het eerstvolgende punt kan zien. Ook gaan we ervoor zorgen dat punten alleen zichtbaar worden als je binnen een bepaalde afstand staat.
+[16:44 De speler opent het verkeerde punt:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1004) dit gaan we fixen door de punten op de juiste volgorde één voor één zichtbaar te maken, zodat hij alleen het eerstvolgende punt kan zien. Ook gaan we ervoor zorgen dat punten alleen zichtbaar worden als je binnen een bepaalde afstand staat. [Punten één voor één zichtbaar maken,](https://trello.com/c/N6xa3PEt/121-1931-zorgen-dat-punten-een-voor-een-zichtbaar-zijn) [punten pas dichtbij zichtbaar maken.](https://trello.com/c/RHNGxn93/129-1926-punten-dichtbij-de-speler-pas-zichtbaar-maken)
 
-[17:44 Speler loopt niet door tot hij de hint in het echt heeft gevonden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1064) verbeteren door in de intro duidelijk te maken dat je ECHT moet zoeken naar het object in de hint.
+[17:44 Speler loopt niet door tot hij de hint in het echt heeft gevonden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1064) verbeteren door in de intro duidelijk te maken dat je ECHT moet zoeken naar het object in de hint. [Zie hier.](https://trello.com/c/aDxAnwn9/126-1928-introtekst-herschrijven)
 
-[20:50 Collectables hebben verschillende groottes op het scherm:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1250) Dit moeten we fixen door de collectables naar de juiste grootte te scalen bij het inspawnen.
+[20:50 Collectables hebben verschillende groottes op het scherm:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1250) Dit moeten we fixen door de collectables naar de juiste grootte te scalen bij het inspawnen. [Zie hier.](https://trello.com/c/zMfOOYbc/120-1932-collectables-en-hints-scalen-op-collectable-acquired-en-hintscreen)
 
-[24:34 De speler tikt het verkeerde punt 2x aan:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1474) dit komt doordat hij afgeleid was door de facecam, en niet omdat het onduidelijk was in-game. De camera zal echter nog dichter bij de speler worden gezet, zodat er minder van de omliggende omgeving te zien is.
+[24:34 De speler tikt het verkeerde punt 2x aan:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1474) dit komt doordat hij afgeleid was door de facecam, en niet omdat het onduidelijk was in-game. De camera zal echter nog dichter bij de speler worden gezet, zodat er minder van de omliggende omgeving te zien is. [Zie hier.](https://trello.com/c/W4RCZiZQ/130-195-camera-dichterbij-speler-zetten-en-op-een-goede-angle-zetten)
 
-[26:11 Tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1571) we verdelen het KIT tekstje over 2 delen.
+[26:11 Tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1571) we verdelen het KIT tekstje over 2 delen. [Zie hier.](https://trello.com/c/XDUX5xRj/108-1923-tekst-gaat-door-knoppen-heen-soms-bij-informatie-tekst-beter-indelen-om-dit-te-voorkomen-pas-nadat-het-beter-neergezet-is-m)
 
 [27:57 "Ik denk dat het de bedoeling is dat ik die bocht naar rechts neem?...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1677) De hint is erg verwarrend i.v.m. de bocht naar rechts die er aan de andere kant zit, we gaan hem duidelijker maken door iets te zeggen in de richting van: "steek over en sla rechtsaf". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
-[29:21 De speler vindt de afstand tussen punten fijn.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1761) Dit omdat er een goede balans zit tussen de hoeveelheid lopen en de hoeveelheid actief zoeken naar punten.
+[29:21 De speler vindt de afstand tussen punten fijn.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1761) Dit omdat er een goede balans zit tussen de hoeveelheid lopen en de hoeveelheid actief zoeken naar punten. 
 
 [30:00 "GPS bleef heel even achter":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=1800) Hier kunnen we niks aan doen, want dit ligt niet aan onze code. Het zou iets te maken kunnen hebben met hoe Android GPS data binnen krijgt.
 
@@ -139,24 +139,24 @@ Uiteindelijk liep de speler helemaal door naar de Dappermarkt en gaf aan dat hij
 
 [34:09 Wat vond de speler er tot nu toe van?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2049) De speler wist aan het begin niet dat je de hele tijd tussen hints en de kaart kan wisselen, dus dat moet even duidelijk in de intro gezet worden. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
-[35:11 Tekst staat over de knopjes heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2111) we verdelen de tekst over 2 stukjes.
+[35:11 Tekst staat over de knopjes heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2111) we verdelen de tekst over 2 stukjes. [Zie hier.](https://trello.com/c/XDUX5xRj/108-1923-tekst-gaat-door-knoppen-heen-soms-bij-informatie-tekst-beter-indelen-om-dit-te-voorkomen-pas-nadat-het-beter-neergezet-is-m)
 
 [35:43 Wat vind de speler van hoe het spel er uitziet?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2143) De speler vindt dat het er heel mooi uit ziet en het scherm duidelijk is. Hij komt erop terug dat het wisselen tussen de hint en de map aan het begin niet duidelijk was. [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
 
-[16:47 "Even kijken...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2207) De stenen van de Dapper Markt moeten duidelijker op de kaart staan, het is bijna niet te zien voor de speler momenteel.
+[16:47 "Even kijken...":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2207) De stenen van de Dapper Markt moeten duidelijker op de kaart staan, het is bijna niet te zien voor de speler momenteel. [Zie hier.](https://trello.com/c/RJxRGf9x/119-1933-punten-met-goede-rotatie-en-scale-neerzetten)
 
 [38:36 "Waar ben je naar op zoek?":](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2316) De speler was in de war wegens de aanwijzing van het gedichtgebouw, maar dat was nog niet de juiste art (het wordt een deel van het gedicht) dus als dat er in zit zal het duidelijk worden.
 
-[43:18 Insectenhotel staat niet helemaal op de goede plek:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2598) deze gaan we verplaatsen.
+[43:18 Insectenhotel staat niet helemaal op de goede plek:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2598) deze gaan we verplaatsen. [Zie hier.](https://trello.com/c/Ium4CSP1/118-1934-insectenhotel-verplaatsen)
 
-[44:50 Wat zou je ervan vinden als je als gemeentemedewerker deze app zou moeten volgen? Hoe geschikt denk je dat het is voor verschillende kennisniveau's?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2690) De speler geeft aan dat hij het leuk zou vinden om zo een game uit te proberen en spelenderwijs dingen te ontdekken, ongeacht het kennisniveau.
+[44:50 Wat zou je ervan vinden als je als gemeentemedewerker deze app zou moeten volgen? Hoe geschikt denk je dat het is voor verschillende kennisniveau's?](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2690) De speler geeft aan dat hij het leuk zou vinden om zo een game uit te proberen en spelenderwijs dingen te ontdekken, ongeacht het kennisniveau. 
 
-[46:32 De tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2792) Deze gaan we verdelen over twee stukjes.
+[46:32 De tekst gaat over de knoppen heen:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2792) Deze gaan we verdelen over twee stukjes. [Zie hier.]([Zie hier.](https://trello.com/c/XDUX5xRj/108-1923-tekst-gaat-door-knoppen-heen-soms-bij-informatie-tekst-beter-indelen-om-dit-te-voorkomen-pas-nadat-het-beter-neergezet-is-m))
 
-[46:53 Het is niet helemaal duidelijk voor de speler wat "deze kant van het spoor" is:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2813) Dit gaan we anders verwoorden, zoals: "blijf aan de kant van het spoor waar je vandaan bent gekomen".
+[46:53 Het is niet helemaal duidelijk voor de speler wat "deze kant van het spoor" is:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2813) Dit gaan we anders verwoorden, zoals: "blijf aan de kant van het spoor waar je vandaan bent gekomen". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-hints-herschrijven-uit-user-test-feedback)
 
-[48:46 Bij "ga rechts bij een groot grijs gebouw" is het niet duidelijk of je voor of na het gebouw naar rechts moet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2926) Dit gaan we veranderen naar "ga rechtsaf voor een groot grijs gebouw".
+[48:46 Bij "ga rechts bij een groot grijs gebouw" is het niet duidelijk of je voor of na het gebouw naar rechts moet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=2926) Dit gaan we veranderen naar "ga rechtsaf voor een groot grijs gebouw". [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-hints-herschrijven-uit-user-test-feedback)
 
-[50:45 De collectable bij het Dapperplein is er niet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3045) Dit gaan we fixen door de variabelen goed te zetten.
+[50:45 De collectable bij het Dapperplein is er niet.](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3045) Dit gaan we fixen door de variabelen goed te zetten. [Zie hier.](https://trello.com/c/00l3W2Ia/117-1935-dapperplein-collectable-fixen)
 
 [54:44 Speler kon De Bloem niet vinden:](https://youtu.be/mY9M6m6k2qo?list=PLhgAD563ZjbjxzOIbFIe1usww_6U3sl4M&t=3284) de speler wist niet dat het specifiek op het groenperkje stond. De hint is niet duidelijk genoeg, we gaan er in zetten: "ga opzoek naar dit kunstwerk op het groenperkje op het plein..." [Zie hier.](https://trello.com/c/ssqd9pW7/127-1927-onduidelijke-hints-herschrijven)
