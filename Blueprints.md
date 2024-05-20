@@ -129,6 +129,24 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/21da93f2-2abc-4c21-ad2a-646ecd082a9a)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)
 
+## BP_QuizManager
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/93b98905-fa61-458b-8cdf-6d894c479edd)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c17b2acf-b7ec-445b-9696-24ab4f7c50a8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b863f979-f09b-46b9-b517-575424d52777)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3509ddc1-805d-4e97-8ffd-eea4a14ff524)
+
+**Start Quiz:** 
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/392815e3-4b78-450f-8be7-4b0dac2b0f50)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7fbd5f62-77bf-4a61-ac52-f6a4940e7827)
+
+**Question Answered Correctly:** 
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3d5d3f58-b312-49d0-a701-1cbe2e1bb0d3)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/0b3e7ca1-32a3-4670-a3fd-eebc3ddb97b4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/4d4e24eb-2f5b-4c63-81ee-80b0d86cdd89)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b3506424-6bdd-46f5-a041-4a35945b3e0c)
+
+
 # Function Libraries 📌
 ## FL_WidgetFunctions
 **Remove Widgets:**
