@@ -95,6 +95,19 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/902f7bec-bdfc-494b-a621-f846daac7241)
 
+## WBP_AnswerButton
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3c10ee90-ea31-4b68-8802-cbaa6f029d21)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b0e8f5fa-ef53-4d66-9ef7-5ffec9ee1f8d)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ba3b2b48-4e3d-44b7-873e-095b05a406ea)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6645acde-e75a-4e7d-a925-925ca9e81c23)
+
+## WBP_CloseButton
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7685682-9b34-4bc1-90d6-7b364075db32)
+
+
+
 # Blueprints 📌
 ## BP_MapSpline
 **Event Graph:**
@@ -146,6 +159,11 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/4d4e24eb-2f5b-4c63-81ee-80b0d86cdd89)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b3506424-6bdd-46f5-a041-4a35945b3e0c)
 
+**Shrink Collectable Function:** 
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57fac012-ba12-4924-9e03-7a4565a8058a)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2e68ba6-d4bc-463b-ba22-6b494957ccf6)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fc8bdbb2-88f7-4283-b278-977ccf41fd1e)
+
 
 # Function Libraries 📌
 ## FL_WidgetFunctions
@@ -168,6 +186,15 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 
 ## S_LocationInfo
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8034d8a6-08ef-4f49-ad85-385dac480620)
+
+## S_QuizAnswer
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/28af3b9a-55c4-499e-a6b6-29eda7bec103)
+
+## S_QuizQuestion
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/1a0068d2-52be-4997-b150-e112a9e88d6f)
+
+## S_QuizQuestionSet
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5c535dd5-3b5f-452f-87c0-76182109326e)
 
 # Save Files 📌
 
