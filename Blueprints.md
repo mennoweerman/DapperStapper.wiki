@@ -105,7 +105,25 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ## WBP_CloseButton
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7685682-9b34-4bc1-90d6-7b364075db32)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d93af748-52fb-4d22-a6db-ff72dab7e556)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8cfe3d3d-31a7-4c24-94c7-f745317d0231)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7b3ca39f-b8b3-4581-ad47-0877608e4be8)
 
+**Close Function**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/51c87efe-e334-41a0-9fd5-f8ae7b1213b4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2c369cd-07f1-4dbc-883d-14c7ff323589)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a75ec2ef-2add-4c2d-ab68-5621bd5f9d94)
+
+## WBP_CollectableAcquired
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/75131e28-26c4-42f1-b11e-75f5385e042a)
+
+## WBP_QuizMenu
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/65d05087-6186-4144-8057-a6fa0a817187)
+
+**Close Function**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b4ed35f7-ad72-4ce8-95a6-b813681a3243)
 
 
 # Blueprints 📌
@@ -164,6 +182,40 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2e68ba6-d4bc-463b-ba22-6b494957ccf6)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fc8bdbb2-88f7-4283-b278-977ccf41fd1e)
 
+## BP_SaveManager
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/95ac77b8-4024-48b8-b571-9429709a70b6)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c20a38df-f73c-4634-bd24-002c85fab6cd)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/205b8bdf-dd6e-4cdf-8a84-458c76364fac)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/4c55b1ba-90db-4573-989d-f6f04c8c30d0)
+
+**Create or Load Game Save:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f91c03b2-349f-4a7a-b94e-6b2ebc630f5b)
+
+**Create or Load Reiger Save:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2ca9264d-ba51-4c6b-bfcc-e6deb2384697)
+
+## TopDownCharacter
+**Event Graph:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/da56e35d-eec3-4f85-905a-e698263db052)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2edde353-bd94-45dc-b449-80209053b9c8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7762fa9c-296a-4069-9aa0-2fb694edabed)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d86cd095-fff7-49c8-9193-d1b1ddeb8f53)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7e49150c-e969-440a-9913-d9499470dc9e)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/56d5f33e-3d89-4404-aaac-0487d2bc40e0)
+
+**Add Main Widget**
+Dit stukje code voegt de widget toe aan de viewport zodat het zichtbaar is voor de speler.
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3bf4448b-a15b-41ec-852d-fae751b23e6f)
+
+**Convert Gps:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/50fa7f74-94a0-44d0-8194-2dd35c4cf384)  
+Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de waardes met de minimale en maximale coordinaten van de Dapperbuurt. Daarmee krijg je dus een waarde van 0 tot 1. Als je die waarde vermenigvuldigt met de maximale Unreal coordinaten van het level in Unreal, krijg je dus de goede locatie waar de speler in de game naartoe gaat. Met de simple move to location node zorg ik ervoor dat de AI naar de goede plek in game beweegt.
+
+**Repeat Hint:**
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c8ab1f9-605e-42b9-956d-b32bf96a38c4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c42e79b-80a1-4f87-89f2-4dc9983135e5)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d0a1d85e-8c4e-4182-8645-837031bafb75)
 
 # Function Libraries 📌
 ## FL_WidgetFunctions
@@ -197,7 +249,11 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5c535dd5-3b5f-452f-87c0-76182109326e)
 
 # Save Files 📌
+## BP_SaveGame
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c9f56d4b-c74e-4b1f-ae80-9af4c5761c71)
 
+## BP_SaveMinigame
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d2c66aaa-9e85-4596-bd7e-b4c5996cd2a5)
 
 
 
