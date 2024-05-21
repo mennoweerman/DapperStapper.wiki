@@ -11,9 +11,11 @@ Als je op "start quiz" tikt, krijg je de eerste quizvraag te zien. Deze bestaat 
 
 Om een quizvraag te beantwoorden, tik je op een van de antwoorden. De achtergrond van dat antwoord wordt vervolgens rood of groen, afhankelijk van of het klopt of niet. Je kunt zoveel foute antwoorden aantikken als je maar wilt, de quiz zal niet verder gaan tot en met de speler het juiste antwoord heeft aangetikt. Als je over een knop die nog niet aangetikt is hovert, zie je dat hij iets lichter van kleur wordt. Als je over een rode of groene knop heen hovert, blijft hij dezelfde tint rood of groen.
 
-Indien je het juiste antwoord hebt aangetikt, gaat er een korte wachttijd van 0,7 seconden beginnen en daarna zal de quiz verder gaan naar de volgende vraag. Deze ziet er het zelfde uit, alleen de vraag en de mogelijke antwoorden zijn anders. 
+Indien je het juiste antwoord hebt aangetikt, gaat er een korte wachttijd van 0,7 seconden beginnen en daarna zal de quiz verder gaan naar de volgende vraag. Deze ziet er het zelfde uit, alleen de vraag en de mogelijke antwoorden zijn anders.
 
-Nadat je de laatste vraag goed hebt beantwoord, krijg je een collectable op het scherm.
+Tijdens de hele quiz blijft Pieter op het scherm. Als je goed beantwoord, worden zijn ogen en mond groen, als je fout beantwoord worden zijn ogen en mond rood.
+
+Nadat je de laatste vraag goed hebt beantwoord, krijg je een collectable op het scherm. Pieter gaat van het scherm af op dit punt.
 
 ## 📌 Collectable
 
