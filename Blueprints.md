@@ -16,9 +16,6 @@ Patricia,
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/22294f64-d00c-4f63-8ca8-b84696da4678)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7ce8aa1c-2daa-4856-b963-c163c4341391)
 
-**Set Correct Next Text:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/e7940949-4f12-495f-8f9e-95afa6c8bf56)
-
 **Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
 
@@ -54,9 +51,6 @@ Patricia,
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/723554da-2905-4d69-bf03-6b6f488532be)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/0ccb5702-dc83-45d3-bc4f-6d3de709e322)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ed14260b-f6b4-4365-8d9f-f82c3262a631)
-
-**Set Correct Next Text:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8b85646-078f-42a3-9a27-58f488fabc66)
 
 **Set Previous Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bc3681b5-f739-4fe3-988d-fff3b36a6d7d)
