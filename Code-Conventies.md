@@ -16,13 +16,13 @@ Je schrijft een categorie altijd in het Engels en met PascalCasing.
   
   
 Comments worden altijd geschreven in het Engels.
-Normale comments zijn wit
+Normale comments zijn wit.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/996b0027-516e-4f8f-aada-c628327e8e04)  
-Comments die nog niet door de andere developers zijn gecheckt zijn blauw
+Comments die nog niet door de andere developers zijn gecheckt zijn blauw.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/2bdc523d-dc94-4fae-b9cf-c89e1af47757)  
-Sub comments zijn zwart
+Sub comments zijn zwart.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/40cea30d-784b-4c3f-b288-70e6c6856190)  
-Comments die om code heen staan die uiteindelijk verwijderd wordt moeten rood zijn
+Comments die om code heen staan die uiteindelijk verwijderd wordt moeten rood zijn.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/41df0a70-b2b7-4685-a5e7-cd35e373b1d7)  
-Comments om code dat nog verbeterd/aangepast moet worden zijn geel.
+Comments om code dat nog verbeterd/aangepast moet worden zijn geel.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/28f38c75-9f7e-4e42-8c40-6c52ab398031)
