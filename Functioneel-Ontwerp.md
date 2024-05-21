@@ -42,3 +42,7 @@ Als je een collectable verzamelt hebt, zal de game opslaan. Dit in verband met a
 ## 📌 New Game
 
 Als je al een save file hebt, dan heb je op het main menu een knop staan met new game. Als je deze knop indrukt zorgt het ervoor dat jouw oude save file weggegooid word en een nieuwe save file aangemaakt wordt. Hierdoor zou je meerdere keren de game kunnen spelen/gebruiken om mensen voor te stellen aan de Dapperbuurt.
+
+## 📌 Ending
+
+Het eind sequence van het spel start als de speler alle collectables heeft verzameld en dan weer op het gemeentehuis drukt. Een widget komt op het scherm, Pieter feliciteerd de speler en geeft de speler de Dapperbuurt medaille. De speler heeft op dit punt alleen de optie om op een knop te drukken die ervoor zorgt dat het hoofdmenu weer tevoorschijn komt.
