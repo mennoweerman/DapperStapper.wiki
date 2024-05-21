@@ -267,7 +267,8 @@ Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/1a0068d2-52be-4997-b150-e112a9e88d6f)
 
 ## S_QuizQuestionSet
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5c535dd5-3b5f-452f-87c0-76182109326e)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/4c3ca8bc-30f7-4da9-86ef-9f12c99906d8)  
+Patricia  
 
 ## S_PieterSettings
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/4a112aff-b062-43c1-9d7c-9e9a69f33b94)  
