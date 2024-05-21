@@ -1,19 +1,22 @@
 ## Dit zijn onze Code Conventies. Wil je onze code inzien, dan kun je [hier](https://github.com/mennoweerman/OostQuest/wiki/Blueprints) terecht.
 
-Alle variabelen worden in PascalCase geschreven
-
+## Functies  
 Een functie wordt gebruikt wanneer je 10 of meer nodes hebt of als je de code wilt hergebruiken. Aan het einde van een functie moet altijd een return node.  
 Bijvoorbeeld: Movement snelheid meegeven aan een ingespawnde vijand.
 ![afbeelding](https://github.com/mennoweerman/OostQuest/assets/70643398/4100b2c6-209c-46fa-97d8-766f56f7d3f3)
 ![afbeelding](https://github.com/mennoweerman/OostQuest/assets/70643398/50d70421-8d6a-4a87-ad19-7b2539b9c335)
 
+## Errors en Warnings  
 Wanneer je een error message schrijft, gebruik je de format 'ERROR: (error message) in (blueprintnaam)'. De lengte van de print moet op minimaal 10 seconden worden neergezet en de tekstkleur moet rood.
 ![image](https://github.com/mennoweerman/OostQuest/assets/70643398/c98cf03b-ee75-4280-b5c3-eee4f333b8c7)  
 Voor warnings gebruik je dezelfde format, maar dan met 'WARNING: (message)' en met een gele tekstkleur.
-
+  
+## Variabelen
+Alle variabelen worden in PascalCase geschreven  
 Je schrijft een categorie altijd in het Engels en met PascalCasing. Alle variabelen moeten in een categorie.
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/981102ce-4e12-4214-b6ae-70d354c02c53)  
   
+## Comments  
 Comments worden altijd geschreven in het Engels.
 Normale comments zijn wit.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/996b0027-516e-4f8f-aada-c628327e8e04)  
