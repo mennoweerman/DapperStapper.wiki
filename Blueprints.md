@@ -250,6 +250,10 @@ Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de 
 ## E_LocationSetting
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/63f54dce-fb1b-4c59-ab34-784a942624d8)
 
+## E_PieterStates
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/bcefb8f0-7ca1-4b29-8d13-52621ec1e795)  
+Patricia
+
 # Structs 📌
 ## S_PointHintInformation
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)
@@ -268,6 +272,10 @@ Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de 
 
 ## S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/5c535dd5-3b5f-452f-87c0-76182109326e)
+
+## S_PieterSettings
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/4a112aff-b062-43c1-9d7c-9e9a69f33b94)  
+Patricia
 
 # Save Files 📌
 ## BP_SaveGame
