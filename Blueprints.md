@@ -209,14 +209,15 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 Dit stukje code voegt de widget toe aan de viewport zodat het zichtbaar is voor de speler.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3bf4448b-a15b-41ec-852d-fae751b23e6f)
 
-**Convert Gps:**
+**Convert Gps:**  
+(Bart)  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/50fa7f74-94a0-44d0-8194-2dd35c4cf384)  
 Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de waardes met de minimale en maximale coordinaten van de Dapperbuurt. Daarmee krijg je dus een waarde van 0 tot 1. Als je die waarde vermenigvuldigt met de maximale Unreal coordinaten van het level in Unreal, krijg je dus de goede locatie waar de speler in de game naartoe gaat. Met de simple move to location node zorg ik ervoor dat de AI naar de goede plek in game beweegt.
 
-**Repeat Hint:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c8ab1f9-605e-42b9-956d-b32bf96a38c4)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c42e79b-80a1-4f87-89f2-4dc9983135e5)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d0a1d85e-8c4e-4182-8645-837031bafb75)
+**Repeat Hint:**  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c8ab1f9-605e-42b9-956d-b32bf96a38c4)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c42e79b-80a1-4f87-89f2-4dc9983135e5)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d0a1d85e-8c4e-4182-8645-837031bafb75)  
 
 # Function Libraries 📌
 ## FL_WidgetFunctions
