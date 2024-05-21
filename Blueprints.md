@@ -197,7 +197,8 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2ca9264d-ba51-4c6b-bfcc-e6deb2384697)
 
 ## TopDownCharacter
-**Event Graph:**
+**Event Graph:**  
+Meer informatie over de GPS is hier te vinden: https://github.com/mennoweerman/DapperStapper/wiki/Technisch-Ontwerp#gps  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/da56e35d-eec3-4f85-905a-e698263db052)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2edde353-bd94-45dc-b449-80209053b9c8)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7762fa9c-296a-4069-9aa0-2fb694edabed)
