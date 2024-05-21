@@ -104,7 +104,8 @@ Patricia
 **Event Graph:**  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3c10ee90-ea31-4b68-8802-cbaa6f029d21)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/deed0a76-239b-4247-8308-e81319b2e833)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/deed0a76-239b-4247-8308-e81319b2e833)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b3a09594-3f0e-4b7a-b67a-2bbdc3e07709)  
 Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/ad5cddeb-a4b3-49bb-807c-b64d2eb93909)  
@@ -113,31 +114,41 @@ Patricia
 Patricia
 
 **Toggle Pieter State:**  
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0efbd0ea-29d0-4009-9dd5-09ab7cedb4a4)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0efbd0ea-29d0-4009-9dd5-09ab7cedb4a4)  
+Patricia  
 
 ## WBP_CloseButton
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7685682-9b34-4bc1-90d6-7b364075db32)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d93af748-52fb-4d22-a6db-ff72dab7e556)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8cfe3d3d-31a7-4c24-94c7-f745317d0231)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7b3ca39f-b8b3-4581-ad47-0877608e4be8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7685682-9b34-4bc1-90d6-7b364075db32)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d93af748-52fb-4d22-a6db-ff72dab7e556)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8cfe3d3d-31a7-4c24-94c7-f745317d0231)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7b3ca39f-b8b3-4581-ad47-0877608e4be8)  
+Patricia  
 
 **Close Function**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/51c87efe-e334-41a0-9fd5-f8ae7b1213b4)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2c369cd-07f1-4dbc-883d-14c7ff323589)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a75ec2ef-2add-4c2d-ab68-5621bd5f9d94)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/51c87efe-e334-41a0-9fd5-f8ae7b1213b4)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2c369cd-07f1-4dbc-883d-14c7ff323589)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a75ec2ef-2add-4c2d-ab68-5621bd5f9d94)  
+Patricia  
 
 ## WBP_CollectableAcquired
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/75131e28-26c4-42f1-b11e-75f5385e042a)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/75131e28-26c4-42f1-b11e-75f5385e042a)  
+Patricia  
 
 ## WBP_QuizMenu
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/65d05087-6186-4144-8057-a6fa0a817187)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/65d05087-6186-4144-8057-a6fa0a817187)  
+Patricia  
 
 **Close Function**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b4ed35f7-ad72-4ce8-95a6-b813681a3243)
-
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b4ed35f7-ad72-4ce8-95a6-b813681a3243)  
+Patricia  
 
 # Blueprints 📌
 ## BP_MapSpline
