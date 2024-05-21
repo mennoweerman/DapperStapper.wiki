@@ -26,4 +26,4 @@ Terug in Blender maken we een copy van de low poly versie en combinen we alle lo
 
 ## Importeren in Unreal Engine
 
-Als het geimporteerd wordt naar Unreal Engine is het enige wat er in de instellingen aangepast wordt dat er geen materials aangemaakt worden.
+Na het exporteren van de textures importeren wij het model en de textures in Unreal Engine 4. Het enigste wat wij aan de import settings veranderen is dat de Engine niet automatisch een materiaal aan maakt. Na dat het model met de textures zijn geimporteerd, maken wij een material instance aan. In dit materiaal slepen we dan de textures in de bijbehorende channels. Bij de ORM texture veranderen wij de 'compression settings' naar 'Mask (no RGB)'. De rest van de textures blijven hetzelfde. Hierna slepen wij het materiaal op het model en zijn we klaar.
