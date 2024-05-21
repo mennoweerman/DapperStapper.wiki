@@ -31,4 +31,4 @@ We slaan alles op en pushen het vervolgens naar onze eigen branch.
 
 ## Naming conventions  
 Alle geexporteerde assets krijgen een nederlandse naam en die naam moet beginnen met een hoofdletter.
-Alle static meshes krijgen SM_(Modelnaam). De textures T_(Texturenaam). De materials M_(Materialnaam). Skeletal Meshes krijgen SK_(Meshnaam). Alle animaties zijn geschreven in snake_case, en hebben anim in de naam staan.
+Alle static meshes krijgen SM_(Modelnaam). De textures T_(Texturenaam). De materials M_(Materialnaam). Skeletal Meshes krijgen SK_(Meshnaam). Alle animaties zijn geschreven in snake_case, en hebben 'anim' in de naam staan.
