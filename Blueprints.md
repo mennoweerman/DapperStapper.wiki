@@ -138,7 +138,7 @@ Patricia
 
 **Give Hint To Player:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8e0d925-67b9-4c41-8d21-3ec6f6493dc9)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/408934bc-27d5-4dd2-91f6-05be0296ce64)
 
 ## BP_Inventory  
 De hele inventaris is door Bart gemaakt.  
