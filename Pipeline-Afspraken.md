@@ -30,4 +30,4 @@ Na het exporteren van de textures importeren wij het model en de textures in Unr
 We slaan alles op en pushen het vervolgens naar onze eigen branch. 
 
 ## Textures  
-Alle textures zijn in 4k resolutie geexporteerd
+Alle textures zijn in 4k resolutie geexporteerd.
