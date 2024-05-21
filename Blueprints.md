@@ -99,14 +99,14 @@ Patricia,
 
 ## WBP_AnswerButton
 **Event Graph:**  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3c10ee90-ea31-4b68-8802-cbaa6f029d21)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3c10ee90-ea31-4b68-8802-cbaa6f029d21)  
 Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/deed0a76-239b-4247-8308-e81319b2e833)
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b3a09594-3f0e-4b7a-b67a-2bbdc3e07709)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b3a09594-3f0e-4b7a-b67a-2bbdc3e07709)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/ad5cddeb-a4b3-49bb-807c-b64d2eb93909)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/ad5cddeb-a4b3-49bb-807c-b64d2eb93909)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7ae08d16-5ec1-4f38-9396-71bcf14ff73f)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7ae08d16-5ec1-4f38-9396-71bcf14ff73f)  
 Patricia
 
 **Toggle Pieter State:**  
@@ -179,21 +179,21 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3509ddc1-805d-4e97-8ffd-eea4a14ff524)
 
 **Start Quiz:** 
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/68875127-d9b4-443e-991c-6b946d47f9c0)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/68875127-d9b4-443e-991c-6b946d47f9c0)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/588a8dab-2f52-455a-a6b4-e1c6b09d3fab)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/588a8dab-2f52-455a-a6b4-e1c6b09d3fab)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/e915d56e-1ec6-4f7a-9f00-6c8197af84f1)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/e915d56e-1ec6-4f7a-9f00-6c8197af84f1)  
 Patricia
 
 **Question Answered Correctly:** 
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/08191154-f650-4bb8-b4a3-59d118ff2379)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/08191154-f650-4bb8-b4a3-59d118ff2379)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/5c514e84-7d51-4d5f-b9b7-388d014d78d8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/5c514e84-7d51-4d5f-b9b7-388d014d78d8)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/60b38b6b-5eac-43df-bb35-9095780fce25)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/60b38b6b-5eac-43df-bb35-9095780fce25)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f1bb1c06-9114-420f-ae19-9cb194680922)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f1bb1c06-9114-420f-ae19-9cb194680922)  
 Patricia
 
 **Shrink Collectable Function:** 
