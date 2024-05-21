@@ -1,18 +1,21 @@
 # Widgets 📌
 ## WBP_GameIntro
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f618b48c-d3e4-4ef6-853a-5e4b175581e2)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f618b48c-d3e4-4ef6-853a-5e4b175581e2)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f4b56b92-71f8-4724-ba38-c780499b1ec9)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eebd110f-2b97-4854-b969-6bee9d830c78)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/6a474473-aacc-4fce-8754-41365e2185e6)
-Patricia,
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6960262e-bccc-4167-92bb-7cb3b6c664e1)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/734b20d9-0328-4ac1-b484-30b802574d9f)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/994b629d-a2f5-466b-9e6c-ea478e39558a)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fda7cf32-08a4-469b-87f1-7c7f08c580a8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/994b629d-a2f5-466b-9e6c-ea478e39558a)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fda7cf32-08a4-469b-87f1-7c7f08c580a8)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0c1be97c-ba05-49d3-ae0e-233a4879fe77)  
-Patricia,  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/aa361eee-e2a1-45d2-821c-9ec1d8ce8785)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/22294f64-d00c-4f63-8ca8-b84696da4678)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7ce8aa1c-2daa-4856-b963-c163c4341391)
@@ -22,8 +25,10 @@ Patricia,
 
 ## WBP_HintMenu
 **Event Graph:** 
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/261631a1-22db-47f9-a365-e3f38b5fa785)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/086bc6af-2247-41b1-ac2f-3dc58467bfb9)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/261631a1-22db-47f9-a365-e3f38b5fa785)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/086bc6af-2247-41b1-ac2f-3dc58467bfb9)  
+Patricia  
 
 ## WBP_GameUI
 **Event Graph:**
@@ -42,16 +47,19 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ## WBP_PointInformation
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eaddcd01-76aa-4f7b-85ed-b53ec77e0039)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/29e5d81c-a583-403e-a4e7-4c9f09e2943d)
-Patricia,
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/29e5d81c-a583-403e-a4e7-4c9f09e2943d)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bd1b4eb3-bd6c-4e5d-a494-fccd4b58ef99)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ba0cc456-1852-461c-a747-62d6a8bdddfb)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/723554da-2905-4d69-bf03-6b6f488532be)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/0ccb5702-dc83-45d3-bc4f-6d3de709e322)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ed14260b-f6b4-4365-8d9f-f82c3262a631)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ed14260b-f6b4-4365-8d9f-f82c3262a631)  
+Patricia  
 
 **Set Previous Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bc3681b5-f739-4fe3-988d-fff3b36a6d7d)
