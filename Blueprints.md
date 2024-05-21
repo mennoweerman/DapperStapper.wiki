@@ -178,9 +178,9 @@ Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/68875127-d9b4-443e-991c-6b946d47f9c0)  
 Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/588a8dab-2f52-455a-a6b4-e1c6b09d3fab)  
-Patricia
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/e915d56e-1ec6-4f7a-9f00-6c8197af84f1)  
-Patricia
+Patricia  
 
 **Question Answered Correctly:** 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/08191154-f650-4bb8-b4a3-59d118ff2379)  
@@ -258,7 +258,7 @@ Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3fce4a63-62a6-4032-aaf5-3c7806fb9616)
 
 ## S_LocationInfo
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/8034d8a6-08ef-4f49-ad85-385dac480620)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f34e5622-6dcf-4a61-87c2-7af886ed157c)
 
 ## S_QuizAnswer
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/28af3b9a-55c4-499e-a6b6-29eda7bec103)
