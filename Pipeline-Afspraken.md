@@ -25,9 +25,6 @@ We exporteren 3 textures: Basecolor, Normal en ORM (occlusion, roughness en meta
 Terug in Blender maken we een copy van de low poly versie en combinen we alle losse meshes tot 1. We zorgen ervoor dat de pivot in het midden van de mesh staat op de grond zodat hij niet zweeft of door de vloer zit, we zorgen er ook voor dat de mesh in het midden van de wereld staat (world origin). We maken ook zelf de collision met basic shapes. De benaming van de mesh en collision is als volgt: SM_Mesh (mesh) UCX_SM_Mesh (Collision). We geven de mesh een material met de naam: MI_Mesh. We exporteren dit allemaal in 1 FBX. We zorgen ervoor dat in de export settings –Y forward is en Z up. 
 
 ## Importeren in Unreal Engine
-
-Na het exporteren van de textures importeren wij het model en de textures in Unreal Engine 4. Het enigste wat wij aan de import settings veranderen is dat de Engine niet automatisch een materiaal aan maakt. Nadat het model met de textures zijn geimporteerd, maken wij een material instance aan. In dit materiaal slepen we dan de textures in de bijbehorende channels. Bij de ORM texture veranderen wij de 'compression settings' naar 'Mask (no RGB)'. De rest van de textures blijven hetzelfde. Hierna slepen wij het materiaal op het model en zijn we klaar.  
+  
+Alle textures zijn in 4k resolutie geexporteerd en de scale van het model wordt door de developers aangepast in de engine. Na het exporteren van de textures importeren wij het model en de textures in Unreal Engine 4. Het enigste wat wij aan de import settings veranderen is dat de Engine niet automatisch een materiaal aan maakt. Nadat het model met de textures zijn geimporteerd, maken wij een material instance aan. In dit materiaal slepen we dan de textures in de bijbehorende channels. Bij de ORM texture veranderen wij de 'compression settings' naar 'Mask (no RGB)'. De rest van de textures blijven hetzelfde. Hierna slepen wij het materiaal op het model en zijn we klaar.  
 We slaan alles op en pushen het vervolgens naar onze eigen branch. 
-
-## Textures  
-Alle textures zijn in 4k resolutie geexporteerd.
