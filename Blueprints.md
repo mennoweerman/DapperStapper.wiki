@@ -153,11 +153,14 @@ Patricia
 # Blueprints 📌
 ## BP_MapSpline
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57ea5abb-0988-4cc3-93f1-9e1006c6c7f3)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57ea5abb-0988-4cc3-93f1-9e1006c6c7f3)  
+Patricia  
 
 **Give Hint To Player:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/408934bc-27d5-4dd2-91f6-05be0296ce64)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/408934bc-27d5-4dd2-91f6-05be0296ce64)  
+Patricia  
 
 ## BP_Inventory  
 De hele inventaris is door Bart gemaakt.  
@@ -181,17 +184,22 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 **Event Graph**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/67d542d5-53e7-4cf5-a2d1-082659141523)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a910dd53-3958-4b6e-a461-f6cc2d905f07)
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b62f86ac-2aff-4791-b244-a7b49c83321e)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b62f86ac-2aff-4791-b244-a7b49c83321e)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/23cde84e-7f72-4b2e-a848-a545b9156d04)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)
 
 ## BP_QuizManager
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/93b98905-fa61-458b-8cdf-6d894c479edd)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c17b2acf-b7ec-445b-9696-24ab4f7c50a8)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b863f979-f09b-46b9-b517-575424d52777)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3509ddc1-805d-4e97-8ffd-eea4a14ff524)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/93b98905-fa61-458b-8cdf-6d894c479edd)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c17b2acf-b7ec-445b-9696-24ab4f7c50a8)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b863f979-f09b-46b9-b517-575424d52777)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3509ddc1-805d-4e97-8ffd-eea4a14ff524)  
+Patricia  
 
 **Start Quiz:** 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/68875127-d9b4-443e-991c-6b946d47f9c0)  
@@ -212,9 +220,12 @@ Patricia
 Patricia
 
 **Shrink Collectable Function:** 
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57fac012-ba12-4924-9e03-7a4565a8058a)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2e68ba6-d4bc-463b-ba22-6b494957ccf6)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fc8bdbb2-88f7-4283-b278-977ccf41fd1e)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57fac012-ba12-4924-9e03-7a4565a8058a)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2e68ba6-d4bc-463b-ba22-6b494957ccf6)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fc8bdbb2-88f7-4283-b278-977ccf41fd1e)  
+Patricia  
 
 ## BP_SaveManager
 **Event Graph:**
@@ -232,14 +243,16 @@ Patricia
 ## TopDownCharacter
 **Event Graph:**  
 Meer informatie over de GPS is hier te vinden: https://github.com/mennoweerman/DapperStapper/wiki/Technisch-Ontwerp#gps  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/da56e35d-eec3-4f85-905a-e698263db052)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2edde353-bd94-45dc-b449-80209053b9c8)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/da56e35d-eec3-4f85-905a-e698263db052)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/913b6569-63bb-43bb-96d7-524ce0a29c1e)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7762fa9c-296a-4069-9aa0-2fb694edabed)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d86cd095-fff7-49c8-9193-d1b1ddeb8f53)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7e49150c-e969-440a-9913-d9499470dc9e)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/56d5f33e-3d89-4404-aaac-0487d2bc40e0)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/56d5f33e-3d89-4404-aaac-0487d2bc40e0)  
+Patricia  
 
-**Add Main Widget**
+**Add Main Widget**  
 Dit stukje code voegt de widget toe aan de viewport zodat het zichtbaar is voor de speler.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3bf4448b-a15b-41ec-852d-fae751b23e6f)
 
@@ -250,13 +263,17 @@ Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de 
 
 **Repeat Hint:**  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c8ab1f9-605e-42b9-956d-b32bf96a38c4)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7c42e79b-80a1-4f87-89f2-4dc9983135e5)  
+Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d0a1d85e-8c4e-4182-8645-837031bafb75)  
+Patricia  
 
 # Function Libraries 📌
 ## FL_WidgetFunctions
 **Remove Widgets:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c99e07e0-0440-485c-9899-3d10bb4c91cb)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c99e07e0-0440-485c-9899-3d10bb4c91cb)  
+Patricia  
 
 # Enumerators 📌
 ## E_LocationEnum
@@ -271,19 +288,23 @@ Patricia
 
 # Structs 📌
 ## S_PointHintInformation
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)  
+Patricia  
 
 ## S_Info
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3fce4a63-62a6-4032-aaf5-3c7806fb9616)
 
 ## S_LocationInfo
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f34e5622-6dcf-4a61-87c2-7af886ed157c)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f34e5622-6dcf-4a61-87c2-7af886ed157c)  
+Patricia  
 
 ## S_QuizAnswer
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/28af3b9a-55c4-499e-a6b6-29eda7bec103)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/28af3b9a-55c4-499e-a6b6-29eda7bec103)  
+Patricia  
 
 ## S_QuizQuestion
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/1a0068d2-52be-4997-b150-e112a9e88d6f)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/1a0068d2-52be-4997-b150-e112a9e88d6f)  
+Patricia  
 
 ## S_QuizQuestionSet
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/4c3ca8bc-30f7-4da9-86ef-9f12c99906d8)  
