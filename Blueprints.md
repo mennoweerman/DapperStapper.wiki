@@ -135,7 +135,8 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a8e0d925-67b9-4c41-8d21-3ec6f6493dc9)
 
-## BP_Inventory
+## BP_Inventory  
+De hele inventaris is door Bart gemaakt.  
 **Event Graph:**
 Eerst haal ik references op naar de save manager en de speler.
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/f7c0c01f-8686-48bf-8c4b-24f458c3ae76)
