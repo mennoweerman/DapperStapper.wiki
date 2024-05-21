@@ -70,4 +70,4 @@ Het probleem wat ik daarna kreeg is dat de package manager zei dat de packages c
   
 Nadat de engine compiled was teste ik dezelfde reeks aan nodes die ik in Unreal 5 heb gebruikt en kreeg ik het de 1ste keer werkend. Fijn, dacht ik, op dat punt. Helaas kreeg ik het daarna niet meer werkend. Nadat ik een week heb besteed om het project te compilen voor meerdere versies van Android, andere Android settings heb geprobeerd en de engine opnieuw heb gecompiled, heb ik besloten om de GPS feature te droppen omdat het voor te veel problemen en hoofdpijn zorgde.
   
-Menno heeft deze feature later opgepakt en heeft de GPS werkend gekregen. Wij weten niet hoe of waarom het nu wel werkt, maar het werkt wel.
+Menno heeft deze feature later opgepakt en heeft de GPS werkend gekregen. De reden waarom de GPS nu wel werkt weten wij niet, maar het werkt nu wel zoals die hoort.
