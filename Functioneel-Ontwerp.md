@@ -25,7 +25,7 @@ Als je klaar bent met het verzamelen van de collectable of als er geen collectab
 
 ## 📌 Inventaris
 
-Rechtsboven op het scherm zit een knop waarmee je de inventaris kan openen. Deze knop is alleen zichtbaar als je niet in een quiz of een ander menu zit. Als je erop drukt komt een achtergrond tevoorschijn die de gameplay bedekt en de collectables die je hebt gevonden. Als je in de inventaris zit, kan je op de collectables drukken om meer informatie erover te zien. Wanneer je de inventaris wilt sluiten, druk je op dezelfde knop waarmee je de inventaris opent.
+Rechtsboven op het scherm zit een knop waarmee je de inventaris kan openen. Deze knop is alleen zichtbaar als je niet in een quiz of een ander menu zit. Als je erop drukt komt een achtergrond tevoorschijn die de gameplay bedekt en de collectables die je hebt gevonden. Wanneer je de inventaris wilt sluiten, druk je op dezelfde knop waarmee je de inventaris opent.
 
 ## 📌 Game intro 
 
