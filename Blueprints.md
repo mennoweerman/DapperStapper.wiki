@@ -171,8 +171,12 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3509ddc1-805d-4e97-8ffd-eea4a14ff524)
 
 **Start Quiz:** 
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/392815e3-4b78-450f-8be7-4b0dac2b0f50)
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7fbd5f62-77bf-4a61-ac52-f6a4940e7827)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/68875127-d9b4-443e-991c-6b946d47f9c0)
+Patricia
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/588a8dab-2f52-455a-a6b4-e1c6b09d3fab)
+Patricia
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/e915d56e-1ec6-4f7a-9f00-6c8197af84f1)
+Patricia
 
 **Question Answered Correctly:** 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/08191154-f650-4bb8-b4a3-59d118ff2379)
