@@ -14,7 +14,8 @@ Alle andere print nodes moeten verwijderd zijn uit de feature voordat er gemergd
   
 ## 📌 Variabelen
 Alle variabelen worden in PascalCase geschreven  
-Je schrijft een categorie altijd in het Engels en met PascalCasing. Alle variabelen moeten in een categorie.
+Je schrijft een categorie altijd in het Engels en met PascalCasing. Alle variabelen moeten in een categorie.  
+Local variables worden gebruikt wanneer je een variable alleen nodig hebt in een functie.  
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/981102ce-4e12-4214-b6ae-70d354c02c53)  
   
 ## 📌 Comments  
