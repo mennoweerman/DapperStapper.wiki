@@ -12,12 +12,16 @@ Menno
 Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6960262e-bccc-4167-92bb-7cb3b6c664e1)
 Menno
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/734b20d9-0328-4ac1-b484-30b802574d9f)
+Menno
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/994b629d-a2f5-466b-9e6c-ea478e39558a)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/fda7cf32-08a4-469b-87f1-7c7f08c580a8)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0c1be97c-ba05-49d3-ae0e-233a4879fe77)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/aa361eee-e2a1-45d2-821c-9ec1d8ce8785)
