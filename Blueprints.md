@@ -1,3 +1,4 @@
+Onder de code snippits staan de namen van de devs die daaraan hebben gewerkt.
 # Widgets 📌
 ## WBP_GameIntro
 **Event Graph:**
