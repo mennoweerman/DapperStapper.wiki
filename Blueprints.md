@@ -25,11 +25,15 @@ Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0c1be97c-ba05-49d3-ae0e-233a4879fe77)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/aa361eee-e2a1-45d2-821c-9ec1d8ce8785)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/22294f64-d00c-4f63-8ca8-b84696da4678)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7ce8aa1c-2daa-4856-b963-c163c4341391)
+Menno
 
 **Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)
+Menno
 
 ## WBP_HintMenu
 **Event Graph:** 
@@ -55,22 +59,29 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 ## WBP_PointInformation
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/eaddcd01-76aa-4f7b-85ed-b53ec77e0039)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/29e5d81c-a583-403e-a4e7-4c9f09e2943d)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bd1b4eb3-bd6c-4e5d-a494-fccd4b58ef99)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/12333abb-0b60-4537-a239-0cc1eca30065)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ba0cc456-1852-461c-a747-62d6a8bdddfb)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/723554da-2905-4d69-bf03-6b6f488532be)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/0ccb5702-dc83-45d3-bc4f-6d3de709e322)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ed14260b-f6b4-4365-8d9f-f82c3262a631)  
-Patricia  
+Patricia & Menno
 
 **Set Previous Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bc3681b5-f739-4fe3-988d-fff3b36a6d7d)
+Menno
 
 ## WBP_MainMenu
 **Event Graph:**
@@ -79,34 +90,48 @@ Patricia
 
 **Main Menu Setup:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/214f52ce-e635-47b1-98fc-65300d1a5418)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d7c0f724-713d-41ee-ace2-dcc1ff6912a4)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cd6586cb-317b-468e-a82c-bb1cb8e69cd6)
+Menno
 
 ## WBP_NewGame
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3e838f53-60a6-44fa-8a25-2614ec0c808f)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2b0542fe-170f-4966-99af-464693f45f02)
+Menno
 
 ## WBP_QuitGame
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/11b0b9e2-3dfe-4c21-80aa-04d4d4fccaec)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/320aa653-2d2d-4ee8-95dc-e43d4737e8e9)
+Menno
 
 ## WBP_StartGame
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/75682747-54a3-4ffb-afae-72fe34d9c600)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b26a50a3-09ac-4c09-a93f-dce1df1d211c)
+Menno
 
 ## WBP_Minigame
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3cce7b9c-7534-401c-a779-24348f1fe9b8)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cf3d7344-52a9-49d3-8eae-cb97f9ebd2de)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/30fe8e48-19aa-41cf-8fa3-0bb6f99fbf9a)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f194f5ee-669f-4919-81a7-e5a732dbf94a)
+Menno
 
 **Set Reiger Text:**
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/902f7bec-bdfc-494b-a621-f846daac7241)
+Menno
 
 ## WBP_AnswerButton
 **Event Graph:**  
@@ -140,7 +165,7 @@ Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/51c87efe-e334-41a0-9fd5-f8ae7b1213b4)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b2c369cd-07f1-4dbc-883d-14c7ff323589)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a75ec2ef-2add-4c2d-ab68-5621bd5f9d94)  
 Patricia  
 
@@ -189,11 +214,14 @@ De hide inventory functie zorgt ervoor dat alle collectables van de holder die j
 ## BP_PointOfInterest
 **Construction Script:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/2a605e52-57c9-45d5-ae27-d0c96eea0a02)
+Menno
 **Event Graph**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/67d542d5-53e7-4cf5-a2d1-082659141523)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a910dd53-3958-4b6e-a461-f6cc2d905f07)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b62f86ac-2aff-4791-b244-a7b49c83321e)  
-Patricia  
+Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/23cde84e-7f72-4b2e-a848-a545b9156d04)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)
