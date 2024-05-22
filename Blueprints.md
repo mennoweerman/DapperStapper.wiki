@@ -225,6 +225,7 @@ Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/23cde84e-7f72-4b2e-a848-a545b9156d04)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)
+Menno
 
 ## BP_QuizManager
 **Event Graph:**
@@ -266,15 +267,21 @@ Patricia
 ## BP_SaveManager
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/95ac77b8-4024-48b8-b571-9429709a70b6)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c20a38df-f73c-4634-bd24-002c85fab6cd)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/205b8bdf-dd6e-4cdf-8a84-458c76364fac)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/4c55b1ba-90db-4573-989d-f6f04c8c30d0)
+Menno
 
 **Create or Load Game Save:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f91c03b2-349f-4a7a-b94e-6b2ebc630f5b)
+Menno
 
 **Create or Load Reiger Save:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/2ca9264d-ba51-4c6b-bfcc-e6deb2384697)
+Menno
 
 ## TopDownCharacter
 **Event Graph:**  
@@ -282,9 +289,13 @@ Meer informatie over de GPS is hier te vinden: https://github.com/mennoweerman/D
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/da56e35d-eec3-4f85-905a-e698263db052)  
 Patricia  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/913b6569-63bb-43bb-96d7-524ce0a29c1e)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/7762fa9c-296a-4069-9aa0-2fb694edabed)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d86cd095-fff7-49c8-9193-d1b1ddeb8f53)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7e49150c-e969-440a-9913-d9499470dc9e)
+Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/56d5f33e-3d89-4404-aaac-0487d2bc40e0)  
 Patricia  
 
@@ -293,7 +304,7 @@ Dit stukje code voegt de widget toe aan de viewport zodat het zichtbaar is voor 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3bf4448b-a15b-41ec-852d-fae751b23e6f)
 
 **Convert Gps:**  
-(Bart)  
+(Bart & Menno)  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/50fa7f74-94a0-44d0-8194-2dd35c4cf384)  
 Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de waardes met de minimale en maximale coordinaten van de Dapperbuurt. Daarmee krijg je dus een waarde van 0 tot 1. Als je die waarde vermenigvuldigt met de maximale Unreal coordinaten van het level in Unreal, krijg je dus de goede locatie waar de speler in de game naartoe gaat. Met de simple move to location node zorg ik ervoor dat de AI naar de goede plek in game beweegt.
 
@@ -314,9 +325,11 @@ Patricia
 # Enumerators 📌
 ## E_LocationEnum
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/23b68dfe-5a00-4f08-b184-4b98251bf657)
+Menno
 
 ## E_LocationSetting
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/63f54dce-fb1b-4c59-ab34-784a942624d8)
+Menno
 
 ## E_PieterStates
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/bcefb8f0-7ca1-4b29-8d13-52621ec1e795)  
@@ -325,14 +338,15 @@ Patricia
 # Structs 📌
 ## S_PointHintInformation
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d09a0c65-f564-4a8b-93e8-ae966c44aacc)  
-Patricia  
+Patricia & Menno
 
 ## S_Info
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3fce4a63-62a6-4032-aaf5-3c7806fb9616)
+Menno
 
 ## S_LocationInfo
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f34e5622-6dcf-4a61-87c2-7af886ed157c)  
-Patricia  
+Patricia & Menno
 
 ## S_QuizAnswer
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/28af3b9a-55c4-499e-a6b6-29eda7bec103)  
@@ -353,10 +367,11 @@ Patricia
 # Save Files 📌
 ## BP_SaveGame
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/c9f56d4b-c74e-4b1f-ae80-9af4c5761c71)
+Menno
 
 ## BP_SaveMinigame
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d2c66aaa-9e85-4596-bd7e-b4c5996cd2a5)
-
+Menno
 
 
 
