@@ -70,7 +70,7 @@ Menno
 Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/ba0cc456-1852-461c-a747-62d6a8bdddfb)
 Menno
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/72a57621-d36f-4f2c-b8df-a4721032e2d6)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/c8a05a6c-7234-4197-ba39-34d3f009b42e)  
 Patricia & Menno
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/723554da-2905-4d69-bf03-6b6f488532be)
 Menno
@@ -247,14 +247,18 @@ Patricia
 Patricia  
 
 **Question Answered Correctly:** 
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/08191154-f650-4bb8-b4a3-59d118ff2379)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/a032ea04-00c9-4ac2-bd64-002a7cd7e08e)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/5c514e84-7d51-4d5f-b9b7-388d014d78d8)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/6d012115-4a62-4739-bd4a-94d13e4b9201)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/60b38b6b-5eac-43df-bb35-9095780fce25)  
-Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/f1bb1c06-9114-420f-ae19-9cb194680922)  
-Patricia
+
+**Put Collectable On Screen**
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/71e3c9c7-da44-4e4d-9981-e00af48a017c)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/3c3399a1-13bd-4a21-9c02-62d49223f04b)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b7cc3faa-7df6-40ad-91e1-952d4c6d5354)  
+Patricia  
 
 **Shrink Collectable Function:** 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/57fac012-ba12-4924-9e03-7a4565a8058a)  
@@ -328,8 +332,8 @@ Patricia
 Menno
 
 ## E_LocationSetting
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/63f54dce-fb1b-4c59-ab34-784a942624d8)
-Menno
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/e76869e5-b25d-447a-92ad-cbc6097e7e78)  
+Menno & Patricia  
 
 ## E_PieterStates
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/bcefb8f0-7ca1-4b29-8d13-52621ec1e795)  
