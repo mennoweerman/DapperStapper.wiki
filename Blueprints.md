@@ -308,7 +308,7 @@ Dit stukje code voegt de widget toe aan de viewport zodat het zichtbaar is voor 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3bf4448b-a15b-41ec-852d-fae751b23e6f)
 
 **Convert Gps:**  
-(Bart & Menno)  
+Bart  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/50fa7f74-94a0-44d0-8194-2dd35c4cf384)  
 Deze functie krijgt de latitude en longitude waardes binnen, en normaliseert de waardes met de minimale en maximale coordinaten van de Dapperbuurt. Daarmee krijg je dus een waarde van 0 tot 1. Als je die waarde vermenigvuldigt met de maximale Unreal coordinaten van het level in Unreal, krijg je dus de goede locatie waar de speler in de game naartoe gaat. Met de simple move to location node zorg ik ervoor dat de AI naar de goede plek in game beweegt.
 
