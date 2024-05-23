@@ -72,3 +72,19 @@ Het probleem wat ik daarna kreeg is dat de package manager zei dat de packages c
 Nadat de engine compiled was teste ik dezelfde reeks aan nodes die ik in Unreal 5 heb gebruikt en kreeg ik het de 1ste keer werkend. Fijn, dacht ik, op dat punt. Helaas kreeg ik het daarna niet meer werkend. Nadat ik een week heb besteed om het project te compilen voor meerdere versies van Android, andere Android settings heb geprobeerd en de engine opnieuw heb gecompiled, heb ik besloten om de GPS feature te droppen omdat het voor te veel problemen en hoofdpijn zorgde.
   
 Menno heeft deze feature later opgepakt samen met mij en we hebben de GPS werkend gekregen. De reden waarom de GPS nu wel werkt weten wij niet, maar het werkt nu wel zoals die hoort.
+
+## Inventaris
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e75fc890-d5cc-4987-8079-b3c223bc75c7)
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/c813878f-d560-4cc3-bc4a-be2d8cdc8ce7)
+
+Om de collectables zichtbaar te maken, kijkt de inventaris in de Collection map in de savegame. De colletion map bestaat uit de location enum, die alle locaties met een collectable erin heeft staan en een boolean die aangeeft of de collectable voor die locatie in bezit is.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/ec30084b-ffff-4661-8897-754296dd8898)
+
+Op de speler staan alle collectables als static meshes standaard op hidden in game (behalve noch einmal, dat is een skeletal mesh).
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/74abbc05-d37f-4dc4-8385-8cfa64196cfc)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/8b2c4474-02f6-4af4-a7c7-a11e073552e6)
+
+Als de naam in de savegame en de naam onder de collectable holder die is meegegeven overeenkomen, wordt er gekeken of de boolean in de savegame op true staat. Als dat zo is, wordt de collectable op visible gezet.
