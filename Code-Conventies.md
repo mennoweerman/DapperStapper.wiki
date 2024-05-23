@@ -13,8 +13,9 @@ Voor warnings gebruik je dezelfde format, maar dan met 'WARNING: (message)' en m
 Alle andere print nodes moeten verwijderd zijn uit de feature voordat er gemergd word.
   
 ## 📌 Variabelen  
-Je maakt iets een variable als je het op meerdere plekken in de code wilt gebruiken of als je verwacht dat je de waarde nog wilt aanpassen.
-Alle variabelen worden in PascalCase geschreven  
+Je maakt iets een variable als je het op meerdere plekken in de code wilt gebruiken of als je verwacht dat je de waarde nog wilt aanpassen.  
+  
+Alle variabelen worden in PascalCase geschreven  .
 Je schrijft een categorie altijd in het Engels en met PascalCasing. Alle variabelen moeten in een categorie.  
 Local variables worden gebruikt wanneer je een variable alleen nodig hebt in een functie.  
 ![image](https://github.com/mennoweerman/ExamenGoblinRun/assets/70643398/981102ce-4e12-4214-b6ae-70d354c02c53)  
