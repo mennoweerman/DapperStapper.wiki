@@ -2,11 +2,11 @@ Welkom bij Dapper Stapper!
 
 Dapper Stapper is een game waarbij je door de Dapperbuurt heen loopt, naar interessante locaties heen gaat, nieuwe feiten leert over die locaties en uiteindelijk collectables verzamelt.
 
-## Klant 
-Gemeente Amsterdam
+## Opdrachtgever  
+De opdrachtgever van dit project is de gemeente van Amsterdam.
 
-## Wensen van de klant 
-De klant wil met deze game collega's kennis laten maken met de omgeving van Amsterdam Oost. De gemeente wilt met de game ook nadruk leggen op wat ze daar doen.
+## Wensen van de opdrachtgever 
+De opdrachtgever wil met deze game collega's kennis laten maken met de omgeving van Amsterdam Oost. De gemeente wilt met de game ook nadruk leggen op wat ze daar doen.
 
 ## Concept
 Het project is een educatieve game om de speler tijdens een wandeling in Amsterdam Oost spelenderwijs kennis te laten maken met de omgeving. Je loopt in het echt een route door Amsterdam Oost. Op de route vind je “Points of Interest”. Dit zijn bepaalde locaties waar de speler met behulp van onze game iets over gaat leren.  
