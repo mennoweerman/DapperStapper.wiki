@@ -1,0 +1,1 @@
+Voor de aanlevering sturen wij een email met het APK bestand erin toegevoegd. Ook voegen wij een video toe aan de email met instructies over hoe je het bestand installeerd en hoe permissions werken.
