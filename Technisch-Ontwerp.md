@@ -31,12 +31,9 @@ De quiz is volledig instelbaar. Hij kan worden aangepast in de inspector.
 
 De code voor de quiz staat grotendeels op de onderdelen [BP_QuizManager](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#bp_quizmanager) en [BP_AnswerButton](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#wbp_answerbutton).
 
-
-Aan het einde van de quiz krijgt de speler een collectable, die wordt laten zien en draait rond, net zoals de hint. De speler kan er op tikken om verder te gaan. In de code wordt bijgehouden of de speler deze collectable al heeft, dat zie je ook aan het kopje tekst wat er onder de collectable verschijnt. 
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/c1d6a021-1596-4a74-917f-e149036c7e1e)
 
 Er staan vragen van de quiz in (punt 1). Ook staan alle antwoorden hierin (punt 2) en kun je instellen of een antwoord klopt of niet (punt 3). Hier kun je ook instellen welke animatie Pieter Paaltje in de quiz moet afspelen (punt 4), en ten slotte heb je alle instellingen voor de collectable die je krijgt bij de quiz. Deze zijn als volgt: het model van de collectable (punt 5), de schaal waarmee hij op het scherm moet staan (punt 6) en of je hem al hebt of niet (punt 7). 
-
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/c1d6a021-1596-4a74-917f-e149036c7e1e)
 
 Bij een punt kun je instellen of je hierna een collectable, informatie of een minigame krijgt. Zie nummer 0.
 
