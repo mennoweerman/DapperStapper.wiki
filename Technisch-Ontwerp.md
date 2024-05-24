@@ -107,6 +107,8 @@ Als hij dat wel is, wordt hij kleiner gescaled. Is hij het wel al, dan is de col
 
 ### Give Hint To Player
 
+[Plan voor de hint feature voordat ik begon...](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/Notulen/Patricia/HintFeaturePlannen.docx?d=wd4276ee1c4d6445dbcccb161d9ed6622&csf=1&web=1&e=qnECzH)
+
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/9809b924-0e87-45ce-9765-9cb266757706)
 
 Dit verwijdert de "standaard" UI van het scherm en opent de hint widget (als er een hint tekst is ingevoerd).
