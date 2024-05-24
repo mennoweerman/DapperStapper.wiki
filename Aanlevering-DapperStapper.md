@@ -26,16 +26,16 @@ https://github.com/mennoweerman/DapperStapper/assets/70953228/ef6f6b29-184b-4ec3
 
 ## Stap 3:
 
-Dan gaat u naar de download folder op de telefoon en tikt u de “DapperStapper-<naam>.apk” aan.
+Dan gaat u naar de downloads folder op uw telefoon en tikt u de “DapperStapper-<naam>.apk” aan.
 
-Dit zal er voor zorgen dat de game op uw apparaat goed geïnstalleerd word.
+Dit zal er voor zorgen dat de game op uw apparaat geïnstalleerd word.
 
 ## Stap 4:
 
-Als de game geïnstalleerd is dan kunt u de onderstaande video volgen over de applicatie instellingen die u aan moet zetten voor het kunnen spelen van de game. 
+Als de game geïnstalleerd is dan kunt u de onderstaande video volgen over de machtigingen die u aan moet zetten voor het kunnen spelen van de game zoals hij bedoelt is. 
 
-Als dit niet gebeurd zal er functionaliteit missen zoals GPS ondersteuning.
+Als u deze stap overslaat, zullen er belangrijke functionaliteiten ontbreken zoals GPS-ondersteuning.
 
 https://github.com/mennoweerman/DapperStapper/assets/70953228/3e2196d7-d0e0-4e12-90aa-c59c4c4295c4
 
-Als dit gelukt is dan kunt u de game goed en volledig spelen.
+Als dit gelukt is dan kunt u de game spelen.
