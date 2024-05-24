@@ -15,7 +15,7 @@ Om een quizvraag te beantwoorden, tik je op een van de antwoorden. De achtergron
 
 Indien je het juiste antwoord hebt aangetikt, gaat er een korte wachttijd van 0,7 seconden beginnen en daarna zal de quiz verder gaan naar de volgende vraag. Deze ziet er het zelfde uit, alleen de vraag en de mogelijke antwoorden zijn anders.
 
-Tijdens de hele quiz blijft Pieter op het scherm. Als je goed beantwoord, worden zijn ogen en mond groen, als je fout beantwoord worden zijn ogen en mond rood.
+Tijdens de hele quiz blijft Pieter op het scherm. Als je goed beantwoord, worden zijn ogen en mond groen en speelt hij een juich animatie af. Als je fout beantwoord worden zijn ogen en mond rood en speelt hij een boze animatie af.
 
 Nadat je de laatste vraag goed hebt beantwoord, krijg je een collectable op het scherm. Pieter gaat van het scherm af op dit punt.
 
