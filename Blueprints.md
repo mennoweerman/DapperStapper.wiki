@@ -66,6 +66,8 @@ Als je op de second button drukt, wordt de tweede pagina zichtbaar. Als je op de
 Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/02181b12-927f-43d6-af13-4afcc5db59db)  
 Patricia & Menno  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/b7f492c1-c7e2-43c1-af8b-03c3a56ba65b)  
+Menno 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/29e5d81c-a583-403e-a4e7-4c9f09e2943d)  
 Patricia & Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/bd1b4eb3-bd6c-4e5d-a494-fccd4b58ef99)  
