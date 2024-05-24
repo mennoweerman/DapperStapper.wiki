@@ -1,4 +1,4 @@
-## Point information
+## Point information 📌
 
  BP_PointOfInterest: 
 Vanuit de map waarin alle informatie staat van een punt halen we de building mesh en die zetten wij als standaard mesh in de construction script.
@@ -8,7 +8,7 @@ Als de point of interest aangeklikt word, zal deze een widget openen waarin de m
 In deze widget krijg je informatie over het punt waar jij je bevind. Je kan instellen in een enum of je een Minigame, alleen informatie, een quiz of een collectable krijgt. Waarop hij zijn bijbehorende code uitvoert.
 En als je alle collectables hebt, zal de game eindigen als je weer bij de beginlocatie bent.
 
-## Quiz, Hints & Collectables door Patricia Kuipers
+## Quiz, Hints & Collectables door Patricia Kuipers 📌
 
 Er zijn veel blueprints die gerelateerd zijn aan de quiz, de hints en de collectables. Het systeem hiervoor zal ik hieronder uitleggen.
 
@@ -119,7 +119,7 @@ Vervolgens worden de static mesh en de skeletal mesh geset met de waardes die me
 
 Aan het einde wordt de game opgeslagen en de input naar UI only gezet zodat je niet op de achtergrond dingen aan kan tikken.
 
-## GPS
+## GPS 📌
 (Bart)
 
 Het originele plan was om de GPS te gebruiken om de positie van de speler te bepalen in Amsterdam. Helaas werkt deze feature compleet niet in Unreal 5.  
