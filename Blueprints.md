@@ -221,17 +221,16 @@ Menno
 Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a910dd53-3958-4b6e-a461-f6cc2d905f07)  
 Menno  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/9650aa61-1ab4-4151-8d40-68ed450b2f16)  
+Patricia & Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6cb7e32b-0be2-4981-911c-be0da321e392)  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/a368a900-e2d8-4558-92a0-15c145b88c46)  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/9bf9f6cb-bffa-4c06-834b-390fcfc5bdc4)  
 Bart  
 Dit stukje code en de twee functies kijken of je bij het gemeentehuis bent en of je alle collectables hebt. Zo ja, start de ending sequence. Zo niet, maakt het een widget aan die informatie laat zien over het punt waar je op drukt (zie de screenshots van Patricia & Menno hierbeneden.)  
-
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/9650aa61-1ab4-4151-8d40-68ed450b2f16)  
-Patricia & Menno  
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/23cde84e-7f72-4b2e-a848-a545b9156d04)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6cc3413b-ed37-4e52-bc2b-db1600eebba0)  
 Patricia  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f10b1293-1c33-4e71-9bb3-266696862da4)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/09f9c467-ed2d-4890-a057-f504d6e2325e)  
 Menno  
 
 ## BP_QuizManager
