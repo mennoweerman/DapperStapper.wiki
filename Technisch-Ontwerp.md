@@ -92,3 +92,7 @@ Op de speler staan alle collectables als static meshes standaard op hidden in ga
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/8b2c4474-02f6-4af4-a7c7-a11e073552e6)
 
 Als de naam in de savegame en de naam onder de collectable holder die is meegegeven overeenkomen, wordt er gekeken of de boolean in de savegame op true staat. Als dat zo is, wordt de collectable op visible gezet.
+
+## Minigame
+
+Als je bij de Point of Interest van het Dapperplein bent, krijg je na de informatie die standaard afspeelt een minigame op je scherm. Dit is een widget waarop een textbox staat met daarboven de vraag van hoeveel reigers jij daar ziet. Dit word opgeslagen naar de save file en kan je terug zien op het einde van de game
