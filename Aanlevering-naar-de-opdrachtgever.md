@@ -1,1 +1,13 @@
-Voor de aanlevering sturen wij een email met het APK bestand erin toegevoegd. Ook voegen wij een video toe aan de email met instructies over hoe je het bestand installeerd en hoe permissions werken.
+# Opzetten Dapper Stapper
+Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande video over hoe u het downloaden van externe bestanden op uw telefoon kan aanzetten
+
+Hier de video van downloaden extern bestand bart
+
+Wanneer het downloaden van externe bestanden aan staat dan kunt u de apk van de game uit de mail downloaden.
+Dan gaat u naar de download folder op de telefoon en tikt u de “DapperStapper-GPS.apk” aan.
+Dit zal er voor zorgen dat de game op uw apparaat goed geïnstalleerd word.
+Als de game geïnstalleerd is dan kunt u de onderstaande video volgen over de applicatie instellingen die u aan moet zetten voor het kunnen spelen van de game. Als dit niet gebeurd zal er functionaliteit missen zoals GPS ondersteuning.
+
+https://github.com/mennoweerman/DapperStapper/assets/70953228/3e2196d7-d0e0-4e12-90aa-c59c4c4295c4
+
+Als dit gelukt is dan kunt u de game goed en volledig spelen.
