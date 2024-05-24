@@ -7,7 +7,7 @@ Vanuit de map waarin alle informatie staat van een punt halen we de building mes
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
 
 Als de point of interest aangeklikt word, zal deze een widget openen waarin de mascotte van de game je informatie gaat geven.
-In deze widget krijg je informatie over het punt waar jij je be
+In deze widget krijg je informatie over het punt waar jij je bevind. Je kan instellen in een enum of je een Minigame, alleen informatie, een quiz of een collectable krijgt. Waarop hij zijn bijbehorende code uitvoert.
 En als je alle collectables hebt, zal de game eindigen als je weer bij de beginlocatie bent.
 
 ## Hints
