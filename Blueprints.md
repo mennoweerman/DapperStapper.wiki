@@ -12,7 +12,6 @@ Menno
 Patricia & Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/6960262e-bccc-4167-92bb-7cb3b6c664e1)  
 Menno  
-
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/734b20d9-0328-4ac1-b484-30b802574d9f)  
 Menno  
 
@@ -34,6 +33,12 @@ Menno
 **Button Visibility:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/d63b6aa7-677c-4a0b-b149-bdcc1a60a9a0)  
 Menno  
+
+## WBP_GameEnding
+Bart
+Een groot gedeelte van deze widget is overgenomen van WBP_GameIntro. In plaats van dat het de data opvraagt vanuit de intro array geef ik een string mee die ik set in de widget blueprint, en ik heb een knop die het hoofdmenu opent.  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3d814d0c-629c-434b-b392-f15807e3cc7c)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e10179c0-73cd-4d9b-869a-0bda31cb744c)  
 
 ## WBP_HintMenu
 **Event Graph:** 
