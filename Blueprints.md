@@ -125,13 +125,7 @@ Menno
 
 ## WBP_Minigame
 **Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3cce7b9c-7534-401c-a779-24348f1fe9b8)  
-Menno  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/cf3d7344-52a9-49d3-8eae-cb97f9ebd2de)  
-Menno  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/30fe8e48-19aa-41cf-8fa3-0bb6f99fbf9a)  
-Menno  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/f194f5ee-669f-4919-81a7-e5a732dbf94a)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/dc3540c5-3075-40c0-abd4-3146bb351a39)  
 Menno  
 
 **Set Reiger Text:**
