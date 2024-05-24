@@ -25,19 +25,17 @@ Ik zal eerst de quiz behandelen.
 
 [Plan voor de quiz voordat ik ging beginnen...](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/Notulen/Patricia/NotulenQuizFeature.docx?d=w70f5ad14e0d54899ad1c65be26a8ab7c&csf=1&web=1&e=Xedgqf)
 
+De code voor de quiz staat grotendeels op de onderdelen [BP_QuizManager](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#bp_quizmanager) en [BP_AnswerButton](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#wbp_answerbutton).
+
 De quiz is volledig instelbaar. Hij kan worden aangepast in de inspector.
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7a343eb4-7637-4b0e-a6f9-c50aa5ffd6d9)
 
-De code voor de quiz staat grotendeels op de onderdelen [BP_QuizManager](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#bp_quizmanager) en [BP_AnswerButton](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#wbp_answerbutton).
+Er staan vragen van de quiz in (punt 1). Ook staan alle antwoorden hierin (punt 2) en kun je instellen of een antwoord klopt of niet (punt 3). Hier kun je ook instellen welke animatie Pieter Paaltje in de quiz moet afspelen (punt 4), en ten slotte heb je alle instellingen voor de collectable die je krijgt bij de quiz. Deze zijn als volgt: het model van de collectable (punt 5), de schaal waarmee hij op het scherm moet staan (punt 6) en of je hem al hebt of niet (punt 7). 
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/c1d6a021-1596-4a74-917f-e149036c7e1e)
 
-Er staan vragen van de quiz in (punt 1). Ook staan alle antwoorden hierin (punt 2) en kun je instellen of een antwoord klopt of niet (punt 3). Hier kun je ook instellen welke animatie Pieter Paaltje in de quiz moet afspelen (punt 4), en ten slotte heb je alle instellingen voor de collectable die je krijgt bij de quiz. Deze zijn als volgt: het model van de collectable (punt 5), de schaal waarmee hij op het scherm moet staan (punt 6) en of je hem al hebt of niet (punt 7). 
-
-Bij een punt kun je instellen of je hierna een collectable, informatie of een minigame krijgt. Zie nummer 0.
-
-De teksten voor de hints zijn instelbaar aan de hand van de LocationHintText waardes die je in de Map zet (punt 1). De modellen van de hints die je krijgt zijn in te stellen, je hebt zowel een optie voor een ongeanimeert als een wel geanimeert model (punt 2). Ten slotte kun je hier ook de schaal van het model invullen waarmee hij op het scherm moet komen te staan (punt 3).
+Bij een punt kun je instellen of je hierna een collectable, informatie of een minigame krijgt. Zie nummer 0. De teksten voor de hints zijn instelbaar aan de hand van de LocationHintText waardes die je in de Map zet (punt 1). De modellen van de hints die je krijgt zijn in te stellen, je hebt zowel een optie voor een ongeanimeert als een wel geanimeert model (punt 2). Ten slotte kun je hier ook de schaal van het model invullen waarmee hij op het scherm moet komen te staan (punt 3).
 
 ## GPS
 (Bart)
