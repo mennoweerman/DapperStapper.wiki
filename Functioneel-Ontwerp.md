@@ -23,7 +23,7 @@ Je krijgt aan het einde van iedere quiz een collectable, in de vorm van een obje
 
 ## 📌 Hints
 
-Als je klaar bent met het verzamelen van de collectable of als er geen collectable bij het punt hoort en je hebt de info gelezen, krijg je een hint om het volgende punt te vinden. Er staat een 2D menu op het scherm, met in het midden van het scherm een mesh die dient als hint (het lijkt op iets wat je ook in het echt kan vinden), en onderaan het scherm wat tekst die je erbij op weg helpt.
+Als je klaar bent met het verzamelen van de collectable of als er geen collectable bij het punt hoort en je hebt de info gelezen, krijg je een hint om het volgende punt te vinden. Er staat een 2D menu op het scherm, met in het midden van het scherm een mesh die dient als hint (het lijkt op iets wat je ook in het echt kan vinden), en onderaan het scherm wat tekst die je erbij op weg helpt. Hij draait altijd op een consistente snelheid zodat de speler hem van alle kanten kan zien.
 
 ## 📌 Inventaris
 
