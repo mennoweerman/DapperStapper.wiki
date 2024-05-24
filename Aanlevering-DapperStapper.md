@@ -14,7 +14,7 @@ https://github.com/mennoweerman/DapperStapper/releases/tag/FinalBuildAndroid
 
 Zie onderstaande video voor hulp.
 
--> Video
+https://github.com/mennoweerman/DapperStapper/assets/70953228/ab992e01-3317-4155-ae98-c9031a769661
 
 Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande video over hoe u het downloaden van externe bestanden op uw telefoon kan aanzetten.
 
