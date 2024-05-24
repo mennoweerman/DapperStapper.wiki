@@ -63,6 +63,26 @@ Er wordt gekeken of zijn animatie moet loopen, aan de hand van kijken of het wel
 
 Uiteindelijk worden de antwoorden in de map gebruikt in een loop om aan de widget toe te voegen.
 
+### Question Answered Correctly
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/5db5e998-e157-4f4e-97ff-2c1ed2591e8f)
+
+Als je de vraag goed beantwoord, wordt er gekeken of er nog meer vragen zijn of dat dat de laatste was. Ook wordt het quizmenu weggehaald, meer hieronder...
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/5fd0a4e2-7fe2-4e96-9c5a-9b86f994cd8d)
+
+Als er nog meer vragen zijn, wordt het quizmenu opnieuw ingespawnt. Dit omdat het veel makkelijker is om het opnieuw aan te maken met de juiste knopjes en tekst dan de bestaande knopjes en tekst weghalen en anders in te spawnen.
+
+### Put Collectable On Screen
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/07af3d54-e4b1-4165-9684-057210f33cc3)
+
+Dit is wat je ziet wanneer je een collectable ontvangt. De code die hiervoor gebruikt wordt leg ik hieronder uit.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0b30387f-129b-47d1-ab57-9000062a1286)
+
+Hierin wordt het collectable acquired menu geopent. 
+
 ## GPS
 (Bart)
 
