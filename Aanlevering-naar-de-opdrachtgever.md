@@ -1,7 +1,7 @@
 # Opzetten Dapper Stapper
-Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande video over hoe u het downloaden van externe bestanden op uw telefoon kan aanzetten
+Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande video over hoe u het downloaden van externe bestanden op uw telefoon kan aanzetten.
 
-Hier de video van downloaden extern bestand bart
+https://github.com/mennoweerman/DapperStapper/assets/70953228/ef6f6b29-184b-4ec3-9b76-95bec4b7f55e
 
 Wanneer het downloaden van externe bestanden aan staat dan kunt u de apk van de game uit de mail downloaden.
 
