@@ -179,7 +179,7 @@ Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/65d05087-6186-4144-8057-a6fa0a817187)  
 Patricia  
 
-**Close Function**
+**Add Button**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/b4ed35f7-ad72-4ce8-95a6-b813681a3243)  
 Patricia  
 
