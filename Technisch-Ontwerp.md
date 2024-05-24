@@ -37,6 +37,32 @@ Er staan vragen van de quiz in (punt 1). Ook staan alle antwoorden hierin (punt 
 
 Bij een punt kun je instellen of je hierna een collectable, informatie of een minigame krijgt. Zie nummer 0. De teksten voor de hints zijn instelbaar aan de hand van de LocationHintText waardes die je in de Map zet (punt 1). De modellen van de hints die je krijgt zijn in te stellen, je hebt zowel een optie voor een ongeanimeert als een wel geanimeert model (punt 2). Ten slotte kun je hier ook de schaal van het model invullen waarmee hij op het scherm moet komen te staan (punt 3).
 
+## Code QuizManager
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/dcb7c067-633b-4428-b7ce-34cf76a463af)
+
+In de BeginPlay voert hij de functie Start Rotating Collectable uit. Dit is zodat de collectable, die op de speler staat, altijd draait en het maar één keer aangeroepen hoeft te worden (deze code is een simpele timer met rotatie op het object dat de collectable mesh laat zien). Verder set hij een referentie naar de speler.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/a100cb37-0bb8-47c3-bcad-56411a8de1dc)
+
+Hier set ik nog een aantal referenties voor later gebruik.
+
+### Start Quiz
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/11ad2ca4-bd57-41d9-9523-8e6fb6525b0d)
+
+Dit is de Start Quiz functie waar de meest belangrijke delen van het opzetten van de Quiz gebeuren. Current Quiz en Current Question worden opgeslagen zodat je weet bij welke quiz(vraag) je bent. Vervolgens wordt de QuizMenu widget aangemaakt op het scherm. De array van Quiz Questions wordt gepakt en daarin wordt gekeken welke quiz er bij de locatie hoort waar je staat, en met behulp van de Integer Current Question wordt er bepaald welke vraag er gegeven moet worden.
+
+Aangezien Pieter Paaltje ook op het scherm staat, worden zijn animaties hier aangeroepen. Meer hieronder...
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/2d07ec41-d7aa-4e8f-8359-9f40179e95e4)
+
+Er wordt gekeken of zijn animatie moet loopen, aan de hand van kijken of het wel of niet de "entry" of "exit" animatie is, dat zijn namelijk de enige die niet moeten loopen. Ook wordt Pieter zijn mesh zichtbaar gemaakt.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/e8fe75fa-65d0-486b-9583-0be5b7694066)
+
+Uiteindelijk worden de antwoorden in de map gebruikt in een loop om aan de widget toe te voegen.
+
 ## GPS
 (Bart)
 
