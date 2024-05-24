@@ -8,7 +8,7 @@ Als de point of interest aangeklikt word, zal deze een widget openen waarin de m
 In deze widget krijg je informatie over het punt waar jij je bevind. Je kan instellen in een enum of je een Minigame, alleen informatie, een quiz of een collectable krijgt. Waarop hij zijn bijbehorende code uitvoert.
 En als je alle collectables hebt, zal de game eindigen als je weer bij de beginlocatie bent.
 
-## Quiz, Hints & Collectables door Patricia Kuipers 📌
+## Quiz, Hints & Collectables 📌
 
 Er zijn veel blueprints die gerelateerd zijn aan de quiz, de hints en de collectables. Het systeem hiervoor zal ik hieronder uitleggen.
 
