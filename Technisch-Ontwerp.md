@@ -8,46 +8,33 @@ Als de point of interest aangeklikt word, zal deze een widget openen waarin de m
 In deze widget krijg je informatie over het punt waar jij je bevind. Je kan instellen in een enum of je een Minigame, alleen informatie, een quiz of een collectable krijgt. Waarop hij zijn bijbehorende code uitvoert.
 En als je alle collectables hebt, zal de game eindigen als je weer bij de beginlocatie bent.
 
-## Hints
+## Quiz, Hints & Collectables door Patricia Kuipers
 
-[Notulen voor het ontwerpen van de hint feature.](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/Notulen/Patricia/HintFeaturePlannen.docx?d=wd4276ee1c4d6445dbcccb161d9ed6622&csf=1&web=1&e=FBtu8E) De hint feature is ervoor gemaakt dat de speler nadat hij een punt heeft bezocht hints kan krijgen om het volgende punt te vinden. Ook moest de speler zijn hint ergens terug kunnen vinden zonder terug naar die locatie te hoeven gaan. 
+Als je een Point of Interest bezoekt en je hebt de informatie ervan gelezen, kun je vervolgens een quiz doen. Je kunt de quiz ten allen tijde sluiten. 
 
-![Spline](https://github.com/mennoweerman/DapperStapper/assets/54790202/54d36b18-dff5-4b83-851d-00b206debc35)
+In de video hieronder zie je de Quiz, de Hints en de Collectables:
 
-De hint feature zit nu zo in elkaar dat er een spline op de map zit, deze is er voornamelijk om het vinden van de juiste locaties van punten waar hints op moeten komen gemakkelijk te maken. Ik kan namelijk gewoon een van de punten van de spline aanklikken en de locatie daarvan kopiëren en gebruiken.
+https://github.com/mennoweerman/DapperStapper/assets/54790202/0343c2c0-0353-41f8-9936-695f995e470e
 
-![SplineInspector01](https://github.com/mennoweerman/DapperStapper/assets/54790202/be03f377-b3f8-442a-85e7-a3d7e37e58a9)
+Eerst tikt de speler een punt aan en krijgt informatie. Nadat de informatie is doorgelezen, krijgt hij als er geen quiz bij dit punt hoort, de hint om het volgende punt te vinden. Dit is een tekstje met een model erbij van iets wat hij in het echt kan zoeken.
 
-Deze locatie (1) wordt vervolgens gebruikt in een Map, samen met de tekst (2) die er als hint op het scherm moet worden gezet en de mesh (3) van het object wat erbij hoort. Dit staat allemaal op BP_MapSpline.
+Mocht de speler verdwaalt zijn geraakt of zijn vorige hint vergeten zijn, dan kan hij altijd linksboven op het knopje drukken om de vorige hint nogmaals op het scherm te laten zien.
 
-[Om nog meer informatie over de Blueprints achter de hints te zien, klik hier.](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#-hints)
+Bij sommige punten hoort wel een quiz, dus als de speler op een punt met quiz tikt en de informatie heeft doorgelezen, krijgt hij vervolgens de quiz voor zich. Als hij een antwoord kiest, wordt het groen of rood, aan de hand van of het correct was of niet. Als de speler het juiste antwoord geeft, gaat de quiz verder, en anders kan hij het nogmaals proberen. De speler heeft gewoon de mogelijkheid om door te blijven klikken tot hij het goed heeft, dit om te voorkomen dat het te lastig wordt en/of de speler maar één kans krijgt. 
 
-## Quiz & Collectable
+Aan het einde van de quiz krijgt de speler een collectable, die wordt laten zien en draait rond, net zoals de hint. De speler kan er op tikken om verder te gaan. In de code wordt bijgehouden of de speler deze collectable al heeft, dat zie je ook aan het kopje tekst wat er onder de collectable verschijnt. 
 
-[Notulen voor het ontwerpen van de quiz feature.](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/Notulen/Patricia/NotulenQuizFeature.docx?d=w70f5ad14e0d54899ad1c65be26a8ab7c&csf=1&web=1&e=pxAfXY) De quiz feature is een quiz waar je doorheen kan klikken en daarna een collectable kan krijgen. Ik heb deze notulen gemaakt om te plannen hoe ik het goed in elkaar kan zetten, aangezien het redelijk complex was. 
+De quiz is volledig instelbaar. Hij kan worden aangepast in de inspector.
 
-Uiteindelijk bestaat de quiz uit 3 verschillende Structs die in elkaar zitten en één Enumerator. De Enumerator heeft de verschillende locaties waar je in game langs kan komen. Deze wordt gebruikt in een Map variabele, samen met de Structs. Dit is waar alle instellingen van de quiz in gemanaged kunnen worden. 
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7a343eb4-7637-4b0e-a6f9-c50aa5ffd6d9)
 
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/8f09e650-a34a-484b-b8d6-366a1c152adf)
+Er staan vragen van de quiz in (punt 1). Ook staan alle antwoorden hierin (punt 2) en kun je instellen of een antwoord klopt of niet (punt 3). Hier kun je ook instellen welke animatie Pieter Paaltje in de quiz moet afspelen (punt 4), en ten slotte heb je alle instellingen voor de collectable die je krijgt bij de quiz. Deze zijn als volgt: het model van de collectable (punt 5), de schaal waarmee hij op het scherm moet staan (punt 6) en of je hem al hebt of niet (punt 7). 
 
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b5f77cc1-a651-41c1-a403-27393ce65a1e)
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/c1d6a021-1596-4a74-917f-e149036c7e1e)
 
-Als de developer andere vragen toevoegt in de inspector, dan worden die automatisch in de quiz gezet. 
+Bij een punt kun je instellen of je hierna een collectable, informatie of een minigame krijgt. Zie nummer 0.
 
-Qua code zijn de grootste onderdelen hoe de quiz aanmaakt wordt en hoe je verder gaat naar de volgende vraag. 
-
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/be01d342-41e1-4faf-be63-bf8480cc93bb)
-
-De quiz wordt in deze functie aangemaakt. Je ziet dat er twee dingen meegegeven worden aan de functie: de locatie waar je zit en de huidige quizvraag. Deze worden even opgeslagen zodat ze later makkelijk gebruikt kunnen worden. Onderaan zie je een Get node van Quiz Questions. Dit is de variabele voor alle instellingen van de quiz. Hier wordt gebruik van gemaakt om de quiz aan te maken, er wordt namelijk in die map gekeken welke vraag er bij de huidige quizvraag is, en dat wordt als tekst ingesteld op het quizmenu wanneer hij aangemaakt wordt. Nadat het quizmenu is aangemaakt en op het scherm gezet, gaat er een foreach loop door alle antwoorden die bij die vraag horen heen, en die worden ook op het scherm gezet. 
-
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/fab04bf6-a6b6-4e45-b4bd-daaa8057005f)
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0b73bbda-fcd7-4567-a5e1-9116c822b371)
-
-Deze functie heet "Quiz answered correctly", en gebeurt pas wanneer de speler tijdens de quiz op het goede antwoord heeft getikt. Als aller eerste wordt er gekeken welke collectable bij de huidige quiz hoort. Deze wordt tijdelijk opgeslagen in een variabele. Vervolgens kijkt hij of als je één vraag verer gaat, dat nog steeds een geldige index is in de lijst van vragen bij deze quiz, oftewel kijken of er een volgende vraag is. Ook haalt hij hier het oude quizmenu alvast weg, omdat die niet meer nodig is op het scherm.
-
-Als je vervolgens bij de tweede afbeelding kijkt, zie je een branch (true of false) die kijkt of er nog een volgende vraag is. Indien die er wel is, gaat hij een nieuw quizmenu op het scherm zetten via de Start Quiz functie die hierboven is uitgelegd. Zijn er geen vragen meer, dan weet je dat de quiz is afgerond. Er staat een object op de speler, op een kleine afstand voor de camera, waar de mesh van de collectable op wordt gezet. Dit wordt dus nu gedaan. Ook komt er een klein menu onder aan het scherm, hier staat op dat je de collectable hebt gekregen of al had. Hoe dit wordt bepaald, is bij het aanmaken van dat menu, geef ik mee welke tekst erop moet staan. Met behulp van een select node, met de boolean van of je hem wel of niet al hebt, bepaal ik welke tekst er moet komen te staan.
-
-Aan het einde van deze functie roep ik het langzaam draaien van de collectable aan.
+De teksten voor de hints zijn instelbaar aan de hand van de LocationHintText waardes die je in de Map zet (punt 1). De modellen van de hints die je krijgt zijn in te stellen, je hebt zowel een optie voor een ongeanimeert als een wel geanimeert model (punt 2). Ten slotte kun je hier ook de schaal van het model invullen waarmee hij op het scherm moet komen te staan (punt 3).
 
 ## GPS
 (Bart)
