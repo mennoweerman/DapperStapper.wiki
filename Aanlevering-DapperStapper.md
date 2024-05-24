@@ -2,11 +2,18 @@
 
 Er zijn 2 versies van DapperStapper beschikbaar, degene met en degene zonder GPS. Download de gewenste versie (bij de versie met GPS kun je alleen op locatie in de Dapperbuurt zelf spelen, de versie zonder GPS kan overal gebruikt worden om aan mensen te laten zien hoe het spel werkt).
 
-Klik op de onderstaande link en download het bestand genaamd: "DapperStapper-Final.apk".
+**Deze bestanden zijn:**
+
+Met GPS: "DapperStapper-Final.apk"
+Zonder GPS: "DapperStapper-Touchscreen-FinalBuild.apk"
+
+Voor het installeren van de game, klik op de onderstaande link en download het gewenste .apk bestand.
 
 https://github.com/mennoweerman/DapperStapper/releases/tag/FinalBuildAndroid
 
 Zie onderstaande video voor hulp.
+
+-> Video
 
 Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande video over hoe u het downloaden van externe bestanden op uw telefoon kan aanzetten.
 
