@@ -221,7 +221,11 @@ Menno
 Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/a910dd53-3958-4b6e-a461-f6cc2d905f07)  
 Menno  
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/b62f86ac-2aff-4791-b244-a7b49c83321e)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6cb7e32b-0be2-4981-911c-be0da321e392)  
+Bart  
+Dit stukje code kijkt of je bij het gemeentehuis bent en of je alle collectables hebt. Zo ja, start de ending sequence. Zo niet, maakt het een widget aan die informatie laat zien over het punt waar je op drukt (zie de screenshots van Patricia & Menno hierbeneden.)  
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/9650aa61-1ab4-4151-8d40-68ed450b2f16)  
 Patricia & Menno  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/23cde84e-7f72-4b2e-a848-a545b9156d04)  
 Patricia  
