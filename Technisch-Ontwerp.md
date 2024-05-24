@@ -37,7 +37,7 @@ Er staan vragen van de quiz in (punt 1). Ook staan alle antwoorden hierin (punt 
 
 Bij een punt kun je instellen of je hierna een collectable, informatie of een minigame krijgt. Zie nummer 0. De teksten voor de hints zijn instelbaar aan de hand van de LocationHintText waardes die je in de Map zet (punt 1). De modellen van de hints die je krijgt zijn in te stellen, je hebt zowel een optie voor een ongeanimeert als een wel geanimeert model (punt 2). Ten slotte kun je hier ook de schaal van het model invullen waarmee hij op het scherm moet komen te staan (punt 3).
 
-## Code QuizManager
+### QuizManager
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/dcb7c067-633b-4428-b7ce-34cf76a463af)
 
@@ -105,7 +105,19 @@ Dit wordt aangeroepen door middel van een timer, daarom wordt er gekeken of de m
 
 Als hij dat wel is, wordt hij kleiner gescaled. Is hij het wel al, dan is de collectable dus niet meer zichtbaar en de "animatie" af. Hij wordt aan de map toegevoegd als verzameld, de mesh van de collectable wordt weer geleegd en op 1, 1, 1 scale gezet om hem klaar te maken voor de volgende keer dat er iets op wordt laten zien, en de boolean "collectable on screen" wordt weer naar false geset. De timer wordt gestopt.
 
+### Give Hint To Player
 
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/9809b924-0e87-45ce-9765-9cb266757706)
+
+Dit verwijdert de "standaard" UI van het scherm en opent de hint widget (als er een hint tekst is ingevoerd).
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/1965dfd5-a30c-4510-9b97-ff800b3e8eb1)
+
+Vervolgens worden de static mesh en de skeletal mesh geset met de waardes die mee worden gegeven. Er is zowel een static- als skeletal mesh omdat er zo ingesteld kan worden dat er een geanimeert model als hint wordt gebruikt. Aan het einde speel ik één specifieke animatie af, maar dat komt omdat er voor nu maar één geanimeerd model is en er geen plannen in zicht zijn om dat aan te passen.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/269b654d-8234-4ff1-9abf-86dcd6e2f254)
+
+Aan het einde wordt de game opgeslagen en de input naar UI only gezet zodat je niet op de achtergrond dingen aan kan tikken.
 
 ## GPS
 (Bart)
