@@ -49,13 +49,11 @@ Patricia
 
 ## WBP_GameUI
 Alle code in deze widget is door Bart geschreven.  
-**Event Graph:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/ec7f3fa8-5192-47fe-9939-172b94d0c35a)
-Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/1cb98452-7a90-4eec-8cf9-1510cff408e4)
-  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/0360cef3-53d4-4ee3-bf07-9b8ee4b45a80)  
-![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/6aa6a7c5-79f1-4965-b572-dedbd054d0ac)  
+**Event Graph:**  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/568a6f3f-898b-48a6-b29b-953686c2a4f6)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/b7e8cdcb-cd9e-4346-adc7-753b8b916da7)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/52d9ed0b-0be9-4741-ad2e-2190aa03b9ec)  
+
 In de widget zie je dat de functies voor het openen en sluiten van de inventaris worden aangeroepen, samen met een functie die ervoor zorgt dat een knop zichtbaar/onzichtbaar wordt.
 
 **Set Button Visibility**
