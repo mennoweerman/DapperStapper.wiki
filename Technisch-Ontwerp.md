@@ -81,7 +81,31 @@ Dit is wat je ziet wanneer je een collectable ontvangt. De code die hiervoor geb
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/0b30387f-129b-47d1-ab57-9000062a1286)
 
-Hierin wordt het collectable acquired menu geopent. 
+Hierin wordt de "main" widget van het scherm af gehaald zodat er geen widgets over elkaar komen, en de collectable acquired widget aangemaakt. 
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/1379127e-8a09-4710-ad4b-4b8e30576b48)
+
+Vervolgens wordt de mesh die vlak voor de camera staat op de speler geset naar het object wat je verzameld hebt en hij wordt naar de juiste scale gezet. Ten slotte wordt er een tekstje op het scherm gezet die verschilt met of je de collectable wel of niet al set. 
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7091b628-c375-4e4c-bde4-fc4a0b2299e7)
+
+Hier wordt de widget met de juiste tekst aangemaakt.
+
+### Shrink Collectable Function
+
+In de Shrink Collectable Function wordt de collectable bij het afsluiten kleiner gemaakt als een soort animatie, waarna hij volledig weggaat en de game opgeslagen wordt.
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/d147afa3-c708-4b22-b8c4-0435ff58d51a)
+
+Dit wordt aangeroepen door middel van een timer, daarom wordt er gekeken of de mesh zijn scale groter is dan 0, 0, 0. Zie hieronder voor het vervolg...
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/492bde97-e742-4c50-a2d5-a027ce7a0b75)
+
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/16f29cd3-58a3-4b2f-ad01-a80b666cabc4)
+
+Als hij dat wel is, wordt hij kleiner gescaled. Is hij het wel al, dan is de collectable dus niet meer zichtbaar en de "animatie" af. Hij wordt aan de map toegevoegd als verzameld, de mesh van de collectable wordt weer geleegd en op 1, 1, 1 scale gezet om hem klaar te maken voor de volgende keer dat er iets op wordt laten zien, en de boolean "collectable on screen" wordt weer naar false geset. De timer wordt gestopt.
+
+
 
 ## GPS
 (Bart)
