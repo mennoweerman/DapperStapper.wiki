@@ -196,9 +196,11 @@ Patricia
 Patricia  
 
 **Give Hint To Player:**
-![image](https://github.com/mennoweerman/DapperStapper/assets/70953228/3649aac6-ba8e-4820-be1c-8da3bc826ea4)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/b18e0b8c-8aed-4937-8d2b-1590fc390f78)  
 Patricia  
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/408934bc-27d5-4dd2-91f6-05be0296ce64)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/7d5a553c-efaa-4b69-bcfd-774f350f7bd2)  
+Patricia  
+![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/fe944eab-b25e-4c18-8e76-59f2ba51e497)  
 Patricia  
 
 ## BP_Inventory  
