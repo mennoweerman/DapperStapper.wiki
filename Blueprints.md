@@ -143,7 +143,7 @@ Patricia
 Patricia
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/ad5cddeb-a4b3-49bb-807c-b64d2eb93909)  
 Patricia
-![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7ae08d16-5ec1-4f38-9396-71bcf14ff73f)  
+![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/d1ad066e-0641-44aa-a0a4-d10f7cc5115d)  
 Patricia
 
 **Toggle Pieter State:**  
