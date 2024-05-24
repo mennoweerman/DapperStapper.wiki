@@ -4,9 +4,13 @@ Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande vi
 Hier de video van downloaden extern bestand bart
 
 Wanneer het downloaden van externe bestanden aan staat dan kunt u de apk van de game uit de mail downloaden.
+
 Dan gaat u naar de download folder op de telefoon en tikt u de “DapperStapper-GPS.apk” aan.
+
 Dit zal er voor zorgen dat de game op uw apparaat goed geïnstalleerd word.
-Als de game geïnstalleerd is dan kunt u de onderstaande video volgen over de applicatie instellingen die u aan moet zetten voor het kunnen spelen van de game. Als dit niet gebeurd zal er functionaliteit missen zoals GPS ondersteuning.
+
+Als de game geïnstalleerd is dan kunt u de onderstaande video volgen over de applicatie instellingen die u aan moet zetten voor het kunnen spelen van de game. 
+Als dit niet gebeurd zal er functionaliteit missen zoals GPS ondersteuning.
 
 https://github.com/mennoweerman/DapperStapper/assets/70953228/3e2196d7-d0e0-4e12-90aa-c59c4c4295c4
 
