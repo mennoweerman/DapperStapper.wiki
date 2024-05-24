@@ -35,7 +35,7 @@ Menno
 Menno  
 
 ## WBP_GameEnding
-Bart
+Bart  
 Een groot gedeelte van deze widget is overgenomen van WBP_GameIntro. In plaats van dat het de data opvraagt vanuit de intro array geef ik een string mee die ik set in de widget blueprint, en ik heb een knop die het hoofdmenu opent.  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/3d814d0c-629c-434b-b392-f15807e3cc7c)  
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/e10179c0-73cd-4d9b-869a-0bda31cb744c)  
