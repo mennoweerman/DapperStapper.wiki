@@ -43,6 +43,7 @@ Patricia
 Patricia  
 
 ## WBP_GameUI
+Alle code in deze widget is door Bart geschreven.  
 **Event Graph:**
 ![image](https://github.com/mennoweerman/DapperStapper/assets/70643398/ec7f3fa8-5192-47fe-9939-172b94d0c35a)
 Dit is de code in de widget. Zoekt voor een reference naar BP_Inventory en roept functies daaruit aan als je op de knop rechtsboven drukt.
