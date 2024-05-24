@@ -6,6 +6,10 @@
 Vanuit de map waarin alle informatie staat van een punt halen we de building mesh en die zetten wij als standaard mesh in de construction script.
 ![image](https://github.com/mennoweerman/OostQuest/assets/70953228/1b22f996-e56c-4c4d-b546-4c6b45200d07)
 
+Als de point of interest aangeklikt word, zal deze een widget openen waarin de mascotte van de game je informatie gaat geven.
+In deze widget krijg je informatie over het punt waar jij je be
+En als je alle collectables hebt, zal de game eindigen als je weer bij de beginlocatie bent.
+
 ## Hints
 
 [Notulen voor het ontwerpen van de hint feature.](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%202/Notulen/Patricia/HintFeaturePlannen.docx?d=wd4276ee1c4d6445dbcccb161d9ed6622&csf=1&web=1&e=FBtu8E) De hint feature is ervoor gemaakt dat de speler nadat hij een punt heeft bezocht hints kan krijgen om het volgende punt te vinden. Ook moest de speler zijn hint ergens terug kunnen vinden zonder terug naar die locatie te hoeven gaan. 
