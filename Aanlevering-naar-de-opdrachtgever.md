@@ -1,4 +1,8 @@
 # Opzetten Dapper Stapper
+Klik op de link en download de apk.
+
+https://github.com/mennoweerman/DapperStapper/releases/tag/FinalBuildAndroid
+
 Dan gaat u naar uw instellingen op de telefoon en dan volgt u de onderstaande video over hoe u het downloaden van externe bestanden op uw telefoon kan aanzetten.
 
 https://github.com/mennoweerman/DapperStapper/assets/70953228/ef6f6b29-184b-4ec3-9b76-95bec4b7f55e
