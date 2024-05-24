@@ -23,13 +23,13 @@ Er is altijd een specifieke volgorde van stappen, maar de enige stappen die je e
 
 Ik zal eerst de quiz behandelen.
 
-Als de speler op een punt met quiz tikt en de informatie heeft doorgelezen, krijgt hij vervolgens de quiz voor zich. Als hij een antwoord kiest, wordt het groen of rood, aan de hand van of het correct was of niet. Als de speler het juiste antwoord geeft, gaat de quiz verder, en anders kan hij het nogmaals proberen. De speler heeft gewoon de mogelijkheid om door te blijven klikken tot hij het goed heeft, dit om te voorkomen dat het te lastig wordt en/of de speler maar één kans krijgt. 
+[Plan voor de quiz voordat ik ging beginnen...](https://mediacollegeamsterdam.sharepoint.com/:w:/r/teams/SDGAexamen20232024-Team09/Gedeelde%20documenten/Team%2009%20-%20Gemeente/Gemeente/Sprint%201/Notulen/Patricia/NotulenQuizFeature.docx?d=w70f5ad14e0d54899ad1c65be26a8ab7c&csf=1&web=1&e=Xedgqf)
 
 De quiz is volledig instelbaar. Hij kan worden aangepast in de inspector.
 
 ![image](https://github.com/mennoweerman/DapperStapper/assets/54790202/7a343eb4-7637-4b0e-a6f9-c50aa5ffd6d9)
 
-De code voor de quiz staat grotendeels op de onderdelen [BP_QuizManager](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#bp_quizmanager) en BP_AnswerButton.
+De code voor de quiz staat grotendeels op de onderdelen [BP_QuizManager](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#bp_quizmanager) en [BP_AnswerButton](https://github.com/mennoweerman/DapperStapper/wiki/Blueprints#wbp_answerbutton).
 
 
 Aan het einde van de quiz krijgt de speler een collectable, die wordt laten zien en draait rond, net zoals de hint. De speler kan er op tikken om verder te gaan. In de code wordt bijgehouden of de speler deze collectable al heeft, dat zie je ook aan het kopje tekst wat er onder de collectable verschijnt. 
